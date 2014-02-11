@@ -1,4 +1,4 @@
-== 1) Adding the file:. ==
+# Adding the file:
 
 * ##Problem with line N: "line_text" [internal_error]## - The import of feature file (GFF or BED) was not successful due to mis-formatted file. 
 
