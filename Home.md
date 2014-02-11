@@ -2,8 +2,8 @@
 
 Welcome to your wiki! This is the default page we've installed for your convenience. Go ahead and edit it.
 
-## Error messages page:
-[link](https://bitbucket.org/przemol/seqplots/wiki/Errors%20explained)
+## Error messages page: [link](https://bitbucket.org/przemol/seqplots/wiki/Errors%20explained)
+
 
 ## Wiki features
 
