@@ -16,7 +16,7 @@
 
 5. In file management window select ant least one file from "Features" tab and either one or more file from "Tracks" file or sequence motif(s). The sequence motifs and tracks can be processed and plotted together.  
     
-    !
+    #
 
 6. When you decided which files/motifs to plot it is time to set up the processing options. You can find these in the button of plotting window.  
 
