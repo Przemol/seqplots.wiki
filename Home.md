@@ -13,8 +13,8 @@
 6. Output and batch operations
 7. [Error messages explained](https://bitbucket.org/przemol/seqplots/wiki/Errors%20explained)
 8. [Feature requests and bugs reporting](#markdown-header-issues-and-bugs)
-9. Source code and related projects
-10. References
+9. [Source code and related projects](#markdown-header-source-code)
+10. [References](#markdown-header-references)
 
 ####Summary
 The SeqPlots is universal, web browser based tool for plotting average track signal (e.g. reads coverage) and sequence motif density over user specified genomic features. The data are visualized on linear plot, with error estimates as fields, or as series of heatmaps that can be sorted and clustered. The dual-purpose implementation allows running the software locally on desktop or deploying it on server. The unique features of our software are collaboration and data sharing capabilities, as well as ability to store pre-calculated result matrixes, that combine many sequencing experiments and in-silico generated tracks with multiple different features. These binaries can be further used to generate new combination plots on fly, run automated batch operations or share with colleagues, who can adjust their plotting parameters without loading actual tracks and recalculating numeric values.
@@ -41,7 +41,13 @@ The software is available as a Mac OS X (10.6 or higher) app bundle combing R, a
 ##Issues and bugs
 Please visit https://bitbucket.org/przemol/seqplots/issues to view currently know issue. To report new issue/bug/feature request please click [**here**](https://bitbucket.org/przemol/seqplots/issues/new). If issue is connected to file upload please attach the file in the form.
 
-
+##Source code
+If you require code repository access please email me. The code will become public upon release.
+This repository contains only Shiny framework server code [R] and client browser code/libraries [HTML5, CSS3 and JavaScript]. There are two derivative projects for desktop end users:
+*SeqPlots_OSXApp 
+*SeqPlots_Bioconductor
+ 
+##References
 
 ***
 > Have fun!
