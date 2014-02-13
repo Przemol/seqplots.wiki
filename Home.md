@@ -4,9 +4,9 @@
 ###Content list
 1. [Quick start](Quick start)
 2. Installation
-    * Mac OS X app
-    * R package
-    * Deployment on the server
+    * [Mac OS X app](Mac OS X app)
+    * [R package](R package)
+    * [Deployment on the server](Deployment on the server)
 3. Adding and managing files
 3. Running the plot-set jobs 
 4. Viewing and manipulating plots
