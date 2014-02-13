@@ -10,16 +10,19 @@ The software is available as a Mac OS X (10.6 or higher) app bundle combing R, a
 git clone https://przemol@bitbucket.org/przemol/seqplots.git/wiki
 ```
 
-##Cantonese
+##Content list
 1. Quick start
 2. Installation
     * Mac OS X app
     * R package
     * Deployment on the server
-3. Adding files
+3. Adding and managing files
+4. Viewing and manipulating plots
+5. Heatmap specific parameters
+6. Output and batch operations
+7. [Error messages explained](https://bitbucket.org/przemol/seqplots/wiki/Errors%20explained)
 
 
-##Error messages page: [link](https://bitbucket.org/przemol/seqplots/wiki/Errors%20explained)
 
 
 ## Wiki features
