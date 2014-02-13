@@ -16,7 +16,7 @@ git clone https://przemol@bitbucket.org/przemol/seqplots.git/wiki
     * Mac OS X app
     * R package
     * Deployment on the server
-3 Adding files
+3. Adding files
 
 
 ##Error messages page: [link](https://bitbucket.org/przemol/seqplots/wiki/Errors%20explained)
