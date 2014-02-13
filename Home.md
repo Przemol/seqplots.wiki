@@ -45,8 +45,8 @@ Please visit https://bitbucket.org/przemol/seqplots/issues to view currently kno
 If you require code repository access please email me. The code will become public upon release.
 This repository contains only Shiny framework server code [R] and client browser code/libraries [HTML5, CSS3 and JavaScript]. There are two derivative projects for desktop end users:
 
--	[SeqPlots OSX App](https://bitbucket.org/przemol/SeqPlots_OSXApp)
--	[SeqPlots Bioconductor R package](https://bitbucket.org/przemol/SeqPlots_OSXApp)
+-	[SeqPlots OSX App](https://bitbucket.org/przemol/seqplots_osxapp)
+-	[SeqPlots Bioconductor R package]()
  
 ##References
 
