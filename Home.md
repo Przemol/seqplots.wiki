@@ -21,10 +21,7 @@ The SeqPlots is universal, web browser based tool for plotting average track sig
 ####Availability
 The software is available as a Mac OS X (10.6 or higher) app bundle combing R, all required packages and scripts([subproject home]). For other operating systems there is R package available ([subproject home]). The project can be deployed on server using free and open sourced (GPL licensed) Shiny Server (https://github.com/rstudio/shiny-server), making it available for multiple clients. Just clone this repo to Shiny Server application directory and set up data location: ```git clone https://przemol@bitbucket.org/przemol/seqplots.git/wiki```.
 
-## Issues and bugs
-Please visit https://bitbucket.org/przemol/seqplots/issues to view currently know issue. To report new issue/bug/feature request please click [**here**](https://bitbucket.org/przemol/seqplots/issues/new). If issue is connected to file upload please attach the file in the form.
-
-##Key features
+####Key features
 -	Easy to use (do not require R or shell expertise)
 -	Generates publication quality plots out of the box
 -	Implemented using Shiny R framework providing internet browser reactive GUI and session based connectivity (websocets)
@@ -39,6 +36,11 @@ Please visit https://bitbucket.org/przemol/seqplots/issues to view currently kno
 -	Dual web server/desktop design
 -	Supports both point and anchored plots
 -	Extensively tested and actively developed
+
+## Issues and bugs
+Please visit https://bitbucket.org/przemol/seqplots/issues to view currently know issue. To report new issue/bug/feature request please click [**here**](https://bitbucket.org/przemol/seqplots/issues/new). If issue is connected to file upload please attach the file in the form.
+
+
 
 ***
 > Have fun!
