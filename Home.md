@@ -40,7 +40,7 @@ The software is available as a Mac OS X (10.6 or higher) app bundle combing R, a
 -	Extensively tested and actively developed
 
 ##Issues and bugs
-Please visit [**issues tracker**](../issues/new) to view currently know issue. To report new issue/bug/feature request please click [**here**](https://bitbucket.org/przemol/seqplots/issues/new). If issue is connected to file upload please attach the file in the form.
+Please visit [**issues tracker**](../issues) to view currently know issue. To report new issue/bug/feature request please click [**here**](../issues/new). If issue is connected to file upload please attach the file in the form.
 
 ##Source code
 If you require code repository access please email me. The code will become public upon release.
