@@ -15,7 +15,7 @@
     ![Screen Shot 2014-02-13 at 7.19.44 PM.png](https://bitbucket.org/repo/k7kBAM/images/3963942310-Screen%20Shot%202014-02-13%20at%207.19.44%20PM.png)
 
 5. In file management window select ant least one file from "Features" tab and either one or more file from "Tracks" file or sequence motif(s). The sequence motifs and tracks can be processed and plotted together.  
-#
+    
 
 6. When you decided which files/motifs to plot it is time to set up the processing options. You can find these in the button of plotting window.  
 
