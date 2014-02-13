@@ -1,6 +1,7 @@
 #Errors explained
 
-##Adding the file:
+##1. Adding the file:
+##
 ```
 Problem with line N: "line_text" [internal_error]
 ``` 
@@ -12,7 +13,7 @@ Chromosome names provided in the file does not match ones defined in reference g
 INPUT: [chr3R, chr2L, chr2R, chr3L] 
 GENOME: [chrI, chrII, chrIII, chrIV, chrV, ...]
 ```
->There are unexpected chromosome names in input file. Following genomes: Arabidopsis_thaliana, Caenorhabditis_elegans, Cyanidioschyzon_merolae, Drosophila_melanogaster, Homo_sapiens, Oryza_sativa, Populus_trichocarpa, Saccharomyces_cerevisiae and Zea_mays support chromosome names remapping between different naming conventions, including: AGPv2, ASM9120v1, Ensembl, JGI2_0, MSU6, NCBI, TAIR10 and UCSC. If you see above error in one of these genomes there are still unexpected names after the correction.
+>There are unexpected chromosome names in input file. Following genomes: *Arabidopsis thaliana, Caenorhabditis elegans, Cyanidioschyzon_merolae, Drosophila melanogaster, Homo sapiens, Oryza sativa, Populus trichocarpa, Saccharomyces cerevisiae and Zea mays* support chromosome names remapping between different naming conventions, including: AGPv2, ASM9120v1, Ensembl, JGI2_0, MSU6, NCBI, TAIR10 and UCSC. If you see above error in one of these genomes there are still unexpected names after the correction.
 The problematic chromosome names are given in the error message. Remove GFF/BED lines corresponding to them or upgrade the genome to one containing proper naming. Alternatively set genome to NA.
 ***
 
