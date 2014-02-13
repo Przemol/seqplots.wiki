@@ -23,7 +23,7 @@ git clone https://przemol@bitbucket.org/przemol/seqplots.git/wiki
 7. [Error messages explained](https://bitbucket.org/przemol/seqplots/wiki/Errors%20explained)
 
 ## Issues and bugs
-Please visit https://bitbucket.org/przemol/seqplots/issues to view currently know issue. To report new issue/bug/feature request please click [**here**]https://bitbucket.org/przemol/seqplots/issues/new. If issue is connected to file upload please attach the file in the form.
+Please visit https://bitbucket.org/przemol/seqplots/issues to view currently know issue. To report new issue/bug/feature request please click [here]https://bitbucket.org/przemol/seqplots/issues/new. If issue is connected to file upload please attach the file in the form.
 
 ## Wiki features
 
