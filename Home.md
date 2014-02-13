@@ -8,6 +8,7 @@
     * R package
     * Deployment on the server
 3. Adding and managing files
+3. Running the plot-set jobs 
 4. Viewing and manipulating plots
 5. Heatmap specific parameters
 6. Output and batch operations
