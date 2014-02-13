@@ -38,6 +38,6 @@
 10. By clicking the plot preview you can enlarge it for better view.
 
     ![download_2.png](https://bitbucket.org/repo/k7kBAM/images/4173577711-download_2.png)
+    ![Plot_2014-02-13_20-31-31.png](https://bitbucket.org/repo/k7kBAM/images/369573870-Plot_2014-02-13_20-31-31.png)
 
 11. 
-
