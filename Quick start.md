@@ -18,3 +18,11 @@
 
     ![Screen Shot 2014-02-13 at 7.29.30 PM.png](https://bitbucket.org/repo/k7kBAM/images/3663675725-Screen%20Shot%202014-02-13%20at%207.29.30%20PM.png)
 
+6. After options are set up press blue "Run calculation" button. This will dismiss the file management modal and show processing window. Here you can observe the progress of the task and optionally cancel it if no longer required (or you forgot to add some very important file to the plot-set).
+
+    ![Screen Shot 2014-02-13 at 7.56.24 PM.png](https://bitbucket.org/repo/k7kBAM/images/3471340513-Screen%20Shot%202014-02-13%20at%207.56.24%20PM.png)
+
+7. After some time the calculation will finish (fingers crossed, without the error) and you will be able to plot set array. In here you can choose which feature-track or feature-motif pares to plot. Choose one or more and press grey "Replot" button (or RETURN from your keyboard). You can also check "Reactive plotting" checkbook just next to it - it will automatically apply changes to plots as soon you make them.
+
+
+
