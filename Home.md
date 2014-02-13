@@ -11,12 +11,12 @@ git clone https://przemol@bitbucket.org/przemol/seqplots.git/wiki
 ```
 
 ##Cantonese
-* Quick start
-* Installation
-++ Mac OS X app
-++ R package
-++ Deployment on the server
-* Adding files
+1. Quick start
+2. Installation
+    * Mac OS X app
+    * R package
+    * Deployment on the server
+3 Adding files
 
 
 ##Error messages page: [link](https://bitbucket.org/przemol/seqplots/wiki/Errors%20explained)
