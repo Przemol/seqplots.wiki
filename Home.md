@@ -1,7 +1,7 @@
 # Welcome to **SeqPlots**
 > The interactive tool for visualizing track signal and sequence motif density along genomic features using average plots and heatmaps.
 
-##Content list
+###Content list
 1. Quick start
 2. Installation
     * Mac OS X app
