@@ -1,5 +1,3 @@
-#Errors explained
-
 ##1. Adding the file:
 ##
 ```
