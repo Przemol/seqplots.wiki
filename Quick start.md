@@ -1,2 +1,12 @@
-1. Start the SeqPlots. Refer to installation guides for platform specific information. After successful start you should the web interface should automatically open in your default web browser.
-![Screen Shot 2014-02-13 at 6.44.40 PM.png](https://bitbucket.org/repo/k7kBAM/images/1909426000-Screen%20Shot%202014-02-13%20at%206.44.40%20PM.png)
+1. Start the SeqPlots. Refer to installation guides for platform specific information. After successful start you the web interface should automatically open in your default web browser.
+
+    ![Screen Shot 2014-02-13 at 6.44.40 PM.png](https://bitbucket.org/repo/k7kBAM/images/1909426000-Screen%20Shot%202014-02-13%20at%206.44.40%20PM.png)
+
+2. Upload some feature (BED or GFF) and track (BigWig or WIG) files. They can be gzip compressed (e.g. file1.bed.gz). Press green "Add files..." button or just drag and drop files into the window. The ready to upload files will show up in upload window, where you select user name, reference genome and optionally add some comments.
+
+    ![Screen Shot 2014-02-13 at 7.07.50 PM.png](https://bitbucket.org/repo/k7kBAM/images/937999285-Screen%20Shot%202014-02-13%20at%207.07.50%20PM.png)
+
+3. When all is done press blue "Start upload" button.
+
+    ![Screen Shot 2014-02-13 at 7.03.11 PM.png](https://bitbucket.org/repo/k7kBAM/images/2173913735-Screen%20Shot%202014-02-13%20at%207.03.11%20PM.png)
+
