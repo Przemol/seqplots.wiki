@@ -4,7 +4,7 @@
 
 2. Upload some feature (BED or GFF) and track (BigWig or WIG) files. They can be gzip compressed (e.g. file1.bed.gz). Press green "Add files..." button or just drag and drop files into the window. The ready to upload files will show up in upload window, where you select user name, reference genome and optionally add some comments.
 
-    ![Screen Shot 2014-02-13 at 7.07.50 PM.png](https://bitbucket.org/repo/k7kBAM/images/937999285-Screen%20Shot%202014-02-13%20at%207.07.50%20PM.png)
+        ![Screen Shot 2014-02-13 at 7.07.50 PM.png](https://bitbucket.org/repo/k7kBAM/images/937999285-Screen%20Shot%202014-02-13%20at%207.07.50%20PM.png)
 
 3. When all is done press blue "Start upload" button. After upload and processing is done the green "SUCCESS" label should show. It means that file is on the registered and ready to use. Occasionally the file might be mot formatted properly or chromosome names might not agree with reference genome. In such case a verbose error will window appears and file as labeled as "ERROR". For further information please refer to [**errors chapter**](Errors explained).
 
