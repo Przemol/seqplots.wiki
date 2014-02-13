@@ -33,8 +33,11 @@
 
 9. You are able to set up labels, titles, font sizes, legends and may more on side panel tabs, take a look at [**this**](Viewing and manipulating plots) chapter.
 
-   ![Screen Shot 2014-02-13 at 8.28.06 PM.png](https://bitbucket.org/repo/k7kBAM/images/3056906905-Screen%20Shot%202014-02-13%20at%208.28.06%20PM.png)
+    ![Screen Shot 2014-02-13 at 8.28.06 PM.png](https://bitbucket.org/repo/k7kBAM/images/3056906905-Screen%20Shot%202014-02-13%20at%208.28.06%20PM.png)
 
-10. By clicking the plot 
+10. By clicking the plot preview you can enlarge it for better view.
 
+    ![download_2.png](https://bitbucket.org/repo/k7kBAM/images/4173577711-download_2.png)
+
+11. 
 
