@@ -22,7 +22,9 @@
 
     ![Screen Shot 2014-02-13 at 7.56.24 PM.png](https://bitbucket.org/repo/k7kBAM/images/3471340513-Screen%20Shot%202014-02-13%20at%207.56.24%20PM.png)
 
-7. After some time the calculation will finish (fingers crossed, without the error) and you will be able to plot set array. In here you can choose which feature-track or feature-motif pares to plot. Choose one or more and press grey "Replot" button (or RETURN from your keyboard). You can also check "Reactive plotting" checkbook just next to it - it will automatically apply changes to plots as soon you make them.
+7. After some time the calculation will finish (fingers crossed, without the error) and you will be able to see plot set array. In here you can choose which feature-track or feature-motif pairs to plot. Choose one or more checkboxes and press grey "Replot" button (or RETURN from your keyboard). You can also check "Reactive plotting" checkbook just next to it - it will automatically apply changes to plots as soon you make them.
+
+    ![Screen Shot 2014-02-13 at 8.00.11 PM.png](https://bitbucket.org/repo/k7kBAM/images/2239476784-Screen%20Shot%202014-02-13%20at%208.00.11%20PM.png)
 
 
 
