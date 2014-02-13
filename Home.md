@@ -35,7 +35,7 @@ The software is available as a Mac OS X (10.6 or higher) app bundle combing R, a
 -	Supports both point and anchored plots
 -	Extensively tested and actively developed
 
-## Issues and bugs
+## <a name="tith"></a>Issues and bugs
 Please visit https://bitbucket.org/przemol/seqplots/issues to view currently know issue. To report new issue/bug/feature request please click [**here**](https://bitbucket.org/przemol/seqplots/issues/new). If issue is connected to file upload please attach the file in the form.
 
 
