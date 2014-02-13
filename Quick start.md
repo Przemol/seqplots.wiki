@@ -1,4 +1,4 @@
-1. Start the SeqPlots. Refer to installation guides for platform specific information. After successful start you the web interface should automatically open in your default web browser.
+1. Start the SeqPlots. Refer to installation guides for platform specific information. After successful initiation the web interface should automatically open in your default web browser. If you are web server user just navigate your browser to server address.
 
     ![Screen Shot 2014-02-13 at 6.44.40 PM.png](https://bitbucket.org/repo/k7kBAM/images/1909426000-Screen%20Shot%202014-02-13%20at%206.44.40%20PM.png)
 
@@ -13,3 +13,9 @@
 4. Dismiss upload window and press blue "New plot set" button on side panel. This will bring up file management window.
 
     ![Screen Shot 2014-02-13 at 7.19.44 PM.png](https://bitbucket.org/repo/k7kBAM/images/3963942310-Screen%20Shot%202014-02-13%20at%207.19.44%20PM.png)
+
+5. In file management window select ant least one file from "Features" tab and either one or more file from "Tracks" file or sequence motif(s). The sequence motifs and tracks can be processed and plotted together.  
+
+6. When you decided which files/motifs to plot it is time to set up the processing options. You can find these in the button of plotting window.  
+
+   ![Screen Shot 2014-02-13 at 7.29.30 PM.png](https://bitbucket.org/repo/k7kBAM/images/3663675725-Screen%20Shot%202014-02-13%20at%207.29.30%20PM.png)
