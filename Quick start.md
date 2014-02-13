@@ -18,4 +18,4 @@
 
 6. When you decided which files/motifs to plot it is time to set up the processing options. You can find these in the button of plotting window.  
 
-   ![Screen Shot 2014-02-13 at 7.29.30 PM.png](https://bitbucket.org/repo/k7kBAM/images/3663675725-Screen%20Shot%202014-02-13%20at%207.29.30%20PM.png)
+    ![Screen Shot 2014-02-13 at 7.29.30 PM.png](https://bitbucket.org/repo/k7kBAM/images/3663675725-Screen%20Shot%202014-02-13%20at%207.29.30%20PM.png)
