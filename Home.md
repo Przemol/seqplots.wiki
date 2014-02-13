@@ -6,7 +6,14 @@ The SeqPlots is universal, web browser based tool for plotting average track sig
 ##Availability
 The software is available as a Mac OS X (10.6 or higher) app bundle combing R, all required packages and scripts([subproject home]). For other operating systems there is R package available ([subproject home]). The project can be deployed on server using free and open sourced (GPL licensed) Shiny Server (https://github.com/rstudio/shiny-server), making it available for multiple clients. Just clone this repo to Shiny Server application directory and set up data location.
 
-##Quick start guide
+##Cantonese
+*Quick start
+*Installation
+++Mac OS X app
+++R package
+++Deployment on the server
+*Adding files
+
 
 ##Error messages page: [link](https://bitbucket.org/przemol/seqplots/wiki/Errors%20explained)
 
