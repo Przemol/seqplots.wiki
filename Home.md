@@ -2,17 +2,17 @@
 > The interactive tool for visualizing track signal and sequence motif density along genomic features using average plots and heatmaps.
 
 ###Content list
-1. [Quick start](Quick start)
+1. [**Quick start**](Quick start)
 2. Installation
-    * [Mac OS X app](Mac OS X app)
-    * [R package](R package)
-    * [Deployment on the server](Deployment on the server)
-3. Adding and managing files
-3. Running the plot-set jobs 
-4. Viewing and manipulating plots
-5. Heatmap specific parameters
-6. Output and batch operations
-7. [Error messages explained](https://bitbucket.org/przemol/seqplots/wiki/Errors%20explained)
+    * [Mac OS X app](Installation - Mac OS X app)
+    * [R package](Installation - R package)
+    * [Deployment on the server](Installation - Deployment on the server)
+3. [Adding and managing files]
+3. [Running the plot-set jobs]
+4. [Viewing and manipulating plots]
+5. [Heatmap specific parameters]
+6. [Output and batch operations]
+7. [**Error messages explained**](Errors explained)
 8. [Feature requests and bugs reporting](#markdown-header-issues-and-bugs)
 9. [Source code and related projects](#markdown-header-source-code)
 10. [References](#markdown-header-references)
