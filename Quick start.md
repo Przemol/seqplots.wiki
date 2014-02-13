@@ -6,7 +6,10 @@
 
     ![Screen Shot 2014-02-13 at 7.07.50 PM.png](https://bitbucket.org/repo/k7kBAM/images/937999285-Screen%20Shot%202014-02-13%20at%207.07.50%20PM.png)
 
-3. When all is done press blue "Start upload" button. After upload and processing is done the green "SUCCESS" label should show. It means that file is on the registered and ready to use. Occasionally the file might be mot formatted properly or chromosome names might not agree with reference genome. In such case  a verbose error will window appears and file as labeled as "ERROR". For mot=re indo please refer to [errors chapter](Errors explained).
+3. When all is done press blue "Start upload" button. After upload and processing is done the green "SUCCESS" label should show. It means that file is on the registered and ready to use. Occasionally the file might be mot formatted properly or chromosome names might not agree with reference genome. In such case a verbose error will window appears and file as labeled as "ERROR". For further information please refer to [errors chapter](Errors explained).
 
     ![Screen Shot 2014-02-13 at 7.03.11 PM.png](https://bitbucket.org/repo/k7kBAM/images/2173913735-Screen%20Shot%202014-02-13%20at%207.03.11%20PM.png)
 
+4. Dismiss upload window and press blue "New plot set" button on side panel. This will bring up file management window.
+
+    ![Screen Shot 2014-02-13 at 7.19.44 PM.png](https://bitbucket.org/repo/k7kBAM/images/3963942310-Screen%20Shot%202014-02-13%20at%207.19.44%20PM.png)
