@@ -13,7 +13,7 @@
 5. [Heatmap specific parameters](Heatmaps)
 6. [Output files and batch operations](Output files and batch operations)
 7. [**Error messages explained**](Errors explained)
-7. [**Version History**](Version History)
+7. [**Version history**](Version History)
 8. [Feature requests and bugs reporting](#markdown-header-issues-and-bugs)
 9. [Source code and related projects](#markdown-header-source-code)
 10. [References](#markdown-header-references)
