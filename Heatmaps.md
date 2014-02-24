@@ -15,7 +15,7 @@ Sample report:
 
 ```
 #!
-chromosome	start	end		width	strand	metadata_group	original_order	ClusterID
+chromosome	start	end			width	strand	metadata_group	original_order	ClusterID
 chrI		9065087	9070286		5200	+	g1		1		3
 chrI		5171285	5175522		4238	-	g1		2		5
 chrI		9616508	9618109		1602	-	g1		3		2
