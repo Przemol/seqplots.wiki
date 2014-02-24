@@ -5,7 +5,7 @@ Users can download a feature data annotated with cluster IDs. The file is in CSV
 * ```chromosome``` - the name of chromosome, contig or scaffold
 * ```start``` - start of the feature (1 based chromosomal coordinate)
 * ```end``` - end of the feature (1 based chromosomal coordinate)	
-* ```width``` width of the feature in base pairs
+* ```width``` - width of the feature in base pairs
 * ```strand``` - strand	of the feature
 * ```metadata_...``` - the annotation columns driven from original GFF/BED e.g. gene name, score, group 
 * ```original_order``` - number of feature (row) in GFF/BED, can be used to restore original order after sorting on cluster ID
