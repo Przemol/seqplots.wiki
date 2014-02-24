@@ -1,6 +1,6 @@
 ## Cluster report
 
-Users can download a feature data annotated with cluster IDs and original order of the file. The file is in CSV format (editable in Excel) and contains following columns:
+Users can download a feature data annotated with cluster IDs. The file is in CSV format (editable in Excel) and contains following columns:
 
 * ```chromosome``` - the name of chromosome, contig or scaffold
 * ```start``` - start of the feature (1 based chromosomal coordinate)
