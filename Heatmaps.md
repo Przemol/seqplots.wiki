@@ -1,15 +1,15 @@
 ## Cluster report
 
-Users can download a feature data annotated with cluster IDs and original order of the file.  
+Users can download a feature data annotated with cluster IDs and original order of the file. The file is in CSV format (editable in Excel) and contains following columns:
 
-* chromosome	
-* start	
-* end	
-* width	
-* strand	
-* metadata_...	
-* original_order	
-* ClusterID
+* ```chromosome``` - the name of chromosome, contig or scaffold
+* ```start``` - start of the feature (1 based chromosomal coordinate)
+* ```end``` - end of the feature (1 based chromosomal coordinate)	
+* ```width``` width of the feature in base pairs
+* ```strand``` - strand	of the feature
+* ```metadata_...``` - the annotation columns driven from original GFF/BED e.g. gene name, score, group 
+* ```original_order``` - number of feature (row) in GFF/BED, can be used to restore original order after sorting on cluster ID
+* ```ClusterID``` - the numeric ID of the cluster, topmost cluster on heatmap annotated with 1, and the buttom cluster with k, where k equals to number of clusters selected [k-means]
 
 Sample report:
 
