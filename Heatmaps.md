@@ -9,9 +9,9 @@ Users can download a feature data annotated with cluster IDs. The file is in CSV
 * ```strand``` - strand	of the feature
 * ```metadata_...``` - the annotation columns driven from original GFF/BED e.g. gene name, score, group 
 * ```originalOrder``` - number of feature (row) in GFF/BED, can be used to restore original order after sorting on cluster ID
-* ```ClusterID``` - the numeric ID of the cluster, topmost cluster on heatmap annotated with 1, and the buttom cluster with k, where k equals to number of clusters selected [k-means]
-* ```SortingOrder``` - 
-* ```FinalOrder``` - 
+* ```ClusterID``` - the numeric ID of the cluster, topmost cluster on heatmap annotated with 1, and the bottom cluster with k, where k equals to number of clusters selected, exported only if clustering is enabled
+* ```SortingOrder``` - the order imposed on heatmap by sorting by mean row(s) values, exported only if sorting is enabled
+* ```FinalOrder``` -  the final order of heatmap's rows, this can be influenced by sorting and clustering; 1 indicates topmost row
 
 Sample report:
 
