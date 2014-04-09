@@ -18,8 +18,8 @@ Sample report:
 ```
 #!
 chromosome	start	end		width	strand	metadata_group	originalOrder	ClusterID	SortingOrder	FinalOrder
-chrI		9065087	9070286	5200	+		g1				1				3			1				1
-chrI		5171285	5175522	4238	-		g1				2				5
-chrI		9616508	9618109	1602	-		g1				3				2
-chrI		3608395	3611844	3450	+		g1				4				3
+chrI		9065087	9070286	5200	+		g1				1				1			1				1
+chrI		5171285	5175522	4238	-		g1				2				3			50				43
+chrI		9616508	9618109	1602	-		g1				3				3			13				43
+chrI		3608395	3611844	3450	+		g1				4				3			11				12
 ```
