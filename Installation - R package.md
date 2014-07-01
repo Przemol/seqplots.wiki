@@ -1,16 +1,29 @@
 # R package #
 
-> R package installation is the best way to use SeqPlots for people who have R software installed. 
+> R package installation is the best way to use SeqPlots on desktop computers when R software installed or the operating system is Windows or Linux. SeqPlots runs or all platforms supporting R.
 
 ### System requirements
-* Mac OS X Snow Leopard (10.6) or higher
-* The X Window System - installation required for Mac OS X Mountain Lion (10.8) - http://support.apple.com/kb/ht5293
+* R 3.1 or higher 
 
 ### **Installation**
-1. Downaload the installation disk image from http://bitbucket.org/przemol/seqplots/downloads/SeqPlots_0.9.1.dmg
-2. Double-click on DMG file  to mount the image
-3. Drag and drop SeqPlots.app to applications
-> ![Screenshot 2014-07-01 15.08.42.png](https://bitbucket.org/repo/k7kBAM/images/3478722245-Screenshot%202014-07-01%2015.08.42.png)
+
+```
+#!r
+
+install.packages('devtools')
+devtools::install_bitbucket('')
+```
+
+
+While available on Bioconductor:
+
+```
+#!r
+
+source("http://bioconductor.org/biocLite.R")
+biocLite("SeqPlots")
+```
+
 
 ### **Usage**
 After starting SeqPlots the welcome screen displaying software version, currently installed genomes and data folder location would appear. 
