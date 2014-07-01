@@ -13,11 +13,13 @@
 > ![Screenshot 2014-07-01 15.08.42.png](https://bitbucket.org/repo/k7kBAM/images/3478722245-Screenshot%202014-07-01%2015.08.42.png)
 
 ### Usage
-1. After starting SeqPlots the welcome screen displaying software version, currently installed genomes and data folder location would appear. 
-> ![Screenshot 2014-07-01 15.20.43.png](https://bitbucket.org/repo/k7kBAM/images/759079786-Screenshot%202014-07-01%2015.20.43.png)
-
-
-This screen gives you three options:
+After starting SeqPlots the welcome screen displaying software version, currently installed genomes and data folder location would appear. 
+> ![Screenshot 2014-07-01 15.21.52.png](https://bitbucket.org/repo/k7kBAM/images/3209579872-Screenshot%202014-07-01%2015.21.52.png)
+This screen allows you to set up following options:
+* Change your data location folder (by default your home directory will be used)
+* Install new genomes. Using this option requires Internet connection. Corresponding genome packages are required before uploading the files for plotting. Full list of supported genomes is avilable here: http://www.bioconductor.org/packages/release/BiocViews.html#___BSgenome
+> ![Screenshot 2014-07-01 15.29.31.png](https://bitbucket.org/repo/k7kBAM/images/3935983808-Screenshot%202014-07-01%2015.29.31.png)
+Press start to initiate SeqPlots. If initiation was successful the user interface should open in your default web browser.
 
 
 
