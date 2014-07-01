@@ -1,11 +1,12 @@
 # R package #
 
-> R package installation is the best way to use SeqPlots on desktop computers when R software installed or the operating system is Windows or Linux. SeqPlots runs or all platforms supporting R.
+> R package installation is the best way to use SeqPlots on desktop computers when operating system is Windows or Linux. It would be also a method of choice if R software is already installed. SeqPlots runs or all platforms supporting R.
 
 ### System requirements
 * R 3.1 or higher 
 
 ### **Installation**
+From R prompt run:
 
 ```
 #!r
