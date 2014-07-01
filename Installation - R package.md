@@ -11,7 +11,7 @@
 #!r
 
 install.packages('devtools')
-devtools::install_bitbucket('')
+devtools::install_bitbucket(repo='SeqPlots_Rpackage', username='przemol', auth_user='przemol', password=readline('Password? '))
 ```
 
 
