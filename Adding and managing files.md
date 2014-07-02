@@ -1,3 +1,4 @@
-# Adding and managing files #
+Adding and managing files
+=========================
 
-Pressing the ``Add Files``
+Pressing the `Add Files` button brings yup 
