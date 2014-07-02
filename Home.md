@@ -16,7 +16,7 @@
 9. [**Version history**](Version History)
 10. [Feature requests and bugs reporting](#markdown-header-issues-and-bugs)
 11. [Source code and related projects](#markdown-header-source-code)
-12. [Explanation of terms used in documentation](Therms)
+12. [Explanation of terms used in documentation](Terms)
 13. [References](#markdown-header-references)
 
 ####Summary
