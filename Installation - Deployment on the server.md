@@ -1,24 +1,18 @@
 # Deployment on the server #
-> The server version is design to be used by advanced users, who would like to provide shared SeqPlots service to a group of people.
+> The server version is designed to be used by advanced users, who would like to provide shared SeqPlots service to a group of people.
 
 ##### System requirements
-* R 3.1 or higher 
+* R 3.1 or higher
+* Shiny Server 1.0  
 
 
 ## **Installation**
-From R prompt run:
+1. Install and configure the Shiny Server by following the instructions on https://github.com/rstudio/shiny-server
+2. Install SeqPlots R package and dependences by following the instruction here [here](Installation%20-%20R%20package)
+3. Copy SeqPlots files to Shiny Server application folder
 ```
-#!r
-install.packages('devtools')
-devtools::install_bitbucket(repo='SeqPlots_Rpackage', username='przemol', auth_user='przemol', password=readline('Password? '), ref ='dev', dependencies="Depends")
-```
-
-While available on Bioconductor:
-
-```
-#!r
-source("http://bioconductor.org/biocLite.R")
-biocLite("SeqPlots")
+#!sh
+cp -r $(Rscript -e "cat(system.file('seqplots', package='seqplots'))") /srv/shiny-server/
 ```
 
 ## **Usage**
