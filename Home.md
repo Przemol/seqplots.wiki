@@ -7,7 +7,7 @@
     * **[Mac OS X app](Installation - Mac OS X app)**
     * **[R package](Installation - R package)**
     * **[Deployment on the server](Installation - Deployment on the server)**
-3. [Adding and managing files](Adding and managing files)
+3. [**Adding and managing files**](Adding and managing files)
 3. [Running the plot-set jobs](Running the plot-set jobs)
 4. [Viewing and manipulating plots](Viewing and manipulating plots)
 5. [**Heatmaps**](Heatmaps)
