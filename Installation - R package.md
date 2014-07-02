@@ -1,6 +1,6 @@
 # R package #
 
-> R package installation is the best way to use SeqPlots on desktop computers when operating system is Windows or Linux. It would be also a method of choice if R software is already installed. SeqPlots runs or all platforms supporting R.
+> R package is the best way to use SeqPlots on desktop computers when operating system is Windows or Linux. It is also the recommended method for R users Mac OS X.
 
 ### System requirements
 * R 3.1 or higher 
@@ -27,18 +27,36 @@ biocLite("SeqPlots")
 
 
 ### **Usage**
-After starting SeqPlots the welcome screen displaying software version, currently installed genomes and data folder location would appear. 
-> ![Screenshot 2014-07-01 15.21.52.png](https://bitbucket.org/repo/k7kBAM/images/3209579872-Screenshot%202014-07-01%2015.21.52.png)
 
-This screen allows you to set up following options:
+```
+#!r
 
-* Change your data location folder (by default your home directory will be used)
-* Install new genomes. Using this option requires Internet connection. Corresponding genome packages are required before uploading the files for plotting. Full list of supported genomes is avilable here: http://www.bioconductor.org/packages/release/BiocViews.html#___BSgenome
+library(seqplots)
+seqplots()
+```
+
+
+If initiation was successful the user interface should open in your default web browser. For further usage please refer to [quick start guide](Quick%20start) or specific chapters of [documentation](..).
+
+The seqplots function accepts "root" argument, which allows to change the data location folder (by default your home directory will be used), e.g.:
+
+
+```
+#!r
+
+seqplots(root='/path/to/data/location')
+```
+
+Genomic packages can be install using standard bioconductor installer (Internet connection required). 
+
+Corresponding genome packages are required before uploading the files for plotting. 
+
+
+ Full list of supported genomes is avilable here: http://www.bioconductor.org/packages/release/BiocViews.html#___BSgenome
 > ![Screenshot 2014-07-01 15.29.31.png](https://bitbucket.org/repo/k7kBAM/images/3935983808-Screenshot%202014-07-01%2015.29.31.png)
 
-Press **START** button to initiate SeqPlots. If initiation was successful the user interface should open in your default web browser.
+Press **START** button to initiate SeqPlots. 
 
-For further usage please refer to [quick start guide](Quick%20start) or specific chapters of [documentation](..).
 
 
 The window in the background allows you to asses if SeqPlots is running properly and exit the application at any moment.
