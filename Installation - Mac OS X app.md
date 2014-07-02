@@ -1,18 +1,17 @@
 # Mac OS X app #
-
 > Mac OS X bundle is an easy way to use SeqPlots for Mac OS X users. It contains R binaries and packages that SeqPlost depends on. Additionally, the reference sequences for *Caenorhabditis elegans* is included. The sequences for other popular model organisms can be downloaded using graphical user interface.
 
-### System requirements
+##### System requirements
 * Mac OS X Snow Leopard (10.6) or higher
 * The X Window System - installation required for Mac OS X Mountain Lion (10.8) - http://support.apple.com/kb/ht5293
 
-### **Installation**
+## **Installation**
 1. Downaload the installation disk image from http://bitbucket.org/przemol/seqplots/downloads/SeqPlots_0.9.1.dmg
 2. Double-click on DMG file  to mount the image
 3. Drag and drop SeqPlots.app to applications
 > ![Screenshot 2014-07-01 15.08.42.png](https://bitbucket.org/repo/k7kBAM/images/3478722245-Screenshot%202014-07-01%2015.08.42.png)
 
-### **Usage**
+## **Usage**
 After starting SeqPlots the welcome screen displaying software version, currently installed genomes and data folder location would appear. 
 > ![Screenshot 2014-07-01 15.21.52.png](https://bitbucket.org/repo/k7kBAM/images/3209579872-Screenshot%202014-07-01%2015.21.52.png)
 
