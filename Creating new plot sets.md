@@ -21,5 +21,5 @@ Setting up plot options
 
 The set of options controlling the plot settings is available below the file grid/motif option:
 
-1. **`Choose the plot type`** - 
-    * *point features*
+1. **`Choose the plot type`** - this radio box determines the mode of plots
+    * *point features* - plot a range around feature start or end depending on it's directionality, see [explanations](Terms)
