@@ -6,14 +6,14 @@
 
 
 ## **Installation**
-* From R prompt run:
+From R prompt run:
 
-```
+    ```
 #!r
 install.packages('devtools')
 devtools::install_bitbucket(repo='SeqPlots_Rpackage', username='przemol', auth_user='przemol', password=readline('Password? '), ref ='dev', dependencies="Depends")
 ```
-* While available on Bioconductor:
+While available on Bioconductor:
 
 ```
 #!r
