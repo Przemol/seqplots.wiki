@@ -46,3 +46,7 @@ biocLite("BSgenome.Hsapiens.UCSC.hg19")
 ```
 Corresponding genome packages are required before uploading the files for plotting. 
 Full list of supported genomes is avilable here: http://www.bioconductor.org/packages/release/BiocViews.html#___BSgenome
+
+--------------------------------
+##### Alternative installation
+SeqPlots can be directly cloned into Shiny Server application folder from git repository by using `git clone https://przemol@bitbucket.org/przemol/seqplots.git`. 
