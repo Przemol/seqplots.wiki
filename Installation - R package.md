@@ -29,18 +29,16 @@ library(seqplots)
 seqplots()
 ```
 If initiation was successful the user interface should open in your default web browser. For further usage please refer to [quick start guide](Quick%20start) or specific chapters of [documentation](..).
-  
-  
 
+-------------
 ##### Options
   The seqplots function accepts "root" argument, which allows to change the data location folder (by default your home directory will be used), e.g.:
 ```
 #!r
 seqplots(root='/path/to/data/location')
 ```
-##
-  
 
+--------------------------------
 ##### Additional genome packages
 Genomic packages can be installed using standard bioconductor installer (Internet connection required). For example, to instal human reference genome (hg19):
 
