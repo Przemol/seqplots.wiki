@@ -2,7 +2,7 @@
 
 > R package is the best way to use SeqPlots on desktop computers when operating system is Windows or Linux. It is also the recommended method for R users Mac OS X.
 
-### System requirements
+##### System requirements
 * R 3.1 or higher 
 
 
