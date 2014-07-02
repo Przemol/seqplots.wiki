@@ -6,7 +6,7 @@
 
 
 ## **Installation**
-  From R prompt run:
+From R prompt run:
 
 ```
 #!r
