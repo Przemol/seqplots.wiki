@@ -5,6 +5,7 @@
 ### System requirements
 * R 3.1 or higher 
 
+
 ### **Installation**
 From R prompt run:
 
@@ -47,7 +48,15 @@ The seqplots function accepts "root" argument, which allows to change the data l
 seqplots(root='/path/to/data/location')
 ```
 
-Genomic packages can be install using standard bioconductor installer (Internet connection required). 
+Genomic packages can be installed using standard bioconductor installer (Internet connection required). For example, to instal human reference genome (hg19):
+
+```
+#!r
+
+source("http://bioconductor.org/biocLite.R")
+biocLite("BSgenome.Hsapiens.UCSC.hg19")
+```
+
 
 Corresponding genome packages are required before uploading the files for plotting. 
 
