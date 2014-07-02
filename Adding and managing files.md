@@ -19,6 +19,9 @@ Files must be formatted according to UCSC guidelines. All widely used chromosome
 
 ------------------------------------------------------------------
 
+Adding files
+------------
+
 Pressing the `Add files` button brings up **file upload modal**.
 
 > ![Screenshot 2014-07-02 21.52.02.png](https://bitbucket.org/repo/k7kBAM/images/222306480-Screenshot%202014-07-02%2021.52.02.png) 
@@ -33,5 +36,11 @@ The contents of the text field can be copied across files by clicking the icon l
 
 > ![Screenshot 2014-07-02 22.03.54.png](https://bitbucket.org/repo/k7kBAM/images/273357120-Screenshot%202014-07-02%2022.03.54.png)
 
-There are `Start` and `Cancel` buttons available for each file. Pressing them start the upload process and removes the file from upload list respectively. To apply these operations to all files simultaneously, press  `Start upload` or `Cancel upload` buttons at the top of **file upload modal**.
+There are `Start` and `Cancel` buttons available for each file. Pressing them start the upload process and removes the file from upload list respectively. To apply these operations to all files simultaneously, press  `Start upload` or `Cancel upload` buttons at the top of **file upload modal**. 
 
+During the upload process the progress bar and upload speed information are being displayed. After the upload is completed SeqPlots gives a feedback. in case of unsuccessful upload the informative error message is given. The errors can occur when the file was misformatted or chromosome names did not matched the reference genome. For more information please refer to [errors documantation](Errors%20explained)
+
+> ![Screenshot 2014-07-02 22.25.59.png](https://bitbucket.org/repo/k7kBAM/images/2597297486-Screenshot%202014-07-02%2022.25.59.png)
+
+Downloading and removing files
+------------------------------
