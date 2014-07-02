@@ -29,7 +29,7 @@ The set of options controlling the plot settings is available below the file gri
 3. **`Ignore strand`** - the directionality (strand) will be ignored, that its `+`, `-` and `*` ranges will be centered on start and plotted in the same direction
 4. **`Ignore zeros`** - the signal values equal to 0 in the track will be ignored, that is will be excluded from mean and errors calculation
 5. **`Calculate heatmap`** - this checkbox determines if heat map matrix should be saved; uncheck it will speed up calculation calculation, but only average plots will be feasible in this plot set.
-6. **`Plotting distances in [bp]`** - the distances in to be plotted
-    * *`Upsteram`* - 
-    * *`Anchored`* - 
-    * *`Downstream`* - 
+6. **`Plotting distances in [bp]`** - the distances in to be plotted:
+    * *`Upsteram`* - the plotting distance in base pairs upstream to the feature 
+    * *`Anchored`* - the pseudo-length, to which the features will be extended or shrunk using linear approximation (only for anchored plots)
+    * *`Downstream`* - the plotting distance in base pairs downstream to the feature  
