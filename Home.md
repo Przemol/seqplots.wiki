@@ -8,15 +8,16 @@
     * **[R package](Installation - R package)**
     * **[Deployment on the server](Installation - Deployment on the server)**
 3. [**Adding and managing files**](Adding and managing files)
-3. [**Creating new plot sets**](Creating new plot sets)
-4. [Viewing and manipulating plots](Viewing and manipulating plots)
-5. [**Heatmaps**](Heatmaps)
-6. [Output files and batch operations](Output files and batch operations)
-7. [**Error messages explained**](Errors explained)
-7. [**Version history**](Version History)
-8. [Feature requests and bugs reporting](#markdown-header-issues-and-bugs)
-9. [Source code and related projects](#markdown-header-source-code)
-10. [References](#markdown-header-references)
+4. [**Creating new plot sets**](Creating new plot sets)
+5. [Viewing and manipulating plots](Viewing and manipulating plots)
+6. [**Heatmaps**](Heatmaps)
+7. [Output files and batch operations](Output files and batch operations)
+8. [**Error messages explained**](Errors explained)
+9. [**Version history**](Version History)
+10. [Feature requests and bugs reporting](#markdown-header-issues-and-bugs)
+11. [Source code and related projects](#markdown-header-source-code)
+12. [Explanation of terms used in documentation](Therms)
+13. [References](#markdown-header-references)
 
 ####Summary
 The SeqPlots is universal, web browser based tool for plotting average track signal (e.g. reads coverage) and sequence motif density over user specified genomic features. The data are visualized on linear plot, with error estimates as fields, or as series of heatmaps that can be sorted and clustered. The dual-purpose implementation allows running the software locally on desktop or deploying it on server. The unique features of our software are collaboration and data sharing capabilities, as well as ability to store pre-calculated result matrixes, that combine many sequencing experiments and in-silico generated tracks with multiple different features. These binaries can be further used to generate new combination plots on fly, run automated batch operations or share with colleagues, who can adjust their plotting parameters without loading actual tracks and recalculating numeric values.
