@@ -21,8 +21,15 @@ Setting up plot options
 
 The set of options controlling the plot settings is available below the file grid/motif option:
 
-1. **`Choose the plot type`** - this radio box determines the mode of plots
+1. **`Bin track @ [bp]:`** - this numeric input determines the resolution of data acquisition; the default value 10 means that 10bp intervals within the plotting range will be summarized by calculating the mean. Higher values increases the speed of calculation and produces smoother plots. See the [explanations](Terms).
+2. **`Choose the plot type`** - this radio box determines the mode of plots
     * *`Point Features`* - plot a range around feature start or end depending on it's directionality, see [explanations](Terms)
     * *`Midpoint Features`* - calculates the middle point of the feature and plot a range around it 
     * *`Anchored Features`* - scale the features to given pseudo-length and plots the range upstream of the beginning and downstream of the end
-2.
+3. **`Ignore strand`** -
+4. **`Ignore zeros`** -
+5. **`Calculate heatmap`** -
+6. **`Plotting distances in [bp]`** -
+    * *`Upsteram`* - 
+    * *`Anchored`* - 
+    * *`Downstream`* - 
