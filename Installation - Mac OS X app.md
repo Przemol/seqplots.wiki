@@ -4,7 +4,6 @@
 
 ##### System requirements
 * Mac OS X Snow Leopard (10.6) or higher
-* The X Window System - installation required for Mac OS X Mountain Lion (10.8) - http://support.apple.com/kb/ht5293
 
 ## **Installation**
 1. Downaload the installation disk image from http://bitbucket.org/przemol/seqplots/downloads/SeqPlots_0.9.1.dmg
