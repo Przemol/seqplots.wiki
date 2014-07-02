@@ -49,7 +49,28 @@ Full list of supported genomes is avilable here: http://www.bioconductor.org/pac
 
 ------------------------------
 ##### Alternative installation
-SeqPlots can be directly cloned into Shiny Server application folder from git repository by using `git clone https://przemol@bitbucket.org/przemol/seqplots.git`. The following dependences must be installed in R:
+SeqPlots can be directly cloned into Shiny Server application folder from git repository by using `git clone https://przemol@bitbucket.org/przemol/seqplots.git`. The data location can be set up with following R code:
+
+```
+#!r
+root <- /data/location
+dir.create(root)
+setwd(root)
+require(RSQLite)
+sqlite <- dbDriver("SQLite")
+con <- dbConnect(sqlite, dbname = "files.sqlite")
+        dbGetQuery(con, "CREATE TABLE files (id INTEGER PRIMARY KEY ASC, name TEXT UNIQUE, ctime TEXT, type TEXT, format TEXT, genome TEXT, user TEXT, comment TEXT)")
+if (!dbListTables(con) == "files") 
+    warning("Database not created!")
+dbDisconnect(con)
+if (!all(sapply(c("removedFiles", "files", "publicFiles", "tmp"), dir.create))) 
+    warning("Folders not created!")
+message("\nData loaction: ", root)
+```
+
+
+
+The following dependences must be installed in R:
 ```
               package  version
 1              shiny   0.10.0
