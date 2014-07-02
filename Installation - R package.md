@@ -6,14 +6,14 @@
 
 
 ## **Installation**
-From R prompt run:
+* From R prompt run:
 
 ```
 #!r
 install.packages('devtools')
 devtools::install_bitbucket(repo='SeqPlots_Rpackage', username='przemol', auth_user='przemol', password=readline('Password? '), ref ='dev', dependencies="Depends")
 ```
-While available on Bioconductor:
+* While available on Bioconductor:
 
 ```
 #!r
@@ -22,13 +22,13 @@ biocLite("SeqPlots")
 ```
 
 ## **Usage**
-From R prompt run:
+* From R prompt run:
 ```
 #!r
 library(seqplots)
 seqplots()
 ```
-If initiation was successful the user interface should open in your default web browser. For further usage please refer to [quick start guide](Quick%20start) or specific chapters of [documentation](..).
+    If initiation was successful the user interface should open in your default web browser. For further usage please refer to [quick start guide](Quick%20start) or specific chapters of [documentation](..).
 
 -------------
 ##### Options
