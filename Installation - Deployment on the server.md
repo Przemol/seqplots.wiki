@@ -3,7 +3,7 @@
 
 ##### System requirements
 * R 3.1 or higher
-* Shiny Server 1.0  
+* Shiny Server 1.0 or higher
 
 
 ## **Installation**
