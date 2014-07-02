@@ -14,7 +14,7 @@
 
 ## **Usage**
 After starting SeqPlots the welcome screen displaying software version, currently installed genomes and data folder location would appear. 
-*
+1.
     ![Screenshot 2014-07-01 15.21.52.png](https://bitbucket.org/repo/k7kBAM/images/3209579872-Screenshot%202014-07-01%2015.21.52.png)
 
 This screen allows you to set up following options:
