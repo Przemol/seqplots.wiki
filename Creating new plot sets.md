@@ -26,10 +26,10 @@ The set of options controlling the plot settings is available below the file gri
     * *`Point Features`* - plot a range around feature start or end depending on it's directionality, see [explanations](Terms)
     * *`Midpoint Features`* - calculates the middle point of the feature and plot a range around it 
     * *`Anchored Features`* - scale the features to given pseudo-length and plots the range upstream of the beginning and downstream of the end
-3. **`Ignore strand`** -
-4. **`Ignore zeros`** -
-5. **`Calculate heatmap`** -
-6. **`Plotting distances in [bp]`** -
+3. **`Ignore strand`** - the directionality (strand) will be ignored, that its `+`, `-` and `*` ranges will be centered on start and plotted in the same direction
+4. **`Ignore zeros`** - the signal values equal to 0 in the track will be ignored, that is will be excluded from mean and errors calculation
+5. **`Calculate heatmap`** - this checkbox determines if heat map matrix should be saved; uncheck it will speed up calculation calculation, but only average plots will be feasible in this plot set.
+6. **`Plotting distances in [bp]`** - the distances in to be plotted
     * *`Upsteram`* - 
     * *`Anchored`* - 
     * *`Downstream`* - 
