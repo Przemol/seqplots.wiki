@@ -1,4 +1,7 @@
 # Mac OS X app #
+
+->THIS TEXT IS IN THE CENTER!<- 
+
 > Mac OS X bundle is an easy way to use SeqPlots for Mac OS X users. It contains R binaries and packages that SeqPlost depends on. Additionally, the reference sequences for *Caenorhabditis elegans* is included. The sequences for other popular model organisms can be downloaded using graphical user interface.
 
 ##### System requirements
