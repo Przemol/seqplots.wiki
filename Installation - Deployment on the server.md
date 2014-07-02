@@ -11,7 +11,7 @@
 
 2\. Install SeqPlots R package and dependences by following the instruction here [here](Installation%20-%20R%20package)
 
-3\. Copy SeqPlots files to Shiny Server application folder
+3\. Copy SeqPlots files to Shiny Server application folder:
 ```
 cp -r $(Rscript -e "cat(system.file('seqplots', package='seqplots'))") /srv/shiny-server/
 ```
@@ -20,7 +20,7 @@ cp -r $(Rscript -e "cat(system.file('seqplots', package='seqplots'))") /srv/shin
 #!r 
 seqplots(root='/path/to/data/location')
 ```
-5\. Edit first line of `/srv/shiny-server/shiny/server_config.R`, so the environment variable `root` matches the **data location**, .e.g.; 
+5\. Edit first line of `/srv/shiny-server/shiny/server_config.R`, so the environment variable `root` matches the **data location**; for example:
 
 ```
 #!r
