@@ -23,7 +23,7 @@ biocLite("SeqPlots")
 
 ## **Usage**
 From R prompt run:
-> ```
+```
 #!r
 library(seqplots)
 seqplots()
