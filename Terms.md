@@ -2,7 +2,9 @@
 
     For example, in BED format this information is stored in following text tab delimited format: `chr7    127471196  127472363  .  .  +`
 
+
 * "**directionality**" - the strand of genomic feature, determining if the plotting range should be anchored around the star or and, and the direction in which signal is being processed to create the average track or heatmap.
+
 
 * "**track**" - the file assigning the continuous signal (score) to genomic locations across the chromosomes.
 
