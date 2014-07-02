@@ -13,8 +13,7 @@ install.packages('devtools')
 devtools::install_bitbucket(repo='SeqPlots_Rpackage', username='przemol', auth_user='przemol', password=readline('Password? '), ref ='dev', dependencies="Depends")
 ```
 
-While available on Bioconductor:
-
+To install this package, start R and enter:
 ```
 #!r
 source("http://bioconductor.org/biocLite.R")
