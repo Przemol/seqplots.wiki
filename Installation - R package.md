@@ -28,7 +28,7 @@ From R prompt run:
 library(seqplots)
 seqplots()
 ```
-If initiation was successful the user interface should open in your default web browser. For further usage please refer to [quick start guide](Quick%20start) or specific chapters of [documentation](..).
+After a successful initiation the user interface will be opened in your default web browser. For further usage please refer to [quick start guide](Quick%20start) or specific chapters of [documentation](..).
 
 -------------
 ##### Options
