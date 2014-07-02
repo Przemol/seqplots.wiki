@@ -4,11 +4,13 @@ Adding and managing files
 ##### Supported file formats
 
 Tracks:
+
 * BigWig - http://genome.ucsc.edu/FAQ/FAQformat.html#format6.1
 * Wigggle - http://genome.ucsc.edu/goldenPath/help/wiggle.html
 * BedGrapg - http://genome.ucsc.edu/goldenPath/help/bedgraph.html
 
-Features
+Features:
+
 * BED - http://genome.ucsc.edu/FAQ/FAQformat.html#format1
 * GFF - http://genome.ucsc.edu/FAQ/FAQformat.html#format3
 * GTF (with .gff extantion) - http://genome.ucsc.edu/FAQ/FAQformat.html#format4
