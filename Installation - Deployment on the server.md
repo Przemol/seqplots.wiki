@@ -10,7 +10,9 @@
 1. Install and configure the Shiny Server by following the instructions on https://github.com/rstudio/shiny-server
 2. Install SeqPlots R package and dependences by following the instruction here [here](Installation%20-%20R%20package)
 3. Copy SeqPlots files to Shiny Server application folder
-    ```cp -r $(Rscript -e "cat(system.file('seqplots', package='seqplots'))") /srv/shiny-server/```
+    ```
+cp -r $(Rscript -e "cat(system.file('seqplots', package='seqplots'))") /srv/shiny-server/
+```
 
 4. Set up SeqPlots **data location** by running from R: 
 ```
