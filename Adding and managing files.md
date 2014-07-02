@@ -1,4 +1,4 @@
-![Screenshot 2014-07-02 22.25.59.png](https://bitbucket.org/repo/k7kBAM/images/3847467629-Screenshot%202014-07-02%2022.25.59.png)Adding and managing files
+Adding and managing files
 =========================
 
 ##### Supported file formats
@@ -17,7 +17,7 @@ Features:
 
 Files must be formatted according to UCSC guidelines. All widely used chromosome names conventions are accepted, e.g. for human files either 'chr1' or '1' can be used, however these conventions should not be mixed within single files.
 
-------------------------------------------------------------------
+------------------------------------------------------------------------------------------
 
 Adding files
 ------------
@@ -42,5 +42,10 @@ During the upload process the progress bar and upload speed information are bein
 
 > ![Screenshot 2014-07-02 22.25.59.png](https://bitbucket.org/repo/k7kBAM/images/2597297486-Screenshot%202014-07-02%2022.25.59.png)
 
+To dismiss this modla click on `X` or whatever outside of it.
+
+------------------------------------------------------------------------------------------
+
 Downloading and removing files
 ------------------------------
+Clicking on 
