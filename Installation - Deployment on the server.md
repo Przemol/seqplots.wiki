@@ -14,6 +14,9 @@
 #!sh
 cp -r $(Rscript -e "cat(system.file('seqplots', package='seqplots'))") /srv/shiny-server/
 ```
+5. From R run 
+```#!r seqplots(root='/path/to/data/location')```
+
 
 ## **Usage**
 From R prompt run:
