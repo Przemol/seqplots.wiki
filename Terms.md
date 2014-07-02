@@ -16,3 +16,7 @@ Explanations
     For example, in BedGraph format this information is stored in following text tab delimited format: `chr19 49302300 49302600 -0.75`
 
     ------------------------------------------------------
+
+*  "**reference genome package**" - the R BSgemome package containing the full reference sequence for given species. It is also used to provide universal chromosome names and chromosome lengths taht are used as plotting boundaries.
+
+    ------------------------------------------------------
