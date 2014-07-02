@@ -32,7 +32,7 @@ If initiation was successful the user interface should open in your default web 
   
 
 ##### Options
-The seqplots function accepts "root" argument, which allows to change the data location folder (by default your home directory will be used), e.g.:
+  The seqplots function accepts "root" argument, which allows to change the data location folder (by default your home directory will be used), e.g.:
 ```
 #!r
 seqplots(root='/path/to/data/location')
