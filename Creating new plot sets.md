@@ -22,4 +22,7 @@ Setting up plot options
 The set of options controlling the plot settings is available below the file grid/motif option:
 
 1. **`Choose the plot type`** - this radio box determines the mode of plots
-    * *point features* - plot a range around feature start or end depending on it's directionality, see [explanations](Terms)
+    * *`Point Features`* - plot a range around feature start or end depending on it's directionality, see [explanations](Terms)
+    * *`Midpoint Features`* - calculates the middle point of the feature and plot a range around it 
+    * *`Anchored Features`* - scale the features to given pseudo-length and plots the range upstream of the beginning and downstream of the end
+2.
