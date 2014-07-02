@@ -31,7 +31,7 @@ Sys.setenv('root'='/var/shiny-server/DATA')
 
 
 ## **Usage**
-After successful installation the SeqPlost web GUI will be available at `your_server_name:3838/seqplots_dev/`.
+After successful installation the SeqPlost web GUI will be available at `your_server_name:3838/seqplots/`.
 
 For further usage please refer to [quick start guide](Quick%20start) or specific chapters of [documentation](..).
 
