@@ -4,10 +4,21 @@ Running the plot-set jobs
 The **file collection modal** allows choosing signal tracks and feature files from the collection to calculate average plots and heat maps. Press `New plot set` button to bring it up. If you wish tu upload more files please refer to [adding new files documantation](Adding%20and%20managing%20files).This window have three tabs:
 
 * `Tracks` gather signal files, that is Wiggle, BigWiggle and BedGraph
-* `Features` gather genomic feature files, that is Wiggle, BigWiggle and BedGraph
-
-
-
+* `Features` gather genomic feature files, that is BED, GFF and GTF
+* `Sequence features` allows to set up the sequence motif density track
 
 > ![Screenshot 2014-07-02 22.39.58.png](https://bitbucket.org/repo/k7kBAM/images/55607231-Screenshot%202014-07-02%2022.39.58.png)
 
+Selecting files
+---------------
+
+Both `Tracks` and `Features` tabs allow to review all the information about files, filter them and sort by any column. The "Search:" dialog allows to quickly filter the files by any field, while dropdowns below the file grid allow for more advanced filtering on specific columns. 
+
+Files are selected by clicking on file name, or any other part of the row beside `Show comment` and `Download` or `Remove` buttons. Chosen files are highlighted in light blue. Clicking the file name again will cancel the selection. At least one signal track or motif and one feature file must be selected before starting the calculation.
+
+Setting up plot options
+-----------------------
+
+The set of options controlling the plot settings is available below the file grid/motif option:
+
+1. 'Choose the plot type'
