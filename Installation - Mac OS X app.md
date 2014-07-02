@@ -9,7 +9,7 @@
 1. Downaload the installation disk image from http://bitbucket.org/przemol/seqplots/downloads/SeqPlots_0.9.1.dmg
 2. Double-click on DMG file  to mount the image
 3. Drag and drop SeqPlots.app to applications
-> ![Screenshot 2014-07-01 15.08.42.png](https://bitbucket.org/repo/k7kBAM/images/3478722245-Screenshot%202014-07-01%2015.08.42.png)
+    ![Screenshot 2014-07-01 15.08.42.png](https://bitbucket.org/repo/k7kBAM/images/3478722245-Screenshot%202014-07-01%2015.08.42.png)
 
 ## **Usage**
 After starting SeqPlots the welcome screen displaying software version, currently installed genomes and data folder location would appear. 
