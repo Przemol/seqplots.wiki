@@ -14,12 +14,12 @@
 #!sh
 cp -r $(Rscript -e "cat(system.file('seqplots', package='seqplots'))") /srv/shiny-server/
 ```
-5. Set up SeqPlots **data location** by running from R: 
+5\. Set up SeqPlots **data location** by running from R: 
 ```
 #!r 
 seqplots(root='/path/to/data/location')
 ```
-6. Edit first line of `/srv/shiny-server/shiny/server_config.R`, so the environment variable `root` matches the **data location**, .e.g.; 
+6\. Edit first line of `/srv/shiny-server/shiny/server_config.R`, so the environment variable `root` matches the **data location**, .e.g.; 
 
 ```
 #!r
