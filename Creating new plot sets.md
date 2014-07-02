@@ -22,3 +22,4 @@ Setting up plot options
 The set of options controlling the plot settings is available below the file grid/motif option:
 
 1. ```Choose the plot type```
+    * *point features*
