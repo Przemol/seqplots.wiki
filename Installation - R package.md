@@ -5,7 +5,7 @@
 * R 3.1 or higher 
 
 
-### **Installation**
+## **Installation**
 From R prompt run:
 
 ```
@@ -21,31 +21,22 @@ source("http://bioconductor.org/biocLite.R")
 biocLite("SeqPlots")
 ```
 
-### **Usage**
+## **Usage**
 From R prompt run:
 ```
 #!r
-
 library(seqplots)
 seqplots()
 ```
-
-
 If initiation was successful the user interface should open in your default web browser. For further usage please refer to [quick start guide](Quick%20start) or specific chapters of [documentation](..).
 
-###
 
 ##### Options
-
 The seqplots function accepts "root" argument, which allows to change the data location folder (by default your home directory will be used), e.g.:
-
-
 ```
 #!r
-
 seqplots(root='/path/to/data/location')
 ```
-
 ##
 
 ##### Additional genome packages
@@ -53,9 +44,7 @@ Genomic packages can be installed using standard bioconductor installer (Interne
 
 ```
 #!r
-
 source("http://bioconductor.org/biocLite.R")
 biocLite("BSgenome.Hsapiens.UCSC.hg19")
 ```
-
 Corresponding genome packages are required before uploading the files for plotting. Full list of supported genomes is avilable here: http://www.bioconductor.org/packages/release/BiocViews.html#___BSgenome
