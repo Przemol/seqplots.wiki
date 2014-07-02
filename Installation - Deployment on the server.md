@@ -31,21 +31,9 @@ Sys.setenv('root'='/var/shiny-server/DATA')
 
 
 ## **Usage**
-From R prompt run:
-```
-#!r
-library(seqplots)
-seqplots()
-```
-After a successful initiation the user interface will be opened in your default web browser. For further usage please refer to [quick start guide](Quick%20start) or specific chapters of [documentation](..).
+After successful installation the SeqPlost web GUI will be available at `your_server_name:3838/seqplots_dev/`.
 
--------------
-##### Options
-  The seqplots function accepts "root" argument, which allows to change the data location folder (by default your home directory will be used), e.g.:
-```
-#!r
-seqplots(root='/path/to/data/location')
-```
+For further usage please refer to [quick start guide](Quick%20start) or specific chapters of [documentation](..).
 
 --------------------------------
 ##### Additional genome packages
