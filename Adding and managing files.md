@@ -1,4 +1,4 @@
-Adding and managing files
+![Screenshot 2014-07-02 22.25.59.png](https://bitbucket.org/repo/k7kBAM/images/3847467629-Screenshot%202014-07-02%2022.25.59.png)Adding and managing files
 =========================
 
 ##### Supported file formats
@@ -33,6 +33,5 @@ The contents of the text field can be copied across files by clicking the icon l
 
 > ![Screenshot 2014-07-02 22.03.54.png](https://bitbucket.org/repo/k7kBAM/images/273357120-Screenshot%202014-07-02%2022.03.54.png)
 
-There are `Start` and `Cancel` buttons available for each file. Pressing them start the upload process and removes the file from upload list respectively. To apply these operations to all files simutaniously, press  `Start upload` or `Cancel upload` buttons at the top of **file upload modal**.
-
+There are `Start` and `Cancel` buttons available for each file. Pressing them start the upload process and removes the file from upload list respectively. To apply these operations to all files simultaneously, press  `Start upload` or `Cancel upload` buttons at the top of **file upload modal**.
 
