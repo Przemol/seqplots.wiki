@@ -65,4 +65,5 @@ The further option `multi plot grid` controls how many plots will be fitted into
 `Filter names` apply the filtering to auto generated titles (these are dependant on uploaded file names). For example, if you uploaded 100 files starting with "my_experiment_12345_" prefix, it might be beneficial to remove this from plot titles and/or heatmap captions. Putting this string in the `Filter names` will remove the matching fragment of the name.
 
 Finally, pressing `Get PDF` produces the final output file. Please see example below:
-![Screenshot 2014-07-03 23.44.27.png](https://bitbucket.org/repo/k7kBAM/images/728821807-Screenshot%202014-07-03%2023.44.27.png)
+
+> ![Screenshot 2014-07-03 23.44.27.png](https://bitbucket.org/repo/k7kBAM/images/728821807-Screenshot%202014-07-03%2023.44.27.png)
