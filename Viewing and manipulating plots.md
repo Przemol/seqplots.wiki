@@ -36,7 +36,7 @@ Guide lines and data scaling
 
 Controls in this panel controls the display of guide lines and error estimates, and allows to log scale the signal prior to plotting.
 
-* `Transform signal` - if set to `*Log2 transform*` performs log2 transformation of the signal prior to plotting; default setting is `*Do not transform*`
+* `Transform signal` - if set to *`Log2 transform`* performs log2 transformation of the signal prior to plotting; default setting is *`Do not transform`*
 * `Show vertical guide line` - show the vertical line at point 0 - beginning of the feature or midpoint and end of the pseudo-length scaled features (only for anchored plots); turn on by default
 * `Show horizontal guide line` - show the horizontal line at user determined height; turn off by default
 * `Show error estimates` - show error standard error and 95% confidence interval as fields, if turned off only the line representing the mean signal is shown; turn on by default
