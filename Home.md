@@ -27,7 +27,7 @@ The SeqPlots is universal, web browser based tool for plotting average track sig
 
 ####Examples
 
-![heatmap_ex.png](https://bitbucket.org/repo/k7kBAM/images/1431698088-heatmap_ex.png)![lineplot-ex_ex.png](https://bitbucket.org/repo/k7kBAM/images/143463186-lineplot-ex_ex.png)
+![lineplot-ex_ex.png](https://bitbucket.org/repo/k7kBAM/images/143463186-lineplot-ex_ex.png) ![heatmap_ex.png](https://bitbucket.org/repo/k7kBAM/images/1431698088-heatmap_ex.png)
 
 ####Key features
 -	Easy to use (do not require R or shell expertise)
