@@ -17,7 +17,6 @@ Below the plotting buttons are seven panels. On application start the first pane
  
 Titles and axis panel 
 --------------------- 
-![Clipboard06.png](https://bitbucket.org/repo/k7kBAM/images/2242237196-Clipboard06.png)
 
 This panel groups settings influencing the plot main title, axis labels, various font sizes plus vertical and horizontal plot limits.
 
@@ -29,10 +28,11 @@ This panel groups settings influencing the plot main title, axis labels, various
 * `Axis font size` -
 * `Set X-axis limits` -
 * `Set Y-axis limits` -
+
+> ![Clipboard06.png](https://bitbucket.org/repo/k7kBAM/images/2242237196-Clipboard06.png)
 
 Titles and axis panel 
 --------------------- 
-![Clipboard06.png](https://bitbucket.org/repo/k7kBAM/images/2242237196-Clipboard06.png)
 
 This panel groups settings influencing the plot main title, axis labels, various font sizes plus vertical and horizontal plot limits.
 
@@ -45,6 +45,6 @@ This panel groups settings influencing the plot main title, axis labels, various
 * `Set X-axis limits` -
 * `Set Y-axis limits` -
 
-
+![Clipboard06.png](https://bitbucket.org/repo/k7kBAM/images/2242237196-Clipboard06.png)
 ----------------------------------------------------
 > ![download2.png](https://bitbucket.org/repo/k7kBAM/images/1470050557-download2.png)
