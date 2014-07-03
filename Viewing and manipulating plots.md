@@ -10,7 +10,8 @@ After calculating or loading plot set select the pairs of features and tracks/mo
 If at least one pair on **plot array** is selected pressing `Line plot` button produces average plot preview and `Heatmap` button the heatmap preview. Finally, pressing `refresh` button or [RETURN] key from keyboard applies the new selection and options. These operations are done automatically in [reactive mode](AdvancedOptions).
 
 Titles and axis panel 
---------------------- ![Clipboard05.png](https://bitbucket.org/repo/k7kBAM/images/2659621116-Clipboard05.png)
+--------------------- 
+![Clipboard05.png](https://bitbucket.org/repo/k7kBAM/images/2659621116-Clipboard05.png)
 
 Below the plotting buttons are 
  
