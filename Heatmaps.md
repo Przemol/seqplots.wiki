@@ -17,12 +17,14 @@ This tab groups heatmap specific options, that allows to manipulate various data
 
     >  ![inc2.png](https://bitbucket.org/repo/k7kBAM/images/4155982567-inc2.png) ![icnc_ex.png](https://bitbucket.org/repo/k7kBAM/images/4073327971-icnc_ex.png)
 
+* **`Heatmaps have individual color keys`** -
 
-* **`Clustering algorithm`** -
-* **`Clustering algorithm`** -
-* **`Clustering algorithm`** -
-* **`Clustering algorithm`** -
-* **`Clustering algorithm`** -
+    > ![indi.png](https://bitbucket.org/repo/k7kBAM/images/1010978368-indi.png) ![common.png](https://bitbucket.org/repo/k7kBAM/images/3557177120-common.png)
+* **`Set default color key limits`** -
+    * **`Color key scaling`** -
+    * **`min`** and **`max`** numeric inputs -
+* **`Set individual color key limits`** -
+* **`Set default colorspace`** -
 
 > ![Screenshot 2014-07-03 16.10.16.png](https://bitbucket.org/repo/k7kBAM/images/1049253805-Screenshot%202014-07-03%2016.10.16.png) ![Screenshot 2014-07-03 16.55.59.png](https://bitbucket.org/repo/k7kBAM/images/3021189414-Screenshot%202014-07-03%2016.55.59.png)![Screenshot 2014-07-03 16.55.59.png](https://bitbucket.org/repo/k7kBAM/images/1135712235-Screenshot%202014-07-03%2016.55.59.png)
 
