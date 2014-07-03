@@ -20,14 +20,14 @@ Titles and axis panel
 
 This panel groups settings influencing the plot main title, axis labels, various font sizes plus vertical and horizontal plot limits.
 
-* `Title` -
-* `X-axis label` 
-* `Y-axis label` -
-* `Title font size` -
-* `Labels font size` -
-* `Axis font size` -
-* `Set X-axis limits` -
-* `Set Y-axis limits` -
+* `Title` - The main title of the plot, shown in top-center part of the figure; default empty
+* `X-axis label` - Label shown below horizontal axis; default empty
+* `Y-axis label` - Label shown below vertical axis; default empty
+* `Title font size` - Font size of the title in points (point = ~1/72 an inch for standard A4 output); default 20 points
+* `Labels font size` - Font size of axis labels in points; default 16 points
+* `Axis font size` - Controls axis ticks font size, that is size of the numbers indicating position in base pairs on X-axis and means signal value on X-axis; default 14 points
+* `Set X-axis limits` - Set hard plotting limits for X-axis; default values are whole range chosen during plot set calculation
+* `Set Y-axis limits` - Set hard plotting limits for Y-axis; default values are a range between lowest and highest mean signal extended by error estimate
 
 > ![Clipboard06.png](https://bitbucket.org/repo/k7kBAM/images/2242237196-Clipboard06.png)
 
