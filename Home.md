@@ -22,12 +22,12 @@
 ####Summary
 The SeqPlots is universal, web browser based tool for plotting average track signal (e.g. reads coverage) and sequence motif density over user specified genomic features. The data are visualized on linear plot, with error estimates as fields, or as series of heatmaps that can be sorted and clustered. The dual-purpose implementation allows running the software locally on desktop or deploying it on server. The unique features of our software are collaboration and data sharing capabilities, as well as ability to store pre-calculated result matrixes, that combine many sequencing experiments and in-silico generated tracks with multiple different features. These binaries can be further used to generate new combination plots on fly, run automated batch operations or share with colleagues, who can adjust their plotting parameters without loading actual tracks and recalculating numeric values.
 
-####Summary
-The SeqPlots is universal, web browser based tool for plotting average track signal (e.g. reads coverage) and sequence motif density over user specified genomic features. The data are visualized on linear plot, with error estimates as fields, or as series of heatmaps that can be sorted and clustered. The dual-purpose implementation allows running the software locally on desktop or deploying it on server. The unique features of our software are collaboration and data sharing capabilities, as well as ability to store pre-calculated result matrixes, that combine many sequencing experiments and in-silico generated tracks with multiple different features. These binaries can be further used to generate new combination plots on fly, run automated batch operations or share with colleagues, who can adjust their plotting parameters without loading actual tracks and recalculating numeric values.
-
 ####Examples
 
-![lineplot-ex_ex.png](https://bitbucket.org/repo/k7kBAM/images/143463186-lineplot-ex_ex.png) ![heatmap_ex.png](https://bitbucket.org/repo/k7kBAM/images/1431698088-heatmap_ex.png)
+![lineplot-ex_ex.png](https://bitbucket.org/repo/k7kBAM/images/2864127041-lineplot-ex_ex.png) ![heatmap_ex.png](https://bitbucket.org/repo/k7kBAM/images/1431698088-heatmap_ex.png)
+
+####Availability
+The software is available as a Mac OS X (10.6 or higher) app bundle combing R, all required packages and scripts([subproject home]). For other operating systems there is R package available ([subproject home]). The project can be deployed on server using free and open sourced (GPL licensed) Shiny Server (https://github.com/rstudio/shiny-server), making it available for multiple clients. Just clone this repo to Shiny Server application directory and set up data location: ```git clone https://przemol@bitbucket.org/przemol/seqplots.git```.
 
 ####Key features
 -	Easy to use (do not require R or shell expertise)
