@@ -24,8 +24,8 @@ This tab groups heatmap specific options, that allows to manipulate various data
 
     > ![indi.png](https://bitbucket.org/repo/k7kBAM/images/1010978368-indi.png) ![common.png](https://bitbucket.org/repo/k7kBAM/images/3557177120-common.png)
 
-* **`Set default color key limits`** -
-    * **`Color key scaling`** -
+* **`Set default color key limits`** - this option determines the limits in mapping the numerical values to the colors. The range of generated is dependent on these options. Values smaller and lower than given limits will not produce further increase of heatmap color range, but will be plotted in the same color as closest limit value. If this checkbox is not selected, these values are auro-generated using **`Color key scaling`** parameter. If it is of two numerical fields are shown to hard set the limits. 
+    * **`Color key scaling`** - this slider influence how color key limits are generated. For example, 0.01 (default value) calculates limits using data range from 1-99 percentile of available data points. 0.1 uses data range from 10-90 percentile. The general formula for limit is: [quantile(data, `Color key scaling`); quantile(data, 1-`Color key scaling`)]
     * **`min`** and **`max`** numeric inputs -
 
 * **`Set individual color key limits`** -
