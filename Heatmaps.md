@@ -52,8 +52,8 @@ Many options from other tabs influence heatmap output. Here we provide the list 
 * **Keys, labels and colors panel**
     * `Colors` - for hetmaps this input allows to control the color mapping of specific sub-heatmaps. The map allways start with white (for low color key limit) and finishes with selected color (for high color key limit).
     * `Label` - allows to set up custom sub-heatmap top labels
-* `Priority/Order` - The feature-track pairs with the highest priority will be plotted as left-most sub-heatmaps. 
-* `Legend font size` - control the font size of common color key, inactive if heatmaps have individual color keys; 12 default 
+    * `Priority/Order` - The feature-track pairs with the highest priority will be plotted as left-most sub-heatmaps. 
+    * `Legend font size` - control the font size of common color key, inactive if heatmaps have individual color keys; 12 default 
 
 
 Cluster report
