@@ -51,17 +51,19 @@ Key features
 -	Supports both point and anchored plots
 -	Extensively tested and actively developed
 
-##Issues and bugs
+Issues and bugs
+---------------
 Please visit [**issues tracker**](../issues) to view currently know issue. To report new issue/bug/feature request please click [**here**](../issues/new). If issue is connected to file upload please attach the file in the form.
 
-##Source code
+Source code
+-----------
 If you require code repository access please email me. The code will become public upon release.
 This repository contains only Shiny framework server code [R] and client browser code/libraries [HTML5, CSS3 and JavaScript]. There are two derivative projects for desktop end users:
 
 -	[SeqPlots OSX App](https://bitbucket.org/przemol/seqplots_osxapp)
 -	[SeqPlots Bioconductor R package]()
  
-##References
-
+References
+----------
 ***
 > Have fun!
