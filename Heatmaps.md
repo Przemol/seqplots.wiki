@@ -39,12 +39,11 @@ Other options controlling heatmap appearance
 Many options from other tabs influence heatmap output. Here we provide the list of these inputs, please refer to ["Viewing and manipulating plots"](Viewing%20and%20manipulating%20plots) for further reference.
 
 * Titles and axis panel 
-
-   * `X-axis label` - Label shown below horizontal axis, drawn separately for each sub-heatmap; default empty
-   * `Y-axis label` - Label shown next to vertical axis, drawn separately for each sub-heatmap; default empty
-   * `Labels font size` - Font size for axis labels and main labels of sub-heatmaps; default 16 points
-   * `Axis font size` - Controls axis ticks font size; default 14 points
-   * `Set X-axis limits` - Set hard plotting limits for X-axis; default values are whole range chosen during plot set calculation
+    * `X-axis label` - Label shown below horizontal axis, drawn separately for each sub-heatmap; default empty
+    * `Y-axis label` - Label shown next to vertical axis, drawn separately for each sub-heatmap; default empty
+    * `Labels font size` - Font size for axis labels and main labels of sub-heatmaps; default 16 points
+    * `Axis font size` - Controls axis ticks font size; default 14 points
+    * `Set X-axis limits` - Set hard plotting limits for X-axis; default values are whole range chosen during plot set calculation
 
 
  
