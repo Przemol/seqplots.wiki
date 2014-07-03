@@ -53,4 +53,8 @@ Starting the plot set calculation
 ---------------------------------
 The option are executed by pressing `Run calculation` button. This dismisses the **file collection modal** and brings up the calculation dialog, which shows the progress. On Linux and Mac OS X (systems supporting fork based parallelization) the calculation can be stopped using the `Cancel` button - this will bring back all settings in **file collection modal**.
 
-> 
+> ![Clipboard02.png](https://bitbucket.org/repo/k7kBAM/images/1283019962-Clipboard02.png)
+
+After the successful execution the **plot array** will appear. In case of error the informative error pop-up will explain the problem. Please reffer to error section for further information.
+
+> ![Clipboard03.png](https://bitbucket.org/repo/k7kBAM/images/3789744061-Clipboard03.png)
