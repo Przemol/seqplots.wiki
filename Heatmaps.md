@@ -29,7 +29,7 @@ This tab groups heatmap specific options, that allows to manipulate various data
     * **`min`** and **`max`** numeric inputs - in opposite to auto generating color key limits they can be directly given as numeric values
 
 * **`Set individual color key limits`** - this option is similar to manual set up of color key limits, but allows to set up different values for individual sub-heatmaps. When this checkbox is selected **`min`** and **`max`** numeric inputs are revealed on **plot set grid** 
-* **`Set default colorspace`** - When this option is selected three color pickers are being shown. This allows to set up custom color mappings for heatmaps.
+* **`Set default colorspace`** - When this option is selected three color pickers are being shown. This allows to set up custom color mappings for heatmaps. The following example below shows standard jet colors (left), default blue color mapping after selecting the checkbox (middle) and custom color selection (right):
 
    > ![normal_col.png](https://bitbucket.org/repo/k7kBAM/images/723133847-normal_col.png) ![blue-col.png](https://bitbucket.org/repo/k7kBAM/images/2321306585-blue-col.png) ![custm-col.png](https://bitbucket.org/repo/k7kBAM/images/2384556079-custm-col.png)
 
