@@ -15,7 +15,7 @@ This tab groups heatmap specific options, that allows to manipulate various data
 * **`Clustering algorithm`** - determines which clustering algorithm (k-means, hierarchical or SupreSOM) will be used to produce the clusters or turns of the clustering while *`do not cluster`* is selected. K-means by default.
 * **`Choose individual heatmaps for sorting/clustering`** - similarly to `Colors`, `Label` and `Priority/Order`, which also works for heatmaps, this checkbox reveals new control on on **plot set grid** that determines if given sub-heatmap should be included in plotting and/or clustering. The excluded sub-plots will be plotted and clustered/ordered along with other sub-heatmaps, but their values would not influence the clustering/sorting. By default all sub-heatmaps are included. Following example shows hierarchical clustering on both heatmaps included (left) and second heatmap excluded (right):
 
-    > ![icnc_ex.png](https://bitbucket.org/repo/k7kBAM/images/4073327971-icnc_ex.png)![inc2.png](https://bitbucket.org/repo/k7kBAM/images/4155982567-inc2.png)
+    >  ![inc2.png](https://bitbucket.org/repo/k7kBAM/images/4155982567-inc2.png) ![icnc_ex.png](https://bitbucket.org/repo/k7kBAM/images/4073327971-icnc_ex.png)
 
 
 * **`Clustering algorithm`** -
