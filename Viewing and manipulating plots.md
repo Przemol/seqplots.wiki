@@ -43,19 +43,17 @@ Controls in this panel controls the display of guide lines and error estimates, 
 
 > ![Clipboard08.png](https://bitbucket.org/repo/k7kBAM/images/1283370241-Clipboard08.png)
 
-Keys, albels and colors panel
---------------------- 
+Keys, labels and colors panel
+-----------------------------
 
-This panel groups settings influencing the plot main title, axis labels, various font sizes plus vertical and horizontal plot limits.
+This panel groups two types of controls. `Colors`, `Label` and `Priority/Order` are a checkboxes revealing further controls on **plot set grid**, specific for a feature-track pair or sub-heatmap. `Show plot key`, `Show error estimate key` and `Legend font size` re global controls specific for average plots.
 
-* `Title` -
-* `X-axis label` 
-* `Y-axis label` -
-* `Title font size` -
-* `Labels font size` -
-* `Axis font size` -
-* `Set X-axis limits` -
-* `Set Y-axis limits` -
+* `Colors` -
+* `Label` 
+* `Priority/Order` -
+* `Show plot key` -
+* `Show error estimate key` -
+* `Legend font size` -
 
 > ![Clipboard09.png](https://bitbucket.org/repo/k7kBAM/images/935999094-Clipboard09.png)
 
