@@ -26,11 +26,12 @@ This tab groups heatmap specific options, that allows to manipulate various data
 
 * **`Set default color key limits`** - this option determines the limits in mapping the numerical values to the colors. The range of generated is dependent on these options. Values smaller and lower than given limits will not produce further increase of heatmap color range, but will be plotted in the same color as closest limit value. If this checkbox is not selected, these values are auro-generated using **`Color key scaling`** parameter. If it is of two numerical fields are shown to hard set the limits. 
     * **`Color key scaling`** - this slider influence how color key limits are generated. For example, 0.01 (default value) calculates limits using data range from 1-99 percentile of available data points. 0.1 uses data range from 10-90 percentile. The general formula for limit is: [quantile(data, `Color key scaling`); quantile(data, 1-`Color key scaling`)]
-    * **`min`** and **`max`** numeric inputs -
+    * **`min`** and **`max`** numeric inputs - in opposite to auto generating color key limits they can be directly given as numeric values
 
-* **`Set individual color key limits`** -
-* **`Set default colorspace`** -
+* **`Set individual color key limits`** - this option is similar to manual set up of color key limits, but allows to set up different values for individual sub-heatmaps. When this checkbox is selected **`min`** and **`max`** numeric inputs are revealed on **plot set grid** 
+* **`Set default colorspace`** - When this option is selected three color pickers are being shown. This allows to set up custom color mappings for heatmaps.
 
+   > ![normal_col.png](https://bitbucket.org/repo/k7kBAM/images/723133847-normal_col.png) ![blue-col.png](https://bitbucket.org/repo/k7kBAM/images/2321306585-blue-col.png) ![custm-col.png](https://bitbucket.org/repo/k7kBAM/images/2384556079-custm-col.png)
 
 
 
