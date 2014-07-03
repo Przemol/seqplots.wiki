@@ -13,14 +13,14 @@ This tab groups heatmap specific options, that allows to manipulate various data
 * **`Preview heatmap`** - this checkbox indicates whether the preview of average plot or heatmap will be produced, its state is linked to `Line plot` and `Heatmap` buttons above the option tabs. It can be toggled from keyboard by using Ctrl/Cmd+H key combination
 * **`Sort heatmap rows by mean signal`** - sorts the heatmap rows based on the mean value of each row across all sub-heatmps. The highest values on top. Turned off by default.
 * **`Clustering algorithm`** - determines which clustering algorithm (k-means, hierarchical or SupreSOM) will be used to produce the clusters or turns of the clustering while *`do not cluster`* is selected. K-means by default.
-* **`Clustering algorithm`** -
+* **`Choose individual heatmaps for sorting/clustering`** - similarly to `Colors`, `Label` and `Priority/Order`, which also works for heatmaps, this checkbox reveals new control on on **plot set grid** that determines if given sub-heatmap should be included in plotting and/or clustering. The excluded sub-plots will be plotted and clustered/ordered along with other sub-heatmaps, but their values would not influence the clustering/sorting. By default all, plots are included.
 * **`Clustering algorithm`** -
 * **`Clustering algorithm`** -
 * **`Clustering algorithm`** -
 * **`Clustering algorithm`** -
 * **`Clustering algorithm`** -
 
-> ![Screenshot 2014-07-03 16.10.16.png](https://bitbucket.org/repo/k7kBAM/images/1049253805-Screenshot%202014-07-03%2016.10.16.png)
+> ![Screenshot 2014-07-03 16.10.16.png](https://bitbucket.org/repo/k7kBAM/images/1049253805-Screenshot%202014-07-03%2016.10.16.png) ![Screenshot 2014-07-03 16.55.59.png](https://bitbucket.org/repo/k7kBAM/images/3021189414-Screenshot%202014-07-03%2016.55.59.png)![Screenshot 2014-07-03 16.55.59.png](https://bitbucket.org/repo/k7kBAM/images/1135712235-Screenshot%202014-07-03%2016.55.59.png)
 
 
 Cluster report
