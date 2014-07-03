@@ -23,6 +23,7 @@ This tab groups heatmap specific options, that allows to manipulate various data
 * **`Heatmaps have individual color keys`** -
 
     > ![indi.png](https://bitbucket.org/repo/k7kBAM/images/1010978368-indi.png) ![common.png](https://bitbucket.org/repo/k7kBAM/images/3557177120-common.png)
+
 * **`Set default color key limits`** -
     * **`Color key scaling`** -
     * **`min`** and **`max`** numeric inputs -
