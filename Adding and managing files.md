@@ -33,11 +33,11 @@ It is possible to drag and drop files here. Alternatively, pressing `Add files..
 
 Comments are optional
 
-The contents of the text field can be copied across files by clicking the icon left from the field. The default values can be set using `Set defaults...` button. Default values are stored using the browser cookies, and the settings will be remembered across different sessions as long as the same web browser is used. The file extensions that are not supported will raise an error.
+The contents of the text field can be copied across files by clicking the icon left from the field (I DON'T UNDERSTAND THIS!). The default values can be set using `Set defaults...` button. Default values are stored using the browser cookies, and the settings will be remembered across different sessions as long as the same web browser is used. The file extensions that are not supported will raise an error.
 
 > ![Screenshot 2014-07-02 22.03.54.png](https://bitbucket.org/repo/k7kBAM/images/273357120-Screenshot%202014-07-02%2022.03.54.png)
 
-There are `Start` and `Cancel` buttons available for each file. Pressing them start the upload process and removes the file from upload list respectively. To apply these operations to all files simultaneously, press  `Start upload` or `Cancel upload` buttons at the top of **file upload modal**. 
+Individual files can be uploaded by pressing 'start next' to file name or a set of files cam be uploaded at once by pressing `Start upload` button at the top of **file upload panel**. 
 
 During the upload process the progress bar and upload speed information are being displayed. After the upload is completed SeqPlots gives a feedback. in case of unsuccessful upload the informative error message is given. The errors can occur when the file was misformatted or chromosome names did not matched the reference genome. For more information please refer to [errors documantation](Errors%20explained)
 
