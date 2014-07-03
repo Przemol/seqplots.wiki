@@ -46,3 +46,11 @@ Plotting sequence motif density
 1. **`Match reverse complement as well`** - determined if reverse complement motif should be reported as well. For example the TATA motif will report both TATA and ATAT with this option selected.
 
 > ![Clipboard04.png](https://bitbucket.org/repo/k7kBAM/images/2164713333-Clipboard04.png)
+
+Clicking `Add` button adds the motif to plot set, while `Reset All` clears the motif selection. On the right side from motif setting panel is the list summary of included motifs.
+
+Starting the plot set calculation
+---------------------------------
+The option are executed by pressing `Run calculation` button. This dismisses the **file collection modal** and brings up the calculation dialog, which shows the progress. On Linux and Mac OS X (systems supporting fork based parallelization) the calculation can be stopped using the `Cancel` button - this will bring back all settings in **file collection modal**.
+
+> 
