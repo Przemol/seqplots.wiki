@@ -57,5 +57,4 @@ This panel groups two types of controls. `Colors`, `Label` and `Priority/Order` 
 
 > ![Clipboard09.png](https://bitbucket.org/repo/k7kBAM/images/935999094-Clipboard09.png)
 
-----------------------------------------------------
-> ![download2.png](https://bitbucket.org/repo/k7kBAM/images/1470050557-download2.png)
+> ![Screenshot 2014-07-03 15.28.23.png](https://bitbucket.org/repo/k7kBAM/images/3110269793-Screenshot%202014-07-03%2015.28.23.png)
