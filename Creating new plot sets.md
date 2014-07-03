@@ -39,10 +39,10 @@ Plotting sequence motif density
 
 `Sequence features` tab allows to calculate and plot the motif density around genomic features using the reference sequence package. Motif plots can be mixed with track files' signal plots. The following options can be set here:
 
-1. **`DNA motif`** - the motif 
-1. **`Sliding window size in base pairs [bp]`** -
-1. **`Display name`** -
+1. **`DNA motif`** - the DNA motif 
+1. **`Sliding window size in base pairs [bp]`** - the size of the sliding window for motif calculation. The value (number of matching motifs within the window) is reported in the middle of the window, e.g. if window is set to 200bp, DNA motif is "GC" and there are 8 CpGs in first 200 bp of the chromosome the value 8 will be reported at 100th bp.
+1. **`Display name`** - The name of the motif that will be shown in key and heatmap labels. Leave blank to use `DNA motif` value. 
 1. **`Plot heatmap or error estimates`** - this checkbox determines if heatmap matrix and error estimates should be calculated. If unchecked much faster algorithm will be used for motif density calculation, but only the average plot without the error estimates will be available.
-1. **`Match reverse complement as well`** -
+1. **`Match reverse complement as well`** - determined if reverse complement motif should be reported as well. For example the TATA motif will report both TATA and ATAT with this option selected.
 
 > ![Clipboard04.png](https://bitbucket.org/repo/k7kBAM/images/2164713333-Clipboard04.png)
