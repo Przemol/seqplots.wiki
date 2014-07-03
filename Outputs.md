@@ -38,12 +38,13 @@ chrI		3608395	3611844	3450	+		g1				4				3			11				12
 PDF output size
 ---------------
 The last tab on **tool panel** includes bach operation and various setting including PDF output size. By default the output PDF will be horizontal (rotated) A4. This can be changed using the drop-down list to following settings:
+
 * `user defined` - this option reveals two numeri inputs that allows to set output PDF width and height. The values must be given in inches.
-* `Legal rotated` - horizontal US Legal paper (14" by 8.5" )
-* `A4` - 8.27 × 11.69
-* `Letter` - 8.5 × 11
-* `Legal` - 8.5 × 14
-* `Executive` - 7.25 × 10.5
+* `Legal rotated` - horizontal US Legal paper: 14" by 8.5"
+* `A4` - Standard ISO A4 paper: 8.27" × 11.69"
+* `Letter` - US Letter paper: 8.5" × 11"
+* `Legal` - US Legal paper: 8.5" × 14"
+* `Executive` - a.k.a Monarch paper: 7.25 × 10.5"
 
 
 
