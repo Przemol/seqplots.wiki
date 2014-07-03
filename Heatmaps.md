@@ -10,7 +10,7 @@ Heatmap setup tab
 
 This tab groups heatmap specific options, that allows to manipulate various data processing and graphical options.
 
-> ![Screenshot 2014-07-03 16.10.16.png](https://bitbucket.org/repo/k7kBAM/images/1049253805-Screenshot%202014-07-03%2016.10.16.png) ![Screenshot 2014-07-03 16.55.59.png](https://bitbucket.org/repo/k7kBAM/images/3021189414-Screenshot%202014-07-03%2016.55.59.png)
+> ![c.png](https://bitbucket.org/repo/k7kBAM/images/1661998410-c.png)
 
 
 * **`Preview heatmap`** - this checkbox indicates whether the preview of average plot or heatmap will be produced, its state is linked to `Line plot` and `Heatmap` buttons above the option tabs. It can be toggled from keyboard by using Ctrl/Cmd+H key combination
