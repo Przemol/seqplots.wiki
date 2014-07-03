@@ -27,6 +27,7 @@ This tab groups heatmap specific options, that allows to manipulate various data
 * **`Set default color key limits`** -
     * **`Color key scaling`** -
     * **`min`** and **`max`** numeric inputs -
+
 * **`Set individual color key limits`** -
 * **`Set default colorspace`** -
 
