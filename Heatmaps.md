@@ -5,14 +5,22 @@ Heatmaps can be more informative comparing to average plots. If the variability 
 
 > ![heanmap_good_ex.png](https://bitbucket.org/repo/k7kBAM/images/1895213226-heanmap_good_ex.png)
 
-
-> ![Screenshot 2014-07-03 16.10.16.png](https://bitbucket.org/repo/k7kBAM/images/1049253805-Screenshot%202014-07-03%2016.10.16.png)
-
 Heatmap setup tab
 -----------------
 
 This tab groups heatmap specific options, that allows to manipulate various data processing and graphical options.
 
+* **`Preview heatmap`** - this checkbox indicates whether the preview of average plot or heatmap will be produced, its state is linked to `Line plot` and `Heatmap` buttons above the option tabs. It can be toggled from keyboard by using Ctrl/Cmd+H key combination
+* **`Sort heatmap rows by mean signal`** - sorts the heatmap rows based on the mean value of each row across all sub-heatmps. The highest values on top. Turned off by default.
+* **`Clustering algorithm`** - determines which clustering algorithm (k-means, hierarchical or SupreSOM) will be used to produce the clusters or turns of the clustering while *`do not cluster`* is selected. K-means by default.
+* **`Clustering algorithm`** -
+* **`Clustering algorithm`** -
+* **`Clustering algorithm`** -
+* **`Clustering algorithm`** -
+* **`Clustering algorithm`** -
+* **`Clustering algorithm`** -
+
+> ![Screenshot 2014-07-03 16.10.16.png](https://bitbucket.org/repo/k7kBAM/images/1049253805-Screenshot%202014-07-03%2016.10.16.png)
 
 
 Cluster report
