@@ -13,7 +13,11 @@ This tab groups heatmap specific options, that allows to manipulate various data
 * **`Preview heatmap`** - this checkbox indicates whether the preview of average plot or heatmap will be produced, its state is linked to `Line plot` and `Heatmap` buttons above the option tabs. It can be toggled from keyboard by using Ctrl/Cmd+H key combination
 * **`Sort heatmap rows by mean signal`** - sorts the heatmap rows based on the mean value of each row across all sub-heatmps. The highest values on top. Turned off by default.
 * **`Clustering algorithm`** - determines which clustering algorithm (k-means, hierarchical or SupreSOM) will be used to produce the clusters or turns of the clustering while *`do not cluster`* is selected. K-means by default.
-* **`Choose individual heatmaps for sorting/clustering`** - similarly to `Colors`, `Label` and `Priority/Order`, which also works for heatmaps, this checkbox reveals new control on on **plot set grid** that determines if given sub-heatmap should be included in plotting and/or clustering. The excluded sub-plots will be plotted and clustered/ordered along with other sub-heatmaps, but their values would not influence the clustering/sorting. By default all, plots are included.
+* **`Choose individual heatmaps for sorting/clustering`** - similarly to `Colors`, `Label` and `Priority/Order`, which also works for heatmaps, this checkbox reveals new control on on **plot set grid** that determines if given sub-heatmap should be included in plotting and/or clustering. The excluded sub-plots will be plotted and clustered/ordered along with other sub-heatmaps, but their values would not influence the clustering/sorting. By default all sub-heatmaps are included. Following example shows hierarchical clustering on both heatmaps included (left) and second heatmap excluded (right):
+
+    > ![icnc_ex.png](https://bitbucket.org/repo/k7kBAM/images/4073327971-icnc_ex.png)![inc2.png](https://bitbucket.org/repo/k7kBAM/images/4155982567-inc2.png)
+
+
 * **`Clustering algorithm`** -
 * **`Clustering algorithm`** -
 * **`Clustering algorithm`** -
