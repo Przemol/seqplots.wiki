@@ -20,7 +20,7 @@ This tab groups heatmap specific options, that allows to manipulate various data
 
     >  ![inc2.png](https://bitbucket.org/repo/k7kBAM/images/4155982567-inc2.png) ![icnc_ex.png](https://bitbucket.org/repo/k7kBAM/images/4073327971-icnc_ex.png)
 
-* **`Heatmaps have individual color keys`** -
+* **`Heatmaps have individual color keys`** - this option determines if each sub-heatmap should have separate color key (plotted below the heatmap) or single, common key should be calculated for all sub-plots (plotted rightmost). By default all sub-heatmap have its own color keys. The example below show the difference between separate (left) and common (right) color keys:
 
     > ![indi.png](https://bitbucket.org/repo/k7kBAM/images/1010978368-indi.png) ![common.png](https://bitbucket.org/repo/k7kBAM/images/3557177120-common.png)
 
