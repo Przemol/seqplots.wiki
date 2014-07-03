@@ -1,5 +1,5 @@
 # Welcome to **SeqPlots**
-> An interactive tool for visualizing track signal and sequence motif density along genomic features using average plots and heatmaps.
+> An interactive tool for visualizing track signals and sequence motif densities along genomic features using average plots and heatmaps.
 
 #####Examples
 
