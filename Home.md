@@ -9,7 +9,7 @@
     * **[Deployment on the server](Installation - Deployment on the server)**
 3. [**Adding and managing files**](Adding and managing files)
 4. [**Creating new plot sets**](Creating new plot sets)
-5. [Viewing and manipulating plots](Viewing and manipulating plots)
+5. [**Viewing and manipulating plots**](Viewing and manipulating plots)
 6. [**Heatmaps**](Heatmaps)
 7. [Output files and batch operations](Output files and batch operations)
 8. [**Error messages explained**](Errors explained)
