@@ -33,7 +33,20 @@ This tab groups heatmap specific options, that allows to manipulate various data
 
    > ![normal_col.png](https://bitbucket.org/repo/k7kBAM/images/723133847-normal_col.png) ![blue-col.png](https://bitbucket.org/repo/k7kBAM/images/2321306585-blue-col.png) ![custm-col.png](https://bitbucket.org/repo/k7kBAM/images/2384556079-custm-col.png)
 
+Other options controlling heatmap appearance
+--------------------------------------------
 
+Many options from other tabs influence heatmap output. Here we provide the list of these inputs, please refer to ["Viewing and manipulating plots"](Viewing%20and%20manipulating%20plots) for further reference.
+
+* Titles and axis panel 
+   * `X-axis label` - Label shown below horizontal axis, drawn separately for each sub-heatmap; default empty
+   * `Y-axis label` - Label shown next to vertical axis, drawn separately for each sub-heatmap; default empty
+   * `Labels font size` - Font size for axis labels and main labels of sub-heatmaps; default 16 points
+   * `Axis font size` - Controls axis ticks font size; default 14 points
+   * `Set X-axis limits` - Set hard plotting limits for X-axis; default values are whole range chosen during plot set calculation
+
+
+ 
 
 Cluster report
 --------------
