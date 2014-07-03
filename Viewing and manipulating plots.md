@@ -56,6 +56,4 @@ This panel groups two types of controls. `Colors`, `Label` and `Priority/Order` 
 * `Show error estimate key` - shows the key gexplaining the meaning of error fields. If turnedon the additional drop-down allows to choose the position on the plot, top-left by default 
 * `Legend font size` - set the size of font used to plot the keys; 12 default 
 
-> ![Clipboard09.png](https://bitbucket.org/repo/k7kBAM/images/935999094-Clipboard09.png)
-
-> ![Screenshot 2014-07-03 15.28.23.png](https://bitbucket.org/repo/k7kBAM/images/3110269793-Screenshot%202014-07-03%2015.28.23.png)
+> ![Clipboard09.png](https://bitbucket.org/repo/k7kBAM/images/935999094-Clipboard09.png) ![Screenshot 2014-07-03 15.28.23.png](https://bitbucket.org/repo/k7kBAM/images/3110269793-Screenshot%202014-07-03%2015.28.23.png)
