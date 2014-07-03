@@ -32,4 +32,17 @@ The set of options controlling the plot settings is available below the file gri
 6. **`Plotting distances in [bp]`** - the distances in to be plotted:
     * *`Upsteram`* - the plotting distance in base pairs upstream to the feature 
     * *`Anchored`* - the pseudo-length, to which the features will be extended or shrunk using linear approximation (only for anchored plots)
-    * *`Downstream`* - the plotting distance in base pairs downstream to the feature  
+    * *`Downstream`* - the plotting distance in base pairs downstream to the feature
+
+Plotting sequence motif density
+-------------------------------
+
+`Sequence features` tab allows to calculate and plot the motif density around genomic features using the reference sequence package. Motif plots can be mixed with track files' signal plots. The following options can be set here:
+
+1. **`DNA motif`** - the motif 
+1. **`Sliding window size in base pairs [bp]`** -
+1. **`Display name`** -
+1. **`Plot heatmap or error estimates`** - this checkbox determines if heatmap matrix and error estimates should be calculated. If unchecked much faster algorithm will be used for motif density calculation, but only the average plot without the error estimates will be available.
+1. **`Match reverse complement as well`** -
+
+> ![Clipboard04.png](https://bitbucket.org/repo/k7kBAM/images/2164713333-Clipboard04.png)
