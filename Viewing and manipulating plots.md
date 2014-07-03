@@ -36,14 +36,10 @@ Titles and axis panel
 
 This panel groups settings influencing the plot main title, axis labels, various font sizes plus vertical and horizontal plot limits.
 
-* `Title` -
-* `X-axis label` 
-* `Y-axis label` -
-* `Title font size` -
-* `Labels font size` -
-* `Axis font size` -
-* `Set X-axis limits` -
-* `Set Y-axis limits` -
+* `Transform signal` - if set to `*Log2 transform*` performs log2 transformation of the signal proir to plotting; default setting is `*Do not transform*`
+* `Show vertical guide line` 
+* `Show horizontal guide line` -
+* `Show error estimates` -
 
 > ![Clipboard08.png](https://bitbucket.org/repo/k7kBAM/images/1283370241-Clipboard08.png)
 
