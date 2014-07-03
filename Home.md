@@ -24,7 +24,7 @@ The SeqPlots is universal, web browser based tool for plotting average track sig
 
 ####Examples
 
-![Screenshot 2014-07-03 16.01.53.png](https://bitbucket.org/repo/k7kBAM/images/330844043-Screenshot%202014-07-03%2016.01.53.png) ![lineplot-ex_ex.png](https://bitbucket.org/repo/k7kBAM/images/2864127041-lineplot-ex_ex.png) ![heatmap_ex.png](https://bitbucket.org/repo/k7kBAM/images/1431698088-heatmap_ex.png)
+![Main1.png](https://bitbucket.org/repo/k7kBAM/images/4173541054-Main1.png) ![lineplot-ex_ex.png](https://bitbucket.org/repo/k7kBAM/images/2864127041-lineplot-ex_ex.png) ![heatmap_ex.png](https://bitbucket.org/repo/k7kBAM/images/1431698088-heatmap_ex.png)
 
 ####Availability
 The software is available as a Mac OS X (10.6 or higher) app bundle combing R, all required packages and scripts([subproject home]). For other operating systems there is R package available ([subproject home]). The project can be deployed on server using free and open sourced (GPL licensed) Shiny Server (https://github.com/rstudio/shiny-server), making it available for multiple clients. Just clone this repo to Shiny Server application directory and set up data location: ```git clone https://przemol@bitbucket.org/przemol/seqplots.git```.
