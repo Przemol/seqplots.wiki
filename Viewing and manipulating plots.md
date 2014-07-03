@@ -17,3 +17,4 @@ Below the plotting buttons are seven panels. On application start the first pane
  
 Titles and axis panel 
 --------------------- 
+![Clipboard06.png](https://bitbucket.org/repo/k7kBAM/images/2242237196-Clipboard06.png)
