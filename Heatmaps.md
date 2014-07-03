@@ -38,15 +38,23 @@ Other options controlling heatmap appearance
 
 Many options from other tabs influence heatmap output. Here we provide the list of these inputs, please refer to ["Viewing and manipulating plots"](Viewing%20and%20manipulating%20plots) for further reference.
 
-* Titles and axis panel 
+* **Titles and axis panel** 
     * `X-axis label` - Label shown below horizontal axis, drawn separately for each sub-heatmap; default empty
     * `Y-axis label` - Label shown next to vertical axis, drawn separately for each sub-heatmap; default empty
     * `Labels font size` - Font size for axis labels and main labels of sub-heatmaps; default 16 points
     * `Axis font size` - Controls axis ticks font size; default 14 points
     * `Set X-axis limits` - Set hard plotting limits for X-axis; default values are whole range chosen during plot set calculation
 
+* **Guide lines and data scaling panel**
+    * `Transform signal` - if set to *`Log2 transform`* performs log2 transformation of the signal prior to plotting; default setting is *`Do not transform`*
+    * `Show vertical guide line` - show the vertical line at point 0 - beginning of the feature or midpoint and end of the pseudo-length scaled features (only for anchored plots); turn on by default
 
- 
+* **Keys, labels and colors panel**
+    * `Colors` - for hetmaps this input allows to control the color mapping of specific sub-heatmaps. The map allways start with white (for low color key limit) and finishes with selected color (for high color key limit).
+* `Label` - allows to set up custom sub-heatmap top labels
+* `Priority/Order` - The feature-track pairs with the highest priority will be plotted as left-most sub-heatmaps. 
+* `Legend font size` - control the font size of common color key, inactive if heatmaps have individual color keys; 12 default 
+
 
 Cluster report
 --------------
