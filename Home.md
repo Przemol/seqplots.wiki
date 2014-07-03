@@ -1,11 +1,13 @@
-# Welcome to **SeqPlots**
+Welcome to **SeqPlots**
+=======================
 > An interactive tool for visualizing track signals and sequence motif densities along genomic features using average plots and heatmaps.
 
 #####Examples
 
 ![Main1.png](https://bitbucket.org/repo/k7kBAM/images/773953458-Main1.png) ![lineplot-ex_ex.png](https://bitbucket.org/repo/k7kBAM/images/2864127041-lineplot-ex_ex.png) ![heatmap_ex.png](https://bitbucket.org/repo/k7kBAM/images/1431698088-heatmap_ex.png)
 
-###Content list
+Content list
+------------
 1. [**Quick start**](Quick start)
 2. Installation
     * **[Mac OS X app](Installation - Mac OS X app)**
