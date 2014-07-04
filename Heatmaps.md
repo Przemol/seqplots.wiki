@@ -3,7 +3,7 @@ Plotting and adjusting heatmaps
 
 Heatmaps can be more informative comparing to average plots. If the variability in signal along given genomic feature comes from different biological classes the average plot might not be sufficient for proper examination of the signal or even misleading. SeqPlots implements heatmap plotting in similar way to Galaxy, plotting track-feature pairs as sub-heatmaps horizontally aligned on single figure. All sub-heatmaps must have the same number of data rows, hence in single plot mode simultaneous plotting is possible only on single feature or features containing exact same number of ranges. The heatmaps can be sorted and clustered by k-means, hierarchical clustering and super self organising maps (SupreSOM).
 
-> ![heanmap_good_ex.png](https://bitbucket.org/repo/k7kBAM/images/1895213226-heanmap_good_ex.png)
+> ![Heatmap example](https://bitbucket.org/repo/k7kBAM/images/1895213226-heanmap_good_ex.png)
 
 Heatmap setup tab
 -----------------
