@@ -66,6 +66,3 @@ References
 ----------
 
 ***
-> Have fun!
-
-/pagebreak
