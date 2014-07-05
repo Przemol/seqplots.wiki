@@ -7,11 +7,9 @@ Plots can be downladed as portable document files (PDFs) by clicking `Line plot`
 
 Small buttons next to `Line plot` and `Heatmap` produce additional output files:
 * `i` button next to `Line plot` downloads the PDF containing average plot keys
-* `cluster indicates` button next to `Heatmap` downloads the comma separated values (CSV) spreadsheet with the cluster report
+* `cluster indicates` button next to `Heatmap` downloads a cluster report giving cluster assignments for each feature as a comma separated value (CSV) spreadsheet.
 
-Cluster report
---------------
-Users can download a feature data annotated with cluster IDs. The file is in CSV format (editable in Excel) and contains following columns:
+The cluster report contains following columns:
 
 * ```chromosome``` - the name of chromosome, contig or scaffold
 * ```start``` - start of the feature (1 based chromosomal coordinate)
