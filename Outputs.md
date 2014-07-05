@@ -35,20 +35,20 @@ chrI		3608395	3611844	3450	+		g1				4				3			11				12
 
 PDF output size
 ---------------
-The last tab (`Bach operation and setup`) on **tool panel** includes bach operation and various setting including PDF output size. By default the output PDF will be horizontal (rotated) A4. This can be changed using the drop-down list to following settings:
+The last tab (`Batch operation and setup`) on the **tool panel** includes batch operations and various other settings including PDF output size. By default the output PDF will be A4 landscape. This can be changed using the drop-down list to following settings:
 
-* `user defined` - this option reveals two numeri inputs that allows to set output PDF width and height. The values must be given in inches.
-* `Legal rotated` - horizontal US Legal paper: 14" by 8.5"
-* `A4` - Standard ISO A4 paper: 8.27" × 11.69"
-* `Letter` - US Letter paper: 8.5" × 11"
-* `Legal` - US Legal paper: 8.5" × 14"
+* `user defined` - this option reveals two numeric inputs that allows to set output PDF width and height. The values must be given in inches.
+* `Legal rotated` - US Legal landscape: 14" by 8.5"
+* `A4` - A4 portrait: - 8.27" × 11.69"
+* `Letter` - US Letter portrait: 8.5" × 11"
+* `Legal` - US Legal portrait: 8.5" × 14"
 * `Executive` - a.k.a Monarch paper: 7.25 × 10.5"
 
 > ![Screenshot 2014-07-03 23.00.12.png](https://bitbucket.org/repo/k7kBAM/images/4195568431-Screenshot%202014-07-03%2023.00.12.png)
 
 Batch operations 
 ----------------
-The controls allowing to plot multiple plots at once are located on `Bach operation and setup` tab, just below PDF paper options. It is possible to output the plots to multipage PDF, plot an array of plots on single  page (for average plots) or mix these options together.
+Controls to plot multiple plots at once are located on the `Batch operation and setup` tab, just below PDF paper options. It is possible to output the plots to multipage PDF, plot an array of plots on a single page (for average plots) or mix these options together.
 
 > ![Screenshot 2014-07-03 23.26.36.png](https://bitbucket.org/repo/k7kBAM/images/565309864-Screenshot%202014-07-03%2023.26.36.png)
 
@@ -56,11 +56,11 @@ The first drop-down controls the type of the plot - either average or heatmap. T
 
 * `single` - every single feature-track pair will be plotted on separate plot
 * `rows` - the **plot grid** will be traversed by rows, which means one plot that contains all tracks per feature will be prepared
-* `columns` - the **plot grid** will be traversed by collumns, which means one plot that contains all features per tracks will be prepared
+* `columns` - the **plot grid** will be traversed by columns, which means one plot that contains all features per tracks will be prepared
 
-The further option `multi plot grid` controls how many plots will be fitted into one page of PDF output, e.g. 1x1 means one plot per one page, while 3x4 means 3 columns and 4 rows of plots. If number of plots exceeds the number of slots on page the new page will be added to PDF.
+The `multi plot grid` option controls how many plots will be placed on each page of the PDF output, e.g. 1x1 means one plot per one page, while 3x4 means 3 columns and 4 rows of plots. If number of plots exceeds the number of slots on page the new page will be added to the PDF.
 
-`Filter names` apply the filtering to auto generated titles (these are dependant on uploaded file names). For example, if you uploaded 100 files starting with "my_experiment_12345_" prefix, it might be beneficial to remove this from plot titles and/or heatmap captions. Putting this string in the `Filter names` will remove the matching fragment of the name.
+`Filter names` will apply a filter to plot titles, which are based on on uploaded file names. For example, if you uploaded 100 files starting with a prefix of "my_experiment_", you can remove this fragment from each plot title and/or heatmap caption by putting this string in `Filter names`. 
 
 Finally, pressing `Get PDF` produces the final output file. Please see example below:
 
