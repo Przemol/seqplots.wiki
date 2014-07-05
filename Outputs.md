@@ -1,7 +1,7 @@
 Output files and batch operations
 =================================
 
-The main output format is portable document file (PDF). The files can be fetched by clicking `Line plot` and `Heatmap` buttons in "Download:" section of **tool panel** (above the plot preview).
+Plots can be downladed as portable document files (PDFs) by clicking `Line plot` or `Heatmap` buttons in "Download:" section of **tool panel** (above the plot preview).
 
 > ![Screenshot 2014-07-03 22.49.20.png](https://bitbucket.org/repo/k7kBAM/images/2975483058-Screenshot%202014-07-03%2022.49.20.png)
 
