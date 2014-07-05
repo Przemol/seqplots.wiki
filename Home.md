@@ -36,20 +36,19 @@ Standalone versions of SeqPlots are available as a Mac OS X (10.6 or higher) app
 
 Key features
 ------------
--	Easy to use (do not require R or shell expertise)
+-	Easy to use web interface (R or shell expertise not required)
+-	Web server or desktop versions
 -	Generates publication quality plots out of the box
+-	Plots average signals or heatmaps
+-	Accepts Wiggle, BedGraph, BigWiggle, and GFF and BED formats
+-	Can calculate motif density from reference genome packages
+-	Tracks are converted to binary BigWiggle format for rapid data extraction and efficient storage
 -	Implemented using Shiny R framework providing internet browser reactive GUI and session based connectivity (websocets)
 -	Rich Internet client application providing searchable file database (Data Tables) and easy upload interface (jQuery File Upload)
 -	Stores series matrixes (n experiments and m genomic features) as binary files
--	Tracks are converted to binary BigWiggle format for rapid data extraction and efficient storage
--	Accepts Wiggle, BedGraph, BigWiggle, and GFF and BED formats
--	Can calculate motif density from reference genome packages
--	Plots average signals or heatmaps
--	Supports data sharing and collaboration
--	Recycles old calculations, provides storage/search engine for tracks and features
--	Dual web server/desktop design
--	Supports both point and anchored plots
--	Extensively tested and actively developed
+-	Stores old calculations, provides storage/search engine for tracks and features
+
+
 
 Issues and bugs
 ---------------
