@@ -41,12 +41,11 @@ Key features
 -	Generates publication quality plots out of the box
 -	Plots average signals or heatmaps
 -	Accepts Wiggle, BedGraph, BigWiggle, and GFF and BED formats
--	Can calculate motif density from reference genome packages
--	Tracks are converted to binary BigWiggle format for rapid data extraction and efficient storage
+-	Calculates motif density from reference genome packages
+-	Tracks and features are searchable and old calculations stored
+-	Converts tracks to binary BigWiggle format for rapid data extraction and efficient storage
 -	Implemented using Shiny R framework providing internet browser reactive GUI and session based connectivity (websocets)
--	Rich Internet client application providing searchable file database (Data Tables) and easy upload interface (jQuery File Upload)
--	Stores series matrixes (n experiments and m genomic features) as binary files
--	Stores old calculations, provides storage/search engine for tracks and features
+
 
 
 
@@ -56,7 +55,7 @@ Please visit [**issues tracker**](../issues) to view currently know issue. To re
 
 Source code
 -----------
-If you require code repository access please email me. The code will become public upon release.
+If you require code repository access, please request by email. The code will become public upon release.
 This repository contains only Shiny framework server code [R] and client browser code/libraries [HTML5, CSS3 and JavaScript]. There are two derivative projects for desktop end users:
 
 -	[SeqPlots OSX App](https://bitbucket.org/przemol/seqplots_osxapp)
