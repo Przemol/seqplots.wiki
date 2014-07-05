@@ -7,7 +7,7 @@ Plots can be downladed as portable document files (PDFs) by clicking `Line plot`
 
 Small buttons next to `Line plot` and `Heatmap` produce additional output files:
 * `i` button next to `Line plot` downloads the PDF containing average plot keys
-* `cluster indicates` button next to `Heatmap` downloads a cluster report giving cluster assignments for each feature as a comma separated value (CSV) spreadsheet.
+* `cluster diagram` button next to `Heatmap` downloads a cluster report giving cluster assignments for each feature as a comma separated value (CSV) spreadsheet.
 
 The cluster report contains following columns:
 
