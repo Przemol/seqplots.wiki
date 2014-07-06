@@ -37,11 +37,10 @@ The window in the background allows you to asses if SeqPlots is running properly
 
 > ![Screenshot 2014-07-01 15.38.43.png](https://bitbucket.org/repo/k7kBAM/images/2040458354-Screenshot%202014-07-01%2015.38.43.png)
 
-The "moving" animation progress bar indicates that SeqPlots is running. Press "Cancel" to stop it. Pressing "Details" will reveal small text window that displays diagnostic and error messages. It can be usefull 
+The "moving" animation progress bar indicates that SeqPlots is running. Press "Cancel" to stop it. Pressing "Details" will reveal small text window that displays diagnostic and error messages.
 
-------------------------------------------
-
-The package includes:
+The package content
+-------------------
 
 * Platypus (http://www.sveinbjorn.org/platypus) wrapper
 * R (http://www.r-project.org/) branch 3.1 for Snow leopard (http://r.research.att.com/snowleopard/R-3.1-branch/R-3.1-branch-snowleopard-sa-x86_64.tar.gz)
