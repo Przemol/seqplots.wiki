@@ -34,9 +34,6 @@ seqplots()
 ```
 After a successful initiation the user interface will be opened in your default web browser. For further usage please refer to [quick start guide](Quick%20start) or specific chapters of [documentation](..).
 
--------------
-
-##### Options
 The `seqplots` function accepts "root" argument, which allows to change the data location folder (by default your home directory will be used), e.g.:
 ```
 #!r
