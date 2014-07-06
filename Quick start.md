@@ -44,9 +44,10 @@ Quick start guide
 
 11. You can also visualize the signal as a heatmap. Please note that heatmap plotting is possible only for single feature file or files containing exactly the same number of genomic ranges (which will become the rows of heat map). For heatmap you can choose to sort and/or cluster it using k-means. To learn more about heatmaps click (**here**).
 
-   > ![Screen Shot 2014-02-13 at 8.47.00 PM.png](https://bitbucket.org/repo/k7kBAM/images/721186730-Screen%20Shot%202014-02-13%20at%208.47.00%20PM.png)
+    > ![Screen Shot 2014-02-13 at 8.47.00 PM.png](https://bitbucket.org/repo/k7kBAM/images/721186730-Screen%20Shot%202014-02-13%20at%208.47.00%20PM.png)
 
 12. Similarly to line plot you can grab the heatmap PDF using 'Heatmap' button just on the top of side panel.
 Just attached to it, there is small button allowing you to get cluster definitions.
 
     > ![download_heatmap.png](https://bitbucket.org/repo/k7kBAM/images/3722291814-download_heatmap.png)
+
