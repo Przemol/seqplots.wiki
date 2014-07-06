@@ -4,7 +4,7 @@ Welcome to **SeqPlots**
 
 ##### Examples
 
-![Examples of Seq Plots interfce and outputs](https://bitbucket.org/repo/k7kBAM/images/2611294191-t.png)
+![Examples of Seq Plots interfce and outputs](img/1_1.png)
 
 Content list
 ------------
