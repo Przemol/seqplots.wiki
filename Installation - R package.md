@@ -3,7 +3,8 @@ R package
 
 > R package is the best way to use SeqPlots on desktop computers when operating system is Windows or Linux. It is also the recommended method for R users Mac OS X.
 
-##### System requirements
+System requirements
+
 * R 3.1 or higher 
 
 Installation
@@ -40,9 +41,7 @@ The `seqplots` function accepts "root" argument, which allows to change the data
 seqplots(root='/path/to/data/location')
 ```
 
---------------------------------
-
-##### Additional genome packages
+### Additional genome packages ###
 Genomic packages can be installed using standard bioconductor installer (Internet connection required). For example, to instal human reference genome (hg19):
 
 ```
