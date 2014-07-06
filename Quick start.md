@@ -11,6 +11,7 @@ Quick start guide
 
 
 3. When all is done press blue "Start upload" button. After upload and processing is done the green "SUCCESS" label should show. It means that file is on the registered and ready to use. Occasionally the file might be mot formatted properly or chromosome names might not agree with reference genome. In such case a verbose error will window appears and file as labeled as "ERROR". For further information please refer to [**errors chapter**](Errors explained).
+
     >![Screen Shot 2014-02-13 at 7.03.11 PM.png](https://bitbucket.org/repo/k7kBAM/images/2173913735-Screen%20Shot%202014-02-13%20at%207.03.11%20PM.png)
 
 
@@ -36,11 +37,13 @@ Quick start guide
 
 
 8. Congratulation! Your First plot is complete, you can see the preview of it on the side panel.
-    ![Screen Shot 2014-02-13 at 8.17.26 PM.png](https://bitbucket.org/repo/k7kBAM/images/347966363-Screen%20Shot%202014-02-13%20at%208.17.26%20PM.png)
+    
+>![Screen Shot 2014-02-13 at 8.17.26 PM.png](https://bitbucket.org/repo/k7kBAM/images/347966363-Screen%20Shot%202014-02-13%20at%208.17.26%20PM.png)
 
 
 9. You are able to set up labels, titles, font sizes, legends and may more on side panel tabs, take a look at [**this**](Viewing and manipulating plots) chapter.
-    ![Screen Shot 2014-02-13 at 8.28.06 PM.png](https://bitbucket.org/repo/k7kBAM/images/3056906905-Screen%20Shot%202014-02-13%20at%208.28.06%20PM.png)
+    
+    >![Screen Shot 2014-02-13 at 8.28.06 PM.png](https://bitbucket.org/repo/k7kBAM/images/3056906905-Screen%20Shot%202014-02-13%20at%208.28.06%20PM.png)
 
 
 10. By clicking the plot preview you can enlarge it for better view. When everything is ready you can get the plot as PDF bt clicking green "Line plot" button just on the top of side panel.
