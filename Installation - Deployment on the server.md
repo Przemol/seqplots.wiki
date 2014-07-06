@@ -41,7 +41,6 @@ After successful installation the SeqPlost web GUI will be available at `your_se
 
 For further usage please refer to [quick start guide](Quick%20start) or specific chapters of [documentation](..).
 
---------------------------------
 ### Additional genome packages ###
 Genomic packages can be installed using standard bioconductor installer (Internet connection required). For example, to instal human reference genome (hg19):
 
@@ -134,3 +133,4 @@ The following dependencies must be installed in R:
 54             class   7.3-10
 55              MASS   7.3-33
 ```
+
