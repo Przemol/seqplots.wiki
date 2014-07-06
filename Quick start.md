@@ -12,9 +12,9 @@ Quick start guide
 3. When all is done press blue "Start upload" button. After upload and processing is done the green "SUCCESS" label should show. It means that file is on the registered and ready to use. Occasionally the file might be mot formatted properly or chromosome names might not agree with reference genome. In such case a verbose error will window appears and file as labeled as "ERROR". For further information please refer to [**errors chapter**](Errors explained).
     ![Screen Shot 2014-02-13 at 7.03.11 PM.png](https://bitbucket.org/repo/k7kBAM/images/2173913735-Screen%20Shot%202014-02-13%20at%207.03.11%20PM.png)
 
-4. Dismiss upload window and press blue "New plot set" button on side panel. This will bring up file management window. In file management window select ant least one file from "Features" tab and either one or more file from "Tracks" file or sequence motif(s). The sequence motifs and tracks can be processed and plotted together.
 
-    > ![Screen Shot 2014-02-13 at 7.35.03 PM.png](https://bitbucket.org/repo/k7kBAM/images/1516552367-Screen%20Shot%202014-02-13%20at%207.35.03%20PM.png)
+4. Dismiss upload window and press blue "New plot set" button on side panel. This will bring up file management window. In file management window select ant least one file from "Features" tab and either one or more file from "Tracks" file or sequence motif(s). The sequence motifs and tracks can be processed and plotted together.
+    >![Screen Shot 2014-02-13 at 7.35.03 PM.png](https://bitbucket.org/repo/k7kBAM/images/1516552367-Screen%20Shot%202014-02-13%20at%207.35.03%20PM.png)
 
 5. When you decided which files/motifs to plot it is time to set up the processing options. You can find these in the button of plotting window. For first plot you should do just fine with default options, to learn more check [**this**](Running the plot-set jobs) section.
 
