@@ -47,3 +47,4 @@ The package content
 * SeqPlots dependency packages (including Shiny, rtracklayer and BSgenome)
 * Full genome sequences for Caenorhabditis elegans (UCSC version ce10) - BSgenome.Celegans.UCSC.ce10 R package
 * SeqPlots package
+
