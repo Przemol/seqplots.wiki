@@ -6,28 +6,28 @@ Quick start guide
 
 
 2. Upload some feature (BED or GFF) and track (BigWig or WIG) files. They can be gzip compressed (e.g. file1.bed.gz). Press green "Add files..." button or just drag and drop files into the window. The ready to upload files will show up in upload window, where you select user name, reference genome and optionally add some comments.
-    ![Screen Shot 2014-02-13 at 7.07.50 PM.png](https://bitbucket.org/repo/k7kBAM/images/937999285-Screen%20Shot%202014-02-13%20at%207.07.50%20PM.png)
+    >![Screen Shot 2014-02-13 at 7.07.50 PM.png](https://bitbucket.org/repo/k7kBAM/images/937999285-Screen%20Shot%202014-02-13%20at%207.07.50%20PM.png)
 
 
 3. When all is done press blue "Start upload" button. After upload and processing is done the green "SUCCESS" label should show. It means that file is on the registered and ready to use. Occasionally the file might be mot formatted properly or chromosome names might not agree with reference genome. In such case a verbose error will window appears and file as labeled as "ERROR". For further information please refer to [**errors chapter**](Errors explained).
-    ![Screen Shot 2014-02-13 at 7.03.11 PM.png](https://bitbucket.org/repo/k7kBAM/images/2173913735-Screen%20Shot%202014-02-13%20at%207.03.11%20PM.png)
+    >![Screen Shot 2014-02-13 at 7.03.11 PM.png](https://bitbucket.org/repo/k7kBAM/images/2173913735-Screen%20Shot%202014-02-13%20at%207.03.11%20PM.png)
 
 
 4. Dismiss upload window and press blue "New plot set" button on side panel. This will bring up file management window. In file management window select ant least one file from "Features" tab and either one or more file from "Tracks" file or sequence motif(s). The sequence motifs and tracks can be processed and plotted together.
-    ![Screen Shot 2014-02-13 at 7.35.03 PM.png](https://bitbucket.org/repo/k7kBAM/images/1516552367-Screen%20Shot%202014-02-13%20at%207.35.03%20PM.png)
+    >![Screen Shot 2014-02-13 at 7.35.03 PM.png](https://bitbucket.org/repo/k7kBAM/images/1516552367-Screen%20Shot%202014-02-13%20at%207.35.03%20PM.png)
 
 
 5. When you decided which files/motifs to plot it is time to set up the processing options. You can find these in the button of plotting window. For first plot you should do just fine with default options, to learn more check [**this**](Running the plot-set jobs) section.
-    ![Screen Shot 2014-02-13 at 7.29.30 PM.png](https://bitbucket.org/repo/k7kBAM/images/3663675725-Screen%20Shot%202014-02-13%20at%207.29.30%20PM.png)
+    >![Screen Shot 2014-02-13 at 7.29.30 PM.png](https://bitbucket.org/repo/k7kBAM/images/3663675725-Screen%20Shot%202014-02-13%20at%207.29.30%20PM.png)
 
 
 6. After options are set up press blue "Run calculation" button. This will dismiss the file management modal and show processing window. Here you can observe the progress of the task and optionally cancel it if no longer required (or you forgot to add some very important file to the plot-set).
-    ![Screen Shot 2014-02-13 at 7.56.24 PM.png](https://bitbucket.org/repo/k7kBAM/images/3471340513-Screen%20Shot%202014-02-13%20at%207.56.24%20PM.png)
+    >![Screen Shot 2014-02-13 at 7.56.24 PM.png](https://bitbucket.org/repo/k7kBAM/images/3471340513-Screen%20Shot%202014-02-13%20at%207.56.24%20PM.png)
 
 
 7. After some time the calculation will finish (fingers crossed, without the error) and you will be able to see plot set array. In here you can choose which feature-track or feature-motif pairs to plot. Choose one or more checkboxes and press grey "Replot" button (or RETURN from your keyboard). You can also check "Reactive plotting" checkbook just next to it - it will automatically apply changes to plots as soon you make them.
-    ![Screen Shot 2014-02-13 at 8.12.37 PM.png](https://bitbucket.org/repo/k7kBAM/images/1359290414-Screen%20Shot%202014-02-13%20at%208.12.37%20PM.png)
-    >![Screen Shot 2014-02-13 at 8.01.31 PM.png](https://bitbucket.org/repo/k7kBAM/images/652904441-Screen%20Shot%202014-02-13%20at%208.01.31%20PM.png)
+    >![Screen Shot 2014-02-13 at 8.12.37 PM.png](https://bitbucket.org/repo/k7kBAM/images/1359290414-Screen%20Shot%202014-02-13%20at%208.12.37%20PM.png)
+    >>![Screen Shot 2014-02-13 at 8.01.31 PM.png](https://bitbucket.org/repo/k7kBAM/images/652904441-Screen%20Shot%202014-02-13%20at%208.01.31%20PM.png)
 
 
 8. Congratulation! Your First plot is complete, you can see the preview of it on the side panel.
