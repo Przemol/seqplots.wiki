@@ -1,12 +1,16 @@
-# Deployment on the server #
+Deployment on the server
+========================
+
 > The server version is designed to be used by advanced users, who would like to provide shared SeqPlots service to a group of people.
 
-##### System requirements
+**System requirements:**
+
 * R 3.1 or higher
 * Shiny Server 1.0 or higher
 
+Installation
+------------
 
-## **Installation**
 1\. Install and configure the Shiny Server by following the instructions on https://github.com/rstudio/shiny-server
 
 2\. Install SeqPlots R package and dependences by following the instruction [here](Installation%20-%20R%20package)
@@ -30,13 +34,15 @@ Sys.setenv('root'='/var/shiny-server/DATA')
 ```
 
 
-## **Usage**
+Usage
+-----
+
 After successful installation the SeqPlost web GUI will be available at `your_server_name:3838/seqplots/`.
 
 For further usage please refer to [quick start guide](Quick%20start) or specific chapters of [documentation](..).
 
 --------------------------------
-##### Additional genome packages
+### Additional genome packages ###
 Genomic packages can be installed using standard bioconductor installer (Internet connection required). For example, to instal human reference genome (hg19):
 
 ```
@@ -47,8 +53,9 @@ biocLite("BSgenome.Hsapiens.UCSC.hg19")
 Corresponding genome packages are required before uploading the files for plotting. 
 Full list of supported genomes is avilable here: http://www.bioconductor.org/packages/release/BiocViews.html#___BSgenome
 
-------------------------------
-##### Alternative installation
+
+Alternative installation
+------------------------
 SeqPlots can be directly cloned into Shiny Server application folder from git repository by using `git clone https://przemol@bitbucket.org/przemol/seqplots.git`. The data location can be set up with following R code:
 
 ```
@@ -68,9 +75,7 @@ if (!all(sapply(c("removedFiles", "files", "publicFiles", "tmp"), dir.create)))
 message("\nData loaction: ", root)
 ```
 
-
-
-The following dependences must be installed in R:
+The following dependencies must be installed in R:
 ```
               package  version
 1              shiny   0.10.0
