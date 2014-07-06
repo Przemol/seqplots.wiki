@@ -38,7 +38,7 @@ Quick start guide
 
 8. Congratulation! Your First plot is complete, you can see the preview of it on the side panel.
     
->![Screen Shot 2014-02-13 at 8.17.26 PM.png](https://bitbucket.org/repo/k7kBAM/images/347966363-Screen%20Shot%202014-02-13%20at%208.17.26%20PM.png)
+    >![Screen Shot 2014-02-13 at 8.17.26 PM.png](https://bitbucket.org/repo/k7kBAM/images/347966363-Screen%20Shot%202014-02-13%20at%208.17.26%20PM.png)
 
 
 9. You are able to set up labels, titles, font sizes, legends and may more on side panel tabs, take a look at [**this**](Viewing and manipulating plots) chapter.
