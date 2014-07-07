@@ -49,4 +49,4 @@ Downloading and removing files
 ------------------------------
 Clicking the `New plot set` button brings up the **file collection window**. The primary function of this window is to choose signal tracks and feature files to use for calculating the plots. However, it also provides basic file management capabilities. Information on files can be reviewed and files can be downloaded or deleted.  Fields can be searched, filtered and sorted by any column. The red `x` button on the right site of file table removes a single file from the collection, while `Remove selected files` button will erase all selected files.
 
-> ![The file collection window](img/06_04.pmg)
+> ![The file collection window](img/06_04.png)
