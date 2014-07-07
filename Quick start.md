@@ -3,7 +3,7 @@ Quick start guide
 
 1. Start the SeqPlots. Refer to installation guides for platform specific information. After successful initiation the web interface should automatically open in your default web browser. If you are web server user just navigate your browser to server address.
 
-    ![The SeqPlots interface in web browser](img/02_01.png "Optional title") \
+    ![The SeqPlots interface in web browser](img/02_01.png "Optional title")\
 
 
 2. Upload some feature (BED or GFF) and track (BigWig or WIG) files. They can be gzip compressed (e.g. file1.bed.gz). Press green "Add files..." button or just drag and drop files into the window. The ready to upload files will show up in upload window, where you select user name, reference genome and optionally add some comments.
