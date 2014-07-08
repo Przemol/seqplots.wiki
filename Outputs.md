@@ -3,7 +3,7 @@ Output files and batch operations
 
 Plots can be downladed as portable document files (PDFs) by clicking `Line plot` or `Heatmap` buttons in "Download:" section of **tool panel** (above the plot preview).
 
-> ![Download:" section of tool panel with `Line plot` and `Heatmap` buttons](09_01.png)
+> ![Download:" section of tool panel with `Line plot` and `Heatmap` buttons](img/09_01.png)
 
 Small buttons next to `Line plot` and `Heatmap` produce additional output files:
 
@@ -41,7 +41,7 @@ Table view:
 | chrI        | 5171285	  | 5175522	  | 4238      |	-		   | g1             | 2				      | 3			    | 50				   | 43         |
 | chrI		    | 9616508	  | 9618109	  | 1602	    | -		   | g1				      | 3				      | 3			    | 13				   | 43         |
 | chrI		    | 3608395	  | 3611844	  | 3450	    | +		   | g1				      | 4				      | 3			    | 11				   | 12         |
-| ----------- | --------- | --------- | --------- | ------ | -------------- | ------------- | --------- | ------------ | ---------- |
+
 
 PDF output size
 ---------------
@@ -54,13 +54,13 @@ The last tab (`Batch operation and setup`) on the **tool panel** includes batch 
 * `Legal` - US Legal portrait: 8.5" × 14"
 * `Executive` - a.k.a Monarch paper: 7.25 × 10.5"
 
-> ![The view on top part of batch operation and setup panel](09_02.png)
+> ![The view on top part of batch operation and setup panel](img/09_02.png)
 
 Batch operations 
 ----------------
 Controls to plot multiple plots at once are located on the `Batch operation and setup` tab, just below PDF paper options. It is possible to output the plots to multipage PDF, plot an array of plots on a single page (for average plots) or mix these options together.
 
-> ![The view on bottom part of batch operation and setup panel](09_03.png)
+> ![The view on bottom part of batch operation and setup panel](img/09_03.png)
 
 The first drop-down controls the type of the plot - either average or heatmap. The second drop down determines the strategy to traverse the **plot grid**. The options include:
 
@@ -74,5 +74,5 @@ The `multi plot grid` option controls how many plots will be placed on each page
 
 Finally, pressing `Get PDF` produces the final output file. Please see example below:
 
-> ![Batch plot usage example - multiple average plots aranged in 6x2 plot grid](09_04.png)
+> ![Batch plot usage example - multiple average plots aranged in 6x2 plot grid](img/09_04.png)
 
