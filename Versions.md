@@ -4,6 +4,7 @@ Version History
 SeqPlots v0.9.1 RC
 --------------------------------------------------------------------------------------------------------------
 GENERAL:
+
 * inputs and features sorted alphabetically
 * DataTables v1.10.0 with pagination, selection number indicator and infinite row selections
 * buttons for heatmap and lineplots, PDF default sizes, 
