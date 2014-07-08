@@ -2,6 +2,7 @@ Plotting
 ========
 > This section focuses on average (line) plots and options common between these and heatmaps. For heatmap options please refer to heatmps documentation.
 
+
 Previewing plot
 ---------------
 
@@ -14,6 +15,7 @@ If at least one pair on **plot array** is selected pressing `Line plot` button p
 > ![The tab selection area - icons represnts seven panels](img/07_02.png)
 
 Below the plotting buttons are seven panels. On application start the first panel responsible for bringing file upload, management and plot set calculation modals is active. The further three panels hold common plot settings.
+ 
  
 Titles and axis panel 
 --------------------- 
@@ -29,7 +31,8 @@ This panel groups settings influencing the plot main title, axis labels, various
 * `Set X-axis limits` - Set hard plotting limits for X-axis; default values are whole range chosen during plot set calculation
 * `Set Y-axis limits` - Set hard plotting limits for Y-axis; default values are a range between lowest and highest mean signal extended by error estimate
 
-> ![Clipboard06.png](https://bitbucket.org/repo/k7kBAM/images/2242237196-Clipboard06.png)
+> ![The view on titles and axis panel](img/07_03.png)
+
 
 Guide lines and data scaling
 ----------------------------
@@ -41,13 +44,13 @@ Controls in this panel controls the display of guide lines and error estimates, 
 * `Show horizontal guide line` - show the horizontal line at user determined height; turn off by default
 * `Show error estimates` - show error standard error and 95% confidence interval as fields, if turned off only the line representing the mean signal is shown; turn on by default
 
-> ![Clipboard08.png](https://bitbucket.org/repo/k7kBAM/images/1283370241-Clipboard08.png)
+> ![The view on guide lines and data scaling](img/07_04.png)
+
 
 Keys, labels and colors panel
 -----------------------------
 
 This panel groups two types of controls. `Colors`, `Label` and `Priority/Order` are a checkboxes revealing further controls on **plot set grid**, specific for a feature-track pair or sub-heatmap. `Show plot key`, `Show error estimate key` and `Legend font size` re global controls specific for average plots. Inputs on **plot set grid** do not have specific labels, but the tooltip explaining their meaning is shown on mouse cursor hover.
-
 
 * `Colors` - checkboxes revealing a color picker on **plot set grid**. This input allows to control the colors of specific feature-track pair average plots or sub-heatmaps. In browser supporting the color picker 'e.g Chrome' the system dialog will show up. In other browsers (e.g. Firefox) the javaScript color picker will be initialized.
 * `Label` - checkboxes revealing a label text input **plot set grid**. This controls the names shown on the **key** with average plots or the heatmap top labels.
@@ -56,4 +59,4 @@ This panel groups two types of controls. `Colors`, `Label` and `Priority/Order` 
 * `Show error estimate key` - shows the key gexplaining the meaning of error fields. If turnedon the additional drop-down allows to choose the position on the plot, top-left by default 
 * `Legend font size` - set the size of font used to plot the keys; 12 default 
 
-> ![Clipboard09.png](https://bitbucket.org/repo/k7kBAM/images/935999094-Clipboard09.png) ![Screenshot 2014-07-03 15.28.23.png](https://bitbucket.org/repo/k7kBAM/images/3110269793-Screenshot%202014-07-03%2015.28.23.png)
+> ![The view on keys, labels and colors panel (left). Color picker, label text input and Priority/Order checkboxes reviled on plot set grid (right).](img/07_05.png) ![](img/07_06.png)
