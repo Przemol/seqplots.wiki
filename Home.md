@@ -11,9 +11,9 @@ Content list
     * **[Mac OS X app](Installation - Mac OS X app)**
     * **[R package](Installation - R package)**
     * **[Deployment on the server](Installation - Deployment on the server)**
-3. [**Adding and managing files**](Adding and managing files)
-4. [**Creating new plot sets**](Creating new plot sets)
-5. [**Viewing and manipulating plots**](Viewing and manipulating plots)
+3. [**Adding and managing files**](Files)
+4. [**Creating new plot sets**](PlotSets)
+5. [**Viewing and manipulating plots**](Plotting)
 6. [**Heatmaps**](Heatmaps)
 7. [**Output files and batch operations**](Outputs)
 8. [**Advanced options**](AdvOup)

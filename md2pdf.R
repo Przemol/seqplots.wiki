@@ -87,7 +87,7 @@
 
 pandoc <- 'pandoc -o SeqPlots.tex -t latex --latex-engine=xelatex -RSs --reference-links --chapters --number-sections --toc --listings --normalize --self-contained --csl=apa.csl -H margins.sty -V papersize:"a4paper"'
 md <- c('Home.md', 'Quick Start.md', 'Installation - Mac OS X app.md', 'Installation - R package.md', 'Installation - Deployment on the server.md',
-        'Adding and managing files.md', 'Creating new plot sets.md', 'Viewing and manipulating plots.md', 'Heatmaps.md', 'Outputs.md', 
+        'Files.md', 'PlotSets.md', 'Plotting.md', 'Heatmaps.md', 'Outputs.md', 
         'AdvOup.md', 'Errors explained.md', 'Version History.md', 'Terms.md')
 cat(paste(pandoc, paste0('"', md[1:6], '"', collapse=' ')))
 system( paste(pandoc, paste0('"', md[1:6], '"', collapse=' ')), intern = TRUE )
