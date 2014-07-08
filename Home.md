@@ -8,9 +8,9 @@ Content list
 ------------
 1. [**Quick start**](QuickStart)
 2. **Installation**
-    * **[Mac OS X app](Installation - Mac OS X app)**
-    * **[R package](Installation - R package)**
-    * **[Deployment on the server](Installation - Deployment on the server)**
+    * **[Mac OS X app](Install_OSX)**
+    * **[R package](Install_R)**
+    * **[Deployment on the server](Install_server)**
 3. [**Adding and managing files**](Files)
 4. [**Creating new plot sets**](PlotSets)
 5. [**Viewing and manipulating plots**](Plotting)
