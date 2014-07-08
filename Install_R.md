@@ -11,7 +11,7 @@ Installation
 ------------
 
 To install SeqPlots package, start R and enter:
-``` {#mycode .haskell .numberLines startFrom="100"}
+``` {.haskell .numberLines}
 source("http://bioconductor.org/biocLite.R")
 biocLite("SeqPlots")
 ```
