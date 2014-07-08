@@ -7,7 +7,7 @@ Welcome to **SeqPlots**
 Content list
 ------------
 1. [**Quick start**](QuickStart)
-2. **Installation**
+2. Installation
     * **[Mac OS X app](Install_OSX)**
     * **[R package](Install_R)**
     * **[Deployment on the server](Install_server)**
