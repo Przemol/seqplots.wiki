@@ -12,11 +12,11 @@ Installation
 
 To install SeqPlots package, start R and enter:
 
-``````
+```
 {.r .numberLines}
 source("http://bioconductor.org/biocLite.R")
 biocLite("SeqPlots")
-```````
+```
 
 To install SeqPlots development package, start R and enter:
 
