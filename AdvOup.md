@@ -2,7 +2,7 @@ Advanced options
 ================
 Some additional SeqPlots options can be located at very bottom of `Bach operation and setup` tab:
 
-> ![Screenshot 2014-07-03 23.54.46.png](https://bitbucket.org/repo/k7kBAM/images/3398572148-Screenshot%202014-07-03%2023.54.46.png)
+> ![The view on 'Advanced options' section of the batch operation and setup panel](img/10_01.png)
 
 * `Keep 1:1 aspect ratio in batch mode` - This option guarantee that the ratio between X- and Y-axis height will be 1, hence the produced plots will be rectangular in batch mode. This prevent stretching the plots while fitting the single row or column to one page. Turned on by default.
 
