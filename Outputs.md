@@ -3,9 +3,10 @@ Output files and batch operations
 
 Plots can be downladed as portable document files (PDFs) by clicking `Line plot` or `Heatmap` buttons in "Download:" section of **tool panel** (above the plot preview).
 
-> ![Screenshot 2014-07-03 22.49.20.png](https://bitbucket.org/repo/k7kBAM/images/2975483058-Screenshot%202014-07-03%2022.49.20.png)
+> ![Download:" section of tool panel with `Line plot` and `Heatmap` buttons](09_01.png)
 
 Small buttons next to `Line plot` and `Heatmap` produce additional output files:
+
 * `i` button next to `Line plot` downloads the PDF containing average plot keys
 * `cluster diagram` button next to `Heatmap` downloads a cluster report giving cluster assignments for each feature as a comma separated value (CSV) spreadsheet.
 
@@ -25,13 +26,17 @@ The cluster report contains following columns:
 Sample report:
 
 ```
-#!
 chromosome	start	end		width	strand	metadata_group	originalOrder	ClusterID	SortingOrder	FinalOrder
 chrI		9065087	9070286	5200	+		g1				1				1			3				3
 chrI		5171285	5175522	4238	-		g1				2				3			50				43
 chrI		9616508	9618109	1602	-		g1				3				3			13				43
 chrI		3608395	3611844	3450	+		g1				4				3			11				12
 ```
+
+| Function name | Description                    |
+| ------------- | ------------------------------ |
+| `help()`      | Display the __help__ window.   |
+| `destroy()`   | **Destroy your computer!**     |
 
 PDF output size
 ---------------
@@ -44,13 +49,13 @@ The last tab (`Batch operation and setup`) on the **tool panel** includes batch 
 * `Legal` - US Legal portrait: 8.5" × 14"
 * `Executive` - a.k.a Monarch paper: 7.25 × 10.5"
 
-> ![Screenshot 2014-07-03 23.00.12.png](https://bitbucket.org/repo/k7kBAM/images/4195568431-Screenshot%202014-07-03%2023.00.12.png)
+> ![The view on top part of batch operation and setup panel](09_02.png)
 
 Batch operations 
 ----------------
 Controls to plot multiple plots at once are located on the `Batch operation and setup` tab, just below PDF paper options. It is possible to output the plots to multipage PDF, plot an array of plots on a single page (for average plots) or mix these options together.
 
-> ![Screenshot 2014-07-03 23.26.36.png](https://bitbucket.org/repo/k7kBAM/images/565309864-Screenshot%202014-07-03%2023.26.36.png)
+> ![The view on bottom part of batch operation and setup panel](09_03.png)
 
 The first drop-down controls the type of the plot - either average or heatmap. The second drop down determines the strategy to traverse the **plot grid**. The options include:
 
@@ -64,4 +69,5 @@ The `multi plot grid` option controls how many plots will be placed on each page
 
 Finally, pressing `Get PDF` produces the final output file. Please see example below:
 
-> ![Screenshot 2014-07-03 23.44.27.png](https://bitbucket.org/repo/k7kBAM/images/728821807-Screenshot%202014-07-03%2023.44.27.png)
+> ![Batch plot usage example - multiple average plots aranged in 6x2 plot grid](09_04.png)
+

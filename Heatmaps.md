@@ -53,3 +53,4 @@ Many options from other tabs influence heatmap output. Here we provide the list 
     * `Label` - allows to set up custom sub-heatmap top labels
     * `Priority/Order` - The feature-track pairs with the highest priority will be plotted as left-most sub-heatmaps. 
     * `Legend font size` - control the font size of common color key, inactive if heatmaps have individual color keys; 12 default
+
