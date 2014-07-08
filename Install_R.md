@@ -19,36 +19,38 @@ biocLite("SeqPlots")
 
 To install SeqPlots development package, start R and enter:
 
-```r
+```{.r}
 install.packages('devtools')
-devtools::install_bitbucket(repo='SeqPlots_Rpackage', username='przemol', auth_user=readline('User?> '), password=readline('Password?> '), dependencies="Depends")
+devtools::install_bitbucket(repo='SeqPlots_Rpackage', username='przemol', 
+auth_user=readline('User?> '), password=readline('Password?> '), dependencies="Depends")
 ```
 
 Usage
 -----
 
 From R prompt run:
-```
-#!r
+
+```{.r}
 library(seqplots)
 seqplots()
 ```
+
 After a successful initiation the user interface will be opened in your default web browser. For further usage please refer to [quick start guide](Quick%20start) or specific chapters of [documentation](..).
 
 The `seqplots` function accepts "root" argument, which allows to change the data location folder (by default your home directory will be used), e.g.:
-```
-#!r
+
+```{.r}
 seqplots(root='/path/to/data/location')
 ```
 
 ### Additional genome packages ###
 Genomic packages can be installed using standard bioconductor installer (Internet connection required). For example, to instal human reference genome (hg19):
 
-```
-#!r
+```{.r}
 source("http://bioconductor.org/biocLite.R")
 biocLite("BSgenome.Hsapiens.UCSC.hg19")
 ```
+
 Corresponding genome packages are required before uploading the files for plotting. 
 Full list of supported genomes is avilable here: http://www.bioconductor.org/packages/release/BiocViews.html#___BSgenome
 
