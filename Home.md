@@ -17,7 +17,7 @@ Content list
 6. [**Heatmaps**](Heatmaps)
 7. [**Output files and batch operations**](Outputs)
 8. [**Advanced options**](AdvOup)
-9. [**Error messages explained**](Errors explained)
+9. [**Error messages explained**](Errors)
 10. [**Version history**](Versions)
 11. [Feature requests and bugs reporting](#markdown-header-issues-and-bugs)
 12. [Source code and related projects](#markdown-header-source-code)
