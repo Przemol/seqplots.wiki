@@ -1,5 +1,5 @@
-Deployment on the server
-========================
+Installation: Deployment on the server
+======================================
 
 > The server version is designed to be used by advanced users, who would like to provide shared SeqPlots service to a group of people.
 
