@@ -7,11 +7,11 @@ Previewing plot
 
 After calculating or loading plot set select the pairs of features and tracks/motifs using **plot array** checkboxes. Clicking on the column name (tracks/motifs) toggles the whole column selection, Similarly clicking on row name (features) toggles the whole row selection. Clicking on top-left most cell of **plot array** toggles the selection of whole array.
 
-> ![Plot preview and heatmap buttons ](img/07_01.png)
+> ![Plot preview plus `Line plot`, `Heatmap` and `refresh` buttons](img/07_01.png)
 
 If at least one pair on **plot array** is selected pressing `Line plot` button produces average plot preview and `Heatmap` button the heatmap preview. Finally, pressing `refresh` button or [RETURN] key from keyboard applies the new selection and options. These operations are done automatically in [reactive mode](AdvancedOptions).
 
-> ![Clipboard05.png](https://bitbucket.org/repo/k7kBAM/images/2659621116-Clipboard05.png)
+> ![The tab selection area - icons represnts seven panels](img/07_02.png)
 
 Below the plotting buttons are seven panels. On application start the first panel responsible for bringing file upload, management and plot set calculation modals is active. The further three panels hold common plot settings.
  

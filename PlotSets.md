@@ -45,7 +45,7 @@ Plotting sequence motif density
 1. **`Plot heatmap or error estimates`** - this checkbox determines if heatmap matrix and error estimates should be calculated. If unchecked much faster algorithm will be used for motif density calculation, but only the average plot without the error estimates will be available.
 1. **`Match reverse complement as well`** - determined if reverse complement motif should be reported as well. For example the TATA motif will report both TATA and ATAT with this option selected.
 
-> ![Sequence features selection tab](img/06/06_02.png)
+> ![Sequence motifs selection tab](img/06/06_02.png)
 
 Clicking `Add` button adds the motif to plot set, while `Reset All` clears the motif selection. On the right side from motif setting panel is the list summary of included motifs.
 
