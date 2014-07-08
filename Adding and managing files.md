@@ -1,7 +1,8 @@
 Adding and managing files
 =========================
 
-**Supported file formats**
+Supported file formats
+----------------------
 
 Tracks:
 
