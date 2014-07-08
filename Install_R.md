@@ -11,14 +11,15 @@ Installation
 ------------
 
 To install SeqPlots package, start R and enter:
+
 ```{.haskell}
 source("http://bioconductor.org/biocLite.R")
 biocLite("SeqPlots")
 ```
 
 To install SeqPlots development package, start R and enter:
-```
-#!r
+
+```r
 install.packages('devtools')
 devtools::install_bitbucket(repo='SeqPlots_Rpackage', username='przemol', auth_user=readline('User?> '), password=readline('Password?> '), dependencies="Depends")
 ```
