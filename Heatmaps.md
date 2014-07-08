@@ -3,25 +3,25 @@ Plotting and adjusting heatmaps
 
 Heatmaps can be more informative comparing to average plots. If the variability in signal along given genomic feature comes from different biological classes the average plot might not be sufficient for proper examination of the signal or even misleading. SeqPlots implements heatmap plotting in similar way to Galaxy, plotting track-feature pairs as sub-heatmaps horizontally aligned on single figure. All sub-heatmaps must have the same number of data rows, hence in single plot mode simultaneous plotting is possible only on single feature or features containing exact same number of ranges. The heatmaps can be sorted and clustered by k-means, hierarchical clustering and super self organising maps (SupreSOM).
 
-> ![Heatmap example](https://bitbucket.org/repo/k7kBAM/images/1895213226-heanmap_good_ex.png)
+> ![An example of heatmap plot](img/08_01.png)
 
 Heatmap setup tab
 -----------------
 
 This tab groups heatmap specific options, that allows to manipulate various data processing and graphical options.
 
-> ![c.png](https://bitbucket.org/repo/k7kBAM/images/1661998410-c.png)
+> ![The view on Heatmap setup tab (left). Color picker, Label text input, Priority/Order checkboxes, Choose individual heatmaps for sorting/clustering control and Set individual color key limits numric inputs reviled on plot set grid (right).](img/08_02.png)
 
 * **`Preview heatmap`** - this checkbox indicates whether the preview of average plot or heatmap will be produced, its state is linked to `Line plot` and `Heatmap` buttons above the option tabs. It can be toggled from keyboard by using Ctrl/Cmd+H key combination
 * **`Sort heatmap rows by mean signal`** - sorts the heatmap rows based on the mean value of each row across all sub-heatmps. The highest values on top. Turned off by default.
 * **`Clustering algorithm`** - determines which clustering algorithm (k-means, hierarchical or SupreSOM) will be used to produce the clusters or turns of the clustering while *`do not cluster`* is selected. K-means by default.
 * **`Choose individual heatmaps for sorting/clustering`** - similarly to `Colors`, `Label` and `Priority/Order`, which also works for heatmaps, this checkbox reveals new control on on **plot set grid** that determines if given sub-heatmap should be included in plotting and/or clustering. The excluded sub-plots will be plotted and clustered/ordered along with other sub-heatmaps, but their values would not influence the clustering/sorting. By default all sub-heatmaps are included. Following example shows hierarchical clustering on both heatmaps included (left) and second heatmap excluded (right):
 
-    >  ![d.png](https://bitbucket.org/repo/k7kBAM/images/2864299128-d.png)
+    >  ![`Choose individual heatmaps for sorting/clustering` usage example: hierarchical clustering on both heatmaps included (left) and second heatmap excluded (right)](img/08_03.png)
 
 * **`Heatmaps have individual color keys`** - this option determines if each sub-heatmap should have separate color key (plotted below the heatmap) or single, common key should be calculated for all sub-plots (plotted rightmost). By default all sub-heatmap have its own color keys. The example below show the difference between separate (left) and common (right) color keys:
 
-    > ![e.png](https://bitbucket.org/repo/k7kBAM/images/808834340-e.png)
+    > ![`Heatmaps have individual color keys` usage example: separate (left) and common (right) color keys](img/08_04.png)
 
 * **`Set default color key limits`** - this option determines the limits in mapping the numerical values to the colors. The range of generated is dependent on these options. Values smaller and lower than given limits will not produce further increase of heatmap color range, but will be plotted in the same color as closest limit value. If this checkbox is not selected, these values are auro-generated using **`Color key scaling`** parameter. If it is of two numerical fields are shown to hard set the limits. 
     * **`Color key scaling`** - this slider influence how color key limits are generated. For example, 0.01 (default value) calculates limits using data range from 1-99 percentile of available data points. 0.1 uses data range from 10-90 percentile. The general formula for limit is: [quantile(data, `Color key scaling`); quantile(data, 1-`Color key scaling`)]
@@ -30,7 +30,7 @@ This tab groups heatmap specific options, that allows to manipulate various data
 * **`Set individual color key limits`** - this option is similar to manual set up of color key limits, but allows to set up different values for individual sub-heatmaps. When this checkbox is selected **`min`** and **`max`** numeric inputs are revealed on **plot set grid** 
 * **`Set default colorspace`** - When this option is selected three color pickers are being shown. This allows to set up custom color mappings for heatmaps. The following example below shows standard jet colors (left), default blue color mapping after selecting the checkbox (middle) and custom color selection (right):
 
-   > ![f.png](https://bitbucket.org/repo/k7kBAM/images/4247221852-f.png)
+   > ![`Set default colorspace` usage example: standard jet colors (left), default blue color mapping after selecting the checkbox (middle) and custom color selection (right)](img/08_05.png)
 
 Other options controlling heatmap appearance
 --------------------------------------------
