@@ -7,7 +7,7 @@ The **file collection modal** allows choosing signal tracks and feature files fr
 * `Features` gather genomic feature files, that is BED, GFF and GTF
 * `Sequence features` allows to set up the sequence motif density track
 
-> ![The file collection modal](img/06_01.png)
+> ![The file collection modal](img/06/06_01.png)
 
 Selecting files
 ---------------
@@ -45,7 +45,7 @@ Plotting sequence motif density
 1. **`Plot heatmap or error estimates`** - this checkbox determines if heatmap matrix and error estimates should be calculated. If unchecked much faster algorithm will be used for motif density calculation, but only the average plot without the error estimates will be available.
 1. **`Match reverse complement as well`** - determined if reverse complement motif should be reported as well. For example the TATA motif will report both TATA and ATAT with this option selected.
 
-> ![Sequence features selection tab](img/06_02.png)
+> ![Sequence features selection tab](img/06/06_02.png)
 
 Clicking `Add` button adds the motif to plot set, while `Reset All` clears the motif selection. On the right side from motif setting panel is the list summary of included motifs.
 
@@ -53,8 +53,9 @@ Starting the plot set calculation
 ---------------------------------
 The option are executed by pressing `Run calculation` button. This dismisses the **file collection modal** and brings up the calculation dialog, which shows the progress. On Linux and Mac OS X (systems supporting fork based parallelization) the calculation can be stopped using the `Cancel` button - this will bring back all settings in **file collection modal**.
 
-> ![The calculation progress dialog](img/06_03.png)
+> ![The calculation progress dialog](img/06/06_03.png)
 
 After the successful execution the **plot array** will appear. In case of error the informative error pop-up will explain the problem. Please reffer to error section for further information.
 
-> ![The plot array](img/06_04.png)
+> ![The plot array](img/06/06_04.png)
+

@@ -3,3 +3,9 @@
 .RData
 *.html
 *.Rproj
+*.pdf
+*.tex
+*.log
+.DS_Store
+*.gz
+*.toc
