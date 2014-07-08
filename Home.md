@@ -18,7 +18,7 @@ Content list
 7. [**Output files and batch operations**](Outputs)
 8. [**Advanced options**](AdvOup)
 9. [**Error messages explained**](Errors explained)
-10. [**Version history**](Version History)
+10. [**Version history**](Versions)
 11. [Feature requests and bugs reporting](#markdown-header-issues-and-bugs)
 12. [Source code and related projects](#markdown-header-source-code)
 13. [**Explanation of terms used in documentation**](Terms)
