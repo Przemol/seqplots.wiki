@@ -93,7 +93,7 @@ cat(paste(pandoc, paste0('"', md, '"', collapse=' ')))
 system( paste(pandoc, paste0('"', md, '"', collapse=' ')), intern = TRUE )
 writeLines(gsub('\\\\begin\\{figure\\}\\[htbp\\]', '\\\\begin{figure}[H]', readLines('SeqPlots.tex')), 'SeqPlotsH.tex')
 
-pandocPDF <- 'pandoc -o SeqPlots.pdf -t latex --latex-engine=xelatex -RSs --reference-links --chapters --number-sections --toc --listings --normalize --self-contained --csl=apa.csl -H margins.sty -V papersize:"a4paper"'
+pandocPDF <- 'pandoc -o SeqPlots2.pdf -t latex --latex-engine=xelatex -RSs --reference-links --chapters --number-sections --toc --normalize --self-contained -H margins.sty -V papersize:"a4paper" --highlight-style=tango'
 system( paste(pandocPDF, paste0('"', md, '"', collapse=' ')), intern = TRUE )
 
 
@@ -106,4 +106,4 @@ writeLines(c('R:', 'S:', 's:', 'reference-links:', 'chapters:', 'number-sections
 
 pandoc(md, format='latex', ext='pdf', config = 'config.txt')
 
-mogrify -density 96 -units PixelsPerInch myimage.png
+mogrify -density 150 -units PixelsPerInch myimage.png

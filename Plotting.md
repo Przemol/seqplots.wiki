@@ -59,5 +59,5 @@ This panel groups two types of controls. `Colors`, `Label` and `Priority/Order` 
 * `Show error estimate key` - shows the key gexplaining the meaning of error fields. If turnedon the additional drop-down allows to choose the position on the plot, top-left by default 
 * `Legend font size` - set the size of font used to plot the keys; 12 default 
 
-> ![The view on keys, labels and colors panel (left). Color picker, label text input and Priority/Order checkboxes reviled on plot set grid (right).](img/07_05.png) ![](img/07_06.png)
+> ![The view on keys, labels and colors panel (left). Color picker, label text input and Priority/Order checkboxes reviled on plot set grid (right).](img/07_05_06.png)
 
