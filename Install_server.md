@@ -16,20 +16,20 @@ Installation
 2\. Install SeqPlots R package and dependences by following the instruction [here](Installation%20-%20R%20package)
 
 3\. Copy SeqPlots files to Shiny Server application folder:
-```
-#!sh
+
+```{.bash}
 cp -r $(Rscript -e "cat(system.file('seqplots', package='seqplots'))") /srv/shiny-server/
 ```
+
 4\. Set up SeqPlots **data location** by running from R: 
-```
-#!r 
+
+```{.r}
 seqplots(root='/path/to/data/location')
 ```
+
 5\. Edit first line of `/srv/shiny-server/shiny/server_config.R`, so the environment variable `root` matches the **data location**; for example:
 
-```
-#!r
-
+```{.r}
 Sys.setenv('root'='/var/shiny-server/DATA')
 ```
 
@@ -44,28 +44,29 @@ For further usage please refer to [quick start guide](Quick%20start) or specific
 ### Additional genome packages ###
 Genomic packages can be installed using standard bioconductor installer (Internet connection required). For example, to instal human reference genome (hg19):
 
-```
-#!r
+```{.r}
 source("http://bioconductor.org/biocLite.R")
 biocLite("BSgenome.Hsapiens.UCSC.hg19")
 ```
+
 Corresponding genome packages are required before uploading the files for plotting. 
 Full list of supported genomes is avilable here: http://www.bioconductor.org/packages/release/BiocViews.html#___BSgenome
 
 
 Alternative installation
 ------------------------
+
 SeqPlots can be directly cloned into Shiny Server application folder from git repository by using `git clone https://przemol@bitbucket.org/przemol/seqplots.git`. The data location can be set up with following R code:
 
-```
-#!r
+```{.r}
 root <- /data/location
 dir.create(root)
 setwd(root)
 require(RSQLite)
 sqlite <- dbDriver("SQLite")
 con <- dbConnect(sqlite, dbname = "files.sqlite")
-        dbGetQuery(con, "CREATE TABLE files (id INTEGER PRIMARY KEY ASC, name TEXT UNIQUE, ctime TEXT, type TEXT, format TEXT, genome TEXT, user TEXT, comment TEXT)")
+dbGetQuery(con, "CREATE TABLE files (id INTEGER PRIMARY KEY ASC, name TEXT UNIQUE, 
+  ctime TEXT, type TEXT, format TEXT, genome TEXT, user TEXT, comment TEXT)")
 if (!dbListTables(con) == "files") 
     warning("Database not created!")
 dbDisconnect(con)
@@ -75,6 +76,7 @@ message("\nData loaction: ", root)
 ```
 
 The following dependencies must be installed in R:
+
 ```
               package  version
 1              shiny   0.10.0

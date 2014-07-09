@@ -1,5 +1,6 @@
 Advanced options
 ================
+
 Some additional SeqPlots options can be located at very bottom of `Bach operation and setup` tab:
 
 > ![The view on 'Advanced options' section of the batch operation and setup panel](img/10_01.png)

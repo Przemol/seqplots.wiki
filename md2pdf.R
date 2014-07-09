@@ -85,16 +85,16 @@
 # -v                    --version
 # -h                    --help
 
-pandoc <- 'pandoc -o SeqPlots.tex -t latex --latex-engine=xelatex -RSs --reference-links --chapters --number-sections --toc --listings --normalize --self-contained --csl=apa.csl -H margins.sty -V papersize:"a4paper"'
-md <- c('Home.md', 'Quick Start.md', 'Installation - Mac OS X app.md', 'Installation - R package.md', 'Installation - Deployment on the server.md',
+pandoc <- 'pandoc -o SeqPlots.tex -t latex --latex-engine=xelatex -RSs --reference-links --chapters --number-sections --toc --listings --normalize --self-contained --csl=apa.csl -H margins.sty -V papersize:"a4paper" --highlight-style=espresso'
+md <- c('Home.md', 'QuickStart.md', 'Install_OSX.md', 'Install_R.md', 'Install_server.md',
         'Files.md', 'PlotSets.md', 'Plotting.md', 'Heatmaps.md', 'Outputs.md', 
-        'AdvOup.md', 'Errors explained.md', 'Version History.md', 'Terms.md')
-cat(paste(pandoc, paste0('"', md[1:6], '"', collapse=' ')))
-system( paste(pandoc, paste0('"', md[1:6], '"', collapse=' ')), intern = TRUE )
+        'AdvOup.md', 'Errors.md', 'Versions.md', 'Terms.md')
+cat(paste(pandoc, paste0('"', md, '"', collapse=' ')))
+system( paste(pandoc, paste0('"', md, '"', collapse=' ')), intern = TRUE )
 writeLines(gsub('\\\\begin\\{figure\\}\\[htbp\\]', '\\\\begin{figure}[H]', readLines('SeqPlots.tex')), 'SeqPlotsH.tex')
 
 pandocPDF <- 'pandoc -o SeqPlots.pdf -t latex --latex-engine=xelatex -RSs --reference-links --chapters --number-sections --toc --listings --normalize --self-contained --csl=apa.csl -H margins.sty -V papersize:"a4paper"'
-system( paste(pandocPDF, paste0('"', md[1:6], '"', collapse=' ')), intern = TRUE )
+system( paste(pandocPDF, paste0('"', md, '"', collapse=' ')), intern = TRUE )
 
 
 

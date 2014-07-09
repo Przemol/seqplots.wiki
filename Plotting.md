@@ -60,3 +60,4 @@ This panel groups two types of controls. `Colors`, `Label` and `Priority/Order` 
 * `Legend font size` - set the size of font used to plot the keys; 12 default 
 
 > ![The view on keys, labels and colors panel (left). Color picker, label text input and Priority/Order checkboxes reviled on plot set grid (right).](img/07_05.png) ![](img/07_06.png)
+
