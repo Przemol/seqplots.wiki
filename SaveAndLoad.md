@@ -41,7 +41,7 @@ The plot sets files can be also directly loaded in R. This allows further proces
 The example structure:
 
 
-```
+``` {.r}
 List of 2
  $ HTZ1_Differential_genes_TOP100_v2.gff:List of 2
   ..$ HTZ1_JA00001_IL1andIL2_F_N2_L3_NORM_linear_1bp_IL010andIL009_averaged.bw    :List of 7
