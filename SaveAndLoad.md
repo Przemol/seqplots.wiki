@@ -11,8 +11,11 @@ Following controls are available on "Load or save plotset" panel:
 -   **`Load saved plot set`** - this drop-down list allows to select a plotset.
     Once the Rdata binary file is selected the **plot grid** will be shown instantaneously.
     Selecting the file reveals two additional buttons:
+
     - **`Remove dataset`** - this button deletes the selected saved plot set from user data.
+
     - **`Download plotset`** - this button saves a copy of the plotset in selected location.
+
 -   **`Save current plot set`** - this control allows to save the current plot set. Once the desired name of the 
     file is put to the text input the `Save` button will appear. You can use it after
     calculating the plot set. It is also possible to save a copy of loaded plot sets. The plot set binary files 
@@ -28,6 +31,7 @@ Plot set files structure
 The plot sets files can be also directly loaded in R. This allows further processing and customization of the plots. Data structure is a nested list, which elements be accessed by `[[` R operator. The nesting goes as follow:
 
 - **feature** - R list
+
     - **track** - R list
 
 
