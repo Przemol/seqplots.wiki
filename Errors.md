@@ -1,5 +1,9 @@
-##1. Adding the file:
-##
+Error messages
+==============
+
+Adding the files:
+-----------------
+
 ```
 Problem with line N: "line_text" [internal_error]
 ``` 
@@ -21,5 +25,10 @@ File already exists, change the name or remove old one.
 > File named like this already exists in the database, it is impossible to have two files sharing same filename.
 ***
 
+```
+ERROR: solving row 300: negative widths are not allowed
+```
+> The the row 300 have end coordinate smaller than beginning, hence the width in negative. To fix it the start and stop indicates should be swapped. This error often happens when negative strand (-) ranges are misformatted. 
+***
 
  
