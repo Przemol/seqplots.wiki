@@ -29,6 +29,8 @@ The plot sets files can be also directly loaded in R. This allows further proces
 
 - **feature** - R list
     - **track** - R list
+
+
         - means - numeric vector giving mean for each (binned) genomic position
         - stderror - numeric vector giving standard error for each (binned) genomic position
         - conint - numeric vector
