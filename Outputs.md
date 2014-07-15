@@ -25,7 +25,6 @@ The cluster report contains following columns:
 
 Sample report:
 \footnotesize
-
 ```
 chromosome	start	end		width	strand	metadata_group	originalOrder	ClusterID	SortingOrder	FinalOrder
 chrI		9065087	9070286	5200	+		g1				1				1			3				3
@@ -37,6 +36,7 @@ chrI		3608395	3611844	3450	+		g1				4				3			11				12
 
 Table view:
 \scriptsize
+
 | chromosome  | start     | end       | width     | strand | metadata_group | originalOrder | ClusterID | SortingOrder | FinalOrder |
 | ----------- | --------- | --------- | --------- | ------ | -------------- | ------------- | --------- | ------------ | ---------- |
 | chrI        | 9065087   | 9070286   | 5200      | +      | g1             | 1				      | 1			    | 3	           | 3          |
