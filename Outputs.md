@@ -24,6 +24,7 @@ The cluster report contains following columns:
 * ```FinalOrder``` -  the final order of heatmap's rows, this can be influenced by sorting and clustering; 1 indicates topmost row
 
 Sample report:
+
 \footnotesize
 ```
 chromosome	start	end		width	strand	metadata_group	originalOrder	ClusterID	SortingOrder	FinalOrder
@@ -43,6 +44,7 @@ Table view:
 | chrI        | 5171285	  | 5175522	  | 4238      |	-		   | g1             | 2				      | 3			    | 50				   | 43         |
 | chrI		    | 9616508	  | 9618109	  | 1602	    | -		   | g1				      | 3				      | 3			    | 13				   | 43         |
 | chrI		    | 3608395	  | 3611844	  | 3450	    | +		   | g1				      | 4				      | 3			    | 11				   | 12         |
+
 \normalsize
 
 PDF output size
