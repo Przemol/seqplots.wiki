@@ -13,7 +13,7 @@ Explanations
 
     ------------------------------------------------------
 
-*  "**track**" - the file assigning the continuous signal (score) to genomic locations across the chromosomes.
+*  "**track**" - the file assigning the continuous signal (score) to genomic locations across the chromosomes. The signal usually comes from sequencing experiments, like ChIP-seq, RNA-seq, DNase-seq, MNase-seq, or from computational tools, for example nucleosome occupancy prediction, CpG density.
 
     For example, in BedGraph format this information is stored in following text tab delimited format: `chr19 49302300 49302600 -0.75`
 
@@ -22,3 +22,5 @@ Explanations
 *  "**reference genome package**" - the R BSgemome package containing the full reference sequence for given species. It is also used to provide universal chromosome names and chromosome lengths taht are used as plotting boundaries.
 
     ------------------------------------------------------
+
+*  "**reads coverage**" - also known as `pileups`.
