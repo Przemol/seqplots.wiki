@@ -15,6 +15,7 @@ SeqPlots v0.9.2 RC
 * fixed errors reporting in singe core/Windows mode
 * the custom color gradient controls for hetmap (three color pickers) work correctly now
 * heatmap main title no longer overlaps with sub-plot labels
+
 SeqPlots v0.9.1 RC
 --------------------------------------------------------------------------------------------------------------
 ##### GENERAL:
