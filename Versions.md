@@ -11,6 +11,7 @@ SeqPlots v0.9.2 RC
 * Web GUI debug console added
 * Exit button, that closes web interface and background R process
 
+
 ##### BUGFIX:
 * fixed errors reporting in singe core/Windows mode
 * the custom color gradient controls for hetmap (three color pickers) work correctly now
