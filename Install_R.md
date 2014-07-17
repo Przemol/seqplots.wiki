@@ -20,7 +20,7 @@ biocLite("SeqPlots")
 Local package installation:
 
 ```{.r}
-#install dependencies
+#install/update dependencies
 source("http://bioconductor.org/biocLite.R")
 biocLite(c("shiny", "DBI", "RSQLite", "RJSONIO", "GenomicRanges", "rtracklayer", 
     "BSgenome", "methods","plotrix", "fields", "grid", "kohonen", "Cairo"))
