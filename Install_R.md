@@ -33,7 +33,7 @@ To install SeqPlots development package, start R and enter:
 ```{.r}
 install.packages('devtools')
 devtools::install_bitbucket(repo='SeqPlots_Rpackage', username='przemol', 
-auth_user=readline('User?> '), password=readline('Password?> '), dependencies="Depends")
+auth_user=readline('User?> '), password=readline('Password?> '), dependencies=TRUE)
 ```
 
 Usage
