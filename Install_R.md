@@ -10,11 +10,22 @@ Installation: R package
 Installation
 ------------
 
-To install SeqPlots package, start R and enter:
+To install SeqPlots from Bioconductor (available soon), start R and enter:
 
 ```{.r}
 source("http://bioconductor.org/biocLite.R")
 biocLite("SeqPlots")
+```
+
+Local package installation:
+
+```{.r}
+#install dependencies
+source("http://bioconductor.org/biocLite.R")
+biocLite(c("shiny", "DBI", "RSQLite", "RJSONIO", "GenomicRanges", "rtracklayer", 
+    "BSgenome", "methods","plotrix", "fields", "grid", "kohonen", "Cairo"))
+#install SeqPlots from local source
+install.packages("/path/to/seqplots.zip", repos=NULL)
 ```
 
 To install SeqPlots development package, start R and enter:
@@ -53,4 +64,3 @@ biocLite("BSgenome.Hsapiens.UCSC.hg19")
 
 Corresponding genome packages are required before uploading the files for plotting. 
 Full list of supported genomes is avilable here: http://www.bioconductor.org/packages/release/BiocViews.html#___BSgenome
-
