@@ -1,7 +1,7 @@
 Installation: R package
 =========
 
-> R package is the best way to use SeqPlots on desktop computers when operating system is Windows or Linux. It is also the recommended method for R users Mac OS X.
+> The R package will run SeqPlots locally on desktop computers running Windows or Linux operating systems.  The R package is also recommended for R users running Mac OS X machines.
 
 **System requirements:**
 
@@ -51,6 +51,6 @@ source("http://bioconductor.org/biocLite.R")
 biocLite("BSgenome.Hsapiens.UCSC.hg19")
 ```
 
-Corresponding genome packages are required before uploading the files for plotting. 
-Full list of supported genomes is avilable here: http://www.bioconductor.org/packages/release/BiocViews.html#___BSgenome
+Corresponding genome packages are required before uploading files for plotting. 
+A full list of supported genomes is avilable here: http://www.bioconductor.org/packages/release/BiocViews.html#___BSgenome
 

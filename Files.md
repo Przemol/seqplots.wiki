@@ -22,18 +22,18 @@ Files must be formatted according to UCSC guidelines. All widely used chromosome
 Adding files
 ------------
 
-Pressing the `Add files` button brings up the **file upload panel**.
+Press the `Add files` button to bring up the **file upload panel**.
 
 > ![File upload panel](img/05_01.png) 
 
-You can drag and drop files here or press the `Add files...` button to opens a file selection menu. Before starting the upload the following mandatory information must be provided about each file: 
+You can drag and drop files here or press the `Add files...` button to open a file selection menu. Before starting the upload the following mandatory information must be provided about each file: 
 
 * User ID
 * Reference genome - drop-down menu containing reference genome package currently installed in R
 
 Comments are optional.
 
-The contents of the a text field can be copied to all files by clicking the icon at the left of the field. The default values can be set using `Set defaults...` button. Default values are stored using the browser cookies, and the settings will be remembered across different sessions as long as the same web browser is used. File extensions that are not supported will raise an error.
+The contents of the text field can be copied to all files by clicking the icon at the left of the field. The default values can be set using `Set defaults...` button. Default values are stored using the browser cookies, and the settings will be remembered across different sessions as long as the same web browser is used. File extensions that are not supported will raise an error.
 
 > ![File upload panel with 4 files selected](img/05_02.png)
 

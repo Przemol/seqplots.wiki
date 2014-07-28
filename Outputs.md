@@ -1,13 +1,13 @@
-Output files and batch operations
+Downloading output files and batch operations
 =================================
 
-Plots can be downladed as portable document files (PDFs) by clicking `Line plot` or `Heatmap` buttons in "Download:" section of **tool panel** (above the plot preview).
+Plots can be downladed as PDFs by clicking `Line plot` or `Heatmap` buttons in the "Download:" section of the **tool panel** (above the plot preview).
 
 > ![Download:" section of tool panel with `Line plot` and `Heatmap` buttons](img/09_01.png)
 
-Small buttons next to `Line plot` and `Heatmap` produce additional output files:
+The small buttons next to `Line plot` and `Heatmap` produce additional output files:
 
-* `i` button next to `Line plot` downloads the PDF containing average plot keys
+* the `i` button next to `Line plot` downloads the PDF containing average plot keys
 * `cluster diagram` button next to `Heatmap` downloads a cluster report giving cluster assignments for each feature as a comma separated value (CSV) spreadsheet.
 
 The cluster report contains following columns:
@@ -17,9 +17,9 @@ The cluster report contains following columns:
 * ```end``` - end of the feature (1 based chromosomal coordinate)	
 * ```width``` - width of the feature in base pairs
 * ```strand``` - strand	of the feature
-* ```metadata_...``` - the annotation columns driven from original GFF/BED e.g. gene name, score, group 
+* ```metadata_...``` - annotation columns present in the original GFF/BED e.g. gene name, score, group 
 * ```originalOrder``` - number of feature (row) in GFF/BED, can be used to restore original order after sorting on cluster ID
-* ```ClusterID``` - the numeric ID of the cluster, topmost cluster on heatmap annotated with 1, and the bottom cluster with k, where k equals to number of clusters selected, exported only if clustering is enabled
+* ```ClusterID``` - the numeric ID of the cluster.  The topmost cluster on the heatmap is annotated with 1, and the bottom cluster with k, where k equals to number of clusters selected, exported only if clustering is enabled
 * ```SortingOrder``` - the order imposed on heatmap by sorting by mean row(s) values, exported only if sorting is enabled
 * ```FinalOrder``` -  the final order of heatmap's rows, this can be influenced by sorting and clustering; 1 indicates topmost row
 

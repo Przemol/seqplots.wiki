@@ -1,7 +1,7 @@
 Installation: Mac OS X app
 ==========================
 
-> Mac OS X bundle is an easy way to use SeqPlots for Mac OS X users. It contains R binaries and packages that SeqPlost depends on. Additionally, the reference sequences for *Caenorhabditis elegans* is included. The sequences for other popular model organisms can be downloaded using graphical user interface.
+> The Mac OS X bundle is an easy way to use SeqPlots for Mac OS X users. It contains all R binaries and packages that SeqPlots depends on. Additionally, the reference sequences for *Caenorhabditis elegans* is included. The sequences for other popular model organisms can be downloaded using a graphical user interface.
 
 **System requirements**
 
@@ -19,28 +19,28 @@ Installation
 Usage
 -----
 
-After starting SeqPlots the welcome screen displaying software version, currently installed genomes and data folder location would appear. 
+After starting SeqPlots the welcome screen displays the software version, the currently installed genomes and the data folder location. 
 
 > ![SeqPlots Mac OS X bindle - the welcome screen](img/03_02.png)
 
 This screen allows you to set up following options:
 
 * Change your data location folder (by default your home directory will be used)
-* Install new genomes. Using this option requires Internet connection. Corresponding genome packages are required before uploading the files for plotting. Full list of supported genomes is available here: http://www.bioconductor.org/packages/release/BiocViews.html#___BSgenome
+* Install new genomes (requires internet connection). The correct genome packages need to be installed before before uploading files for plotting. A full list of supported genomes is available here: http://www.bioconductor.org/packages/release/BiocViews.html#___BSgenome
 
     > ![Genomic packages installer window](img/03_03.png)
 
-Press **`START`** button to initiate SeqPlots. If initiation was successful the user interface should open in your default web browser.
+Press the **`START`** button to initiate SeqPlots. If initiation was successful the user interface should open in your default web browser.
 
 For further usage please refer to [quick start guide](Quick%20start) or specific chapters of [documentation](..).
 
-The window in the background allows you to asses if SeqPlots is running properly and exit the application at any moment.
+The window in the background allows you to assess if SeqPlots is running properly and exit the application at any moment.
 
 > ![SeqPlots Mac OS X bindle - the diagnostic window](img/03_04.png)
 
-The "moving" animation progress bar indicates that SeqPlots is running. Press "Cancel" to stop it. Pressing "Details" will reveal small text window that displays diagnostic and error messages.
+The "moving" animation progress bar indicates that SeqPlots is running. Press "Cancel" to stop it. Pressing "Details" will reveal a small text window that displays diagnostic and error messages.
 
-The package content
+Package content
 -------------------
 
 * Platypus (http://www.sveinbjorn.org/platypus) wrapper

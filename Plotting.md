@@ -1,20 +1,20 @@
 Plotting
 ========
-> This section focuses on average (line) plots and options common between these and heatmaps. For heatmap options please refer to heatmps documentation.
+> This section focuses on average (line) plots and options common between these and heatmaps. For heatmap options please refer to heatmap documentation.
 
 
 Previewing plot
 ---------------
 
-After calculating or loading plot set select the pairs of features and tracks/motifs using **plot array** checkboxes. Clicking on the column name (tracks/motifs) toggles the whole column selection, Similarly clicking on row name (features) toggles the whole row selection. Clicking on top-left most cell of **plot array** toggles the selection of whole array.
+After calculating or loading a plot set, a **plot array** of checkboxes is displayed to select the desired pairs of features and tracks/motifs. Clicking on the column name (tracks/motifs) or row name (features) selects/deselects the whole column or row.   Clicking on top-left most cell of **plot array** toggles the selection of whole array.
 
 > ![Plot preview plus `Line plot`, `Heatmap` and `refresh` buttons](img/07_01.png)
 
-If at least one pair on **plot array** is selected pressing `Line plot` button produces average plot preview and `Heatmap` button the heatmap preview. Finally, pressing `refresh` button or [RETURN] key from keyboard applies the new selection and options. These operations are done automatically in [reactive mode](AdvancedOptions).
+If at least one pair on **plot array** is selected pressing the `Line plot` button produces an average plot preview and the `Heatmap` button produces a heatmap preview. Alternatively, pressing the [RETURN] key will also produce the new selection and options. These operations are done automatically in [reactive mode](AdvancedOptions). Plots can be downloaded as PDF files using the Line plot and Heatmap buttons next to Download (at the top of the panel).
 
 > ![The tab selection area - icons represnts seven panels](img/07_02.png)
 
-Below the plotting buttons are seven panels. On application start the first panel responsible for bringing file upload, management and plot set calculation modals is active. The further three panels hold common plot settings.
+Below the plotting buttons are options for labeling plots and setting axes. On application start the first panel responsible for bringing file upload, management and plot set calculation modals is active. The further three panels hold common plot settings.
  
  
 Titles and axis panel 

@@ -1,7 +1,7 @@
 Error messages
 ==============
 
-Adding the files:
+Adding files:
 -----------------
 
 ```
