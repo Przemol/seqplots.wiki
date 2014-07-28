@@ -25,7 +25,7 @@ This tab has heatmap specific options for data processing and display.
 
     > ![`Heatmaps have individual color keys` usage example: separate (left) and common (right) color keys](img/08_04.png)
 
-* **`Set default color key limits`** - this option determines the limits in mapping the numerical values to the colors. The range of colors generated is dependent on these options. Values lower or higher than the given limits will be plotted in the limit value color. If this checkbox is not selected, limits are auto-generated using **`Color key scaling`** parameter. If it is of two numerical fields are shown to hard set the limits. 
+* **`Set default color key limits`** - this option determines the limits in mapping the numerical values to the colors. The range of colors generated is dependent on these options. Values lower or higher than the given limits will be plotted in the limit value color. If this checkbox is not selected, limits are auto-generated using **`Color key scaling`** parameter. If this option it turned off two numerical fields, **`min`** and **`max`**, are shown to manually set the limits.
 
     * **`Color key scaling`** - this slider influences how color key limits are generated. For example, 0.01 (default value) calculates limits using data ranging from 1-99 percentile of available data points. 0.1 uses data ranging from 10-90 percentile. The general formula for limit is: [quantile(data, `Color key scaling`); quantile(data, 1-`Color key scaling`)]
     * **`min`** and **`max`** numeric inputs - enter values to manually specify color key limits as numeric values.
