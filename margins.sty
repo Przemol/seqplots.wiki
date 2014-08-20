@@ -1,0 +1,48 @@
+\usepackage[vmargin=1in,hmargin=1in]{geometry}
+\usepackage{float}
+\usepackage{listings,relsize}
+%\usepackage{color} 
+%\usepackage{spverbatim}
+%\renewcommand{\VERB}{\spverb[commandchars=\\\{\}]}
+
+\makeatletter
+\def\@xobeysp{\mbox{}\space}
+\def\Verbatim@font{\normalfont\ttfamily\raggedright}
+\makeatother
+
+\DefineVerbatimEnvironment{Highlighting}{Verbatim}{
+  commandchars=\\\{\},
+  fontsize=\small,
+%  numbers=left,
+  frame=lines,
+  label=\fbox{\small\emph{<code>}},
+  framesep=4mm
+%  numbersep=5pt
+}
+
+% \usepackage{listings,relsize}
+% \usepackage[usenames,dvipsnames]{color} 
+% \lstloadlanguages{R}
+% 
+% \lstset{
+%     basicstyle=\small\ttfamily,
+%     numbers=left,
+% %     keywordstyle=\color[rgb]{0.13,0.29,0.53}\bfseries,
+%     stringstyle=\color{ForestGreen},
+%     commentstyle=\color[rgb]{0.56,0.35,0.01}\itshape,
+%     numberstyle=\tiny\color{Blue},
+%     stepnumber=1,
+%     numbersep=5pt,
+%     backgroundcolor=\color[RGB]{248,248,248},
+%     showspaces=false,
+%     showstringspaces=false,
+%     showtabs=false,
+%     tabsize=2,
+%     captionpos=b,
+%     breaklines=true,
+%     breakatwhitespace=true,
+%     breakautoindent=true,
+%     escapeinside={\%*}{*)},
+%     linewidth=\textwidth,
+%     basewidth=0.5em,
+% }
