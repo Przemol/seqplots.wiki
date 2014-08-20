@@ -96,8 +96,12 @@ writeLines(gsub('\\\\begin\\{figure\\}\\[htbp\\]', '\\\\begin{figure}[H]', readL
 pandocPDF <- 'pandoc -o SeqPlots2.pdf -t latex --latex-engine=xelatex -RSs --reference-links --chapters --number-sections --toc --normalize --self-contained -H margins.sty -V papersize:"a4paper" --highlight-style=tango'
 system( paste(pandocPDF, paste0('"', md, '"', collapse=' ')), intern = TRUE )
 
+##Rmd for vignette
+system( paste('pandoc -o SeqPlotsAll.Rmd', paste0('"', md, '"', collapse=' ')), intern = TRUE )
 
-
+##Tex for wignette
+system( paste('pandoc -o SeqPlotsVignette.tex -t latex -RSs --self-contained --toc', paste0('"', md[-4], '"', collapse=' ')), intern = TRUE )
+writeLines(gsub('\\\\begin\\{figure\\}\\[htbp\\]', '\\\\begin{figure}[H]', readLines('SeqPlotsVignette.tex')), 'SeqPlotsVignette.Rnw')
 
 cat(paste(pandoc, paste0('"', md[1:2], '"', collapse=' ')))
 openURL('SeqPlots3.pdf')
