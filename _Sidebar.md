@@ -1,7 +1,7 @@
 Content list
 ------------
-* [**Home page**](Home)
-* [**Quick start**](QuickStart)
+###### [**Home page**](Home)
+###### [**Quick start**](QuickStart)
 2. **Installation**
     * **[Mac OS X app](Install_OSX)**
     * **[R package](Install_R)**
