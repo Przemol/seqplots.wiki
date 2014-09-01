@@ -4,27 +4,6 @@ Welcome to **SeqPlots**
 
 ![Examples of Seq Plots interface and outputs](https://github.com/Przemol/seqplots/wiki/img/01_01.png)
 
-Content list
-------------
-1. [**Quick start**](QuickStart)
-2. Installation
-    * **[Mac OS X app](Install_OSX)**
-    * **[R package](Install_R)**
-    * **[Deployment on the server](Install_server)**
-3. [**Adding and managing files**](Files)
-4. [**Creating new plot sets**](PlotSets)
-5. [**Viewing and manipulating plots**](Plotting)
-6. [**Heatmaps**](Heatmaps)
-7. [**Output files and batch operations**](Outputs)
-8. [**Saving and loading plot sets**](SaveAndLoad)
-9. [**Advanced options**](AdvOup)
-10. [**Error messages explained**](Errors)
-11. [**Version history**](Versions)
-12. [Feature requests and bugs reporting](#markdown-header-issues-and-bugs)
-13. [Source code and related projects](#markdown-header-source-code)
-14. [**Explanation of terms used in documentation**](Terms)
-15. [References](#markdown-header-references)
-
 Summary
 -------
 SeqPlots is a web browser tool for plotting average track signals (e.g. read coverage) and sequence motif densities over user specified genomic features. The data can be visualized in linear plots with error estimates or as series of heatmaps that can be sorted and clustered. The software can be run locally on a desktop or deployed on a server and allows easy data sharing.  SeqPlots pre-calculates and stores binary result matrices, allowing rapid plot generation.  Plots can also be run in batch.   
