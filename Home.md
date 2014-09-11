@@ -2,28 +2,7 @@ Welcome to **SeqPlots**
 =======================
 > An interactive tool for visualizing track signals and sequence motif densities along genomic features using average plots and heatmaps.
 
-![Examples of Seq Plots interface and outputs](img/01_01.png)
-
-Content list
-------------
-1. [**Quick start**](QuickStart)
-2. Installation
-    * **[Mac OS X app](Install_OSX)**
-    * **[R package](Install_R)**
-    * **[Deployment on the server](Install_server)**
-3. [**Adding and managing files**](Files)
-4. [**Creating new plot sets**](PlotSets)
-5. [**Viewing and manipulating plots**](Plotting)
-6. [**Heatmaps**](Heatmaps)
-7. [**Output files and batch operations**](Outputs)
-8. [**Saving and loading plot sets**](SaveAndLoad)
-9. [**Advanced options**](AdvOup)
-10. [**Error messages explained**](Errors)
-11. [**Version history**](Versions)
-12. [Feature requests and bugs reporting](#markdown-header-issues-and-bugs)
-13. [Source code and related projects](#markdown-header-source-code)
-14. [**Explanation of terms used in documentation**](Terms)
-15. [References](#markdown-header-references)
+![Examples of Seq Plots interface and outputs](https://github.com/Przemol/seqplots/wiki/img/01_01.png)
 
 Summary
 -------
@@ -44,9 +23,6 @@ Key features
 -	Tracks and features are searchable and old calculations stored
 -	Converts tracks to binary BigWiggle format for rapid data extraction and efficient storage
 -	Implemented using Shiny R framework providing internet browser reactive GUI and session based connectivity (websocets)
-
-
-
 
 Issues and bugs
 ---------------
