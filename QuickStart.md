@@ -3,17 +3,16 @@ Quick start guide
 
 1. Start the SeqPlots. Refer to installation guides for platform specific information. After successful initiation the web interface should automatically open in your default web browser. If you are web server user just navigate your browser to server address.
 
-    ![The SeqPlots interface in web browser](img/01_QuickStart/01_QuickStart_01.png)
+![The SeqPlots interface in web browser](img/01_QuickStart/01_QuickStart_01.png)
 
 
 2. Upload some feature (BED or GFF) and track (BigWig or WIG) files. They can be gzip compressed (e.g. file1.bed.gz). Press green "Add files..." button or just drag and drop files into the window. The ready to upload files will show up in upload window, where you select user name, reference genome and optionally add some comments.
 
-    ![File upload panel](img/01_QuickStart/01_QuickStart_02.png)
-
+![File upload panel](img/01_QuickStart/01_QuickStart_02.png)
 
 3. When all is done press blue "Start upload" button. After upload and processing is done the green "SUCCESS" label should show. It means that file is on the registered and ready to use. Occasionally the file might be mot formatted properly or chromosome names might not agree with reference genome. In such case a verbose error will window appears and file as labeled as "ERROR". For further information please refer to [**errors chapter**](Errors explained).
     
-    ![File upload progress infoermation](img/01_QuickStart/01_QuickStart_03.png) 
+![File upload progress infoermation](img/01_QuickStart/01_QuickStart_03.png) 
 
 
 4. Dismiss upload window and press blue "New plot set" button on side panel. This will bring up file management window. In file management window select ant least one file from "Features" tab and either one or more file from "Tracks" file or sequence motif(s). The sequence motifs and tracks can be processed and plotted together.
