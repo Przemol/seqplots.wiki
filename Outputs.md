@@ -8,7 +8,7 @@ Plots can be downladed as PDFs by clicking `Line plot` or `Heatmap` buttons in t
 The small buttons next to `Line plot` and `Heatmap` produce additional output files:
 
 * the `i` button next to `Line plot` downloads the PDF containing average plot keys
-* `cluster diagram` button next to `Heatmap` downloads a cluster report giving cluster assignments for each feature as a comma separated value (CSV) spreadsheet.
+* `cluster diagram` button next to `Heatmap` downloads a cluster report giving cluster assignments and sorting order for each feature as a comma separated value (CSV) spreadsheet.
 
 The cluster report contains following columns:
 
@@ -80,4 +80,3 @@ The `multi plot grid` option controls how many plots will be placed on each page
 Finally, pressing `Get PDF` produces the final output file. Please see example below:
 
 > ![Batch plot usage example - multiple average plots aranged in 6x2 plot grid](img/09_04.png)
-
