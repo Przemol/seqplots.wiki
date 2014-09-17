@@ -71,11 +71,13 @@ References
 - google-code-prettify - https://code.google.com/p/google-code-prettify (documentation)
 - marked - https://github.com/chjj/marked (documentation)
 
+**Similar software**
+- Liu T, Ortiz J, Taing L, Meyer C, Lee B, Zhang Y, Shin H, Wong S, Ma J, Lei Y, et al. 2011. [Cistrome: an integrative platform for transcriptional regulation studies.](http://www.ncbi.nlm.nih.gov/pubmed/21859476) Genome Biology 12: R83.
+
 **Server deployment**
 - Shiny Server - https://github.com/rstudio/shiny-server
 - ShinyApps - https://github.com/rstudio/shinyapps
 
 
-### Publications using SeqPlots:
-
+**Publications containing figures made by SeqPlots**
 - Chen RA, Stempor P, Down TA, Zeiser E, Feuer SK, Ahringer J. [Extreme HOT regions are CpG-dense promoters in C. elegans and humans.](http://www.ncbi.nlm.nih.gov/pubmed/24653213) Genome Res 24(7):1138-1146 Jul 2014
