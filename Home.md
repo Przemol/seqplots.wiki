@@ -6,7 +6,7 @@ Welcome to **SeqPlots**
 
 :exclamation: RELEASE NOTE :exclamation:
 
-SeqPlots is in pre-release (alpha) stage. The software is provided for testing purposes. Please report the problem, bugs, unexpected behaviors and missing features on GitHub.
+SeqPlots is in development stage. The software is provided for testing purposes. Please report the problem, bugs, unexpected behaviors and missing features using [**issue tracker**](../issues).
 
 Summary
 -------
