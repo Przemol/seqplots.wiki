@@ -1,4 +1,4 @@
-Welcome to ![SeqPlots](https://github.com/Przemol/seqplots/wiki/img/LogoSeqPlotsLabeled.png)
+Welcome to **SeqPlots**
 =======================
 > SeqPlots - An interactive tool for visualizing NGS signals and sequence motif densities along genomic features using average plots and heatmaps.
 
