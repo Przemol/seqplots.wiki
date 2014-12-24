@@ -13,7 +13,7 @@ This tab has heatmap specific options for data processing and display.
 > ![The view on Heatmap setup tab (left). Color picker, Label text input, Priority/Order checkboxes, Choose individual heatmaps for sorting/clustering control and Set individual color key limits numric inputs reviled on plot set grid (right).](img/08_02.png)
 
 
-* **`Sort heatmap rows by mean signal`** - sorts the heatmap rows based on the mean value of each row across all sub-heatmps. The highest values are at the top. Turned off by default.
+* **`Sort heatmap rows by mean signal`** - sorts the heatmap rows based on the mean value of each row across all sub-heatmps. Can be set to increasing or decreasing order. Turned off by default.
 
 * **`Clustering algorithm`** - choose clustering algorithm (k-means, hierarchical or SupreSOM).  If clustering is not desired, choose  *`do not cluster`*, which uses the feature file in the uploaded order . K-means by default.
 
