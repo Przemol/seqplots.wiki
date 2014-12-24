@@ -16,6 +16,11 @@ Availability
 ------------
 SeqPlots is primarily distributed as R package available on platforms and operating systems supported by R project. Standalone SeqPlot bundle, combing R and all required packages, is available as for Mac OS X (10.6 or higher). SeqPlots can also be deployed on a server using free and open sourced (GPL licensed) Shiny Server (https://github.com/rstudio/shiny-server), making it available for multiple clients. To deploy server version, clone the core_master branch of SeqPlots repository into your Shiny Server application directory.
 
+- [SeqPlots Bioconductor R package](http://www.bioconductor.org/packages/release/bioc/html/seqplots.html)
+- [SeqPlots OSX App](Install_OSX)
+- [SeqPlots Server](Install_server)
+ 
+
 Key features
 ------------
 -	Easy to use web interface (R or shell expertise not required)
@@ -32,15 +37,7 @@ Issues and bugs
 ---------------
 Please visit [**issue tracker**](../issues) to view currently know issues. To report a new issue/bug/feature request please click [**here**](../issues/new). If the issue is connected to file upload please attach the file in the form.
 
-Source code
------------
-If you require code repository access, please request by email. The code will become public upon release.
-This repository contains only Shiny framework server code [R] and client browser code/libraries [HTML5, CSS3 and JavaScript]. There are two derivative projects for desktop end users:
 
--	[SeqPlots OSX App]()
--	[SeqPlots Bioconductor R package]()
--	[SeqPlots Server core]()
- 
 References
 ----------
 
