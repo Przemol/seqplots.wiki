@@ -10,7 +10,7 @@ Installation: Mac OS X app
 Installation
 ------------
 
-1. Downaload the installation disk image from http://bitbucket.org/przemol/seqplots/downloads
+1. Downaload the installation disk image from https://github.com/Przemol/seqplots/releases
 2. Double-click on DMG file  to mount the image
 3. Drag and drop SeqPlots.app to applications
 
