@@ -56,7 +56,7 @@ Full list of supported genomes is avilable here: http://www.bioconductor.org/pac
 Alternative installation
 ------------------------
 
-SeqPlots can be directly cloned into Shiny Server application folder from git repository by using `git clone https://przemol@bitbucket.org/przemol/seqplots.git`. The data location can be set up with following R code:
+SeqPlots can be directly cloned into Shiny Server application folder from git repository by using `git clone https://github.com/Przemol/seqplots.git`. The data location can be set up with following R code:
 
 ```{.r}
 root <- /data/location
