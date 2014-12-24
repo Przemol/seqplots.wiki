@@ -14,7 +14,9 @@ Installation
 ------------
 
 1. Downaload the installation disk image from https://github.com/Przemol/seqplots/releases
+
 2. Double-click on DMG file  to mount the image
+
 3. Drag and drop SeqPlots.app to applications
 
     > ![DMG image mounted in OS X](img/03_01.png)
@@ -35,7 +37,7 @@ This screen allows you to set up following options:
 
 Press the **`START`** button to initiate SeqPlots. If initiation was successful the user interface should open in your default web browser.
 
-For further usage please refer to [quick start guide](Quick%20start) or specific chapters of [documentation](..).
+For further usage please refer to [quick start guide](QuickStart) or specific chapters of [documentation](..).
 
 The window in the background allows you to assess if SeqPlots is running properly and exit the application at any moment.
 
