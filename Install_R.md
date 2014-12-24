@@ -1,11 +1,11 @@
 Installation: R package
-=========
+=======================
 
 > The R package will run SeqPlots locally on desktop computers running Windows or Linux operating systems.  The R package is also recommended for R users running Mac OS X machines.
 
 **System requirements:**
 
-* R 3.1 or higher 
+* [R 3.1 or higher](http://www.r-project.org/)
 
 Installation
 ------------
@@ -22,10 +22,7 @@ To use GitHub development version (in order to solve dependencies install from B
 ```{r}
 if (!require("devtools")) install.packages("devtools")
 devtools::install_github('przemol/seqplots', build_vignettes=FALSE)
-To install SeqPlots from Bioconductor (available soon), start R and enter:
 ```
-
-
 
 
 Usage
