@@ -6,7 +6,7 @@ Installation: Mac OS X app
 **System requirements**
 
 * Mac OS X Snow Leopard (10.6) or higher
-* Xquartz package for OS X 10.8 (Mountain Lion): http://xquartz.macosforge.org/landing/ 
+* Xquartz package for OS X 10.8 (Mountain Lion) and above: http://xquartz.macosforge.org/landing/ 
 
     > More info:  http://support.apple.com/en-us/HT201341
 
