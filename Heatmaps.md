@@ -13,9 +13,13 @@ This tab has heatmap specific options for data processing and display.
 > ![The view on Heatmap setup tab (left). Color picker, Label text input, Priority/Order checkboxes, Choose individual heatmaps for sorting/clustering control and Set individual color key limits numric inputs reviled on plot set grid (right).](img/08_02.png)
 
 
-* **`Sort heatmap rows by mean signal`** - sorts the heatmap rows based on the mean value of each row across all sub-heatmps. Can be set to increasing or decreasing order. Turned off by default.
+* **`Sort heatmap rows by mean signal`** - sorts the heatmap rows based on the mean value of each row across included sub-heatmps. Can be set to increasing or decreasing order. Turned off by default.
 
 * **`Clustering algorithm`** - choose clustering algorithm (k-means, hierarchical or SupreSOM).  If clustering is not desired, choose  *`do not cluster`*, which uses the feature file in the uploaded order . K-means by default.
+
+* **`Make cluster calculation repeatable`** - enforces, that clustering with non-deterministic algorithms, like k-means or SupreSOM will generate the same results as most recently plotted heatmap. This is achieved by re-using R random number generator seed.
+
+* **`Plot cluster only selected`** - this option is available only if `Make cluster calculation repeatable` is turned on. Allows to select one of the clusters zoom it to whole plot height. Plot all clusters by default.
 
 * **`Choose individual heatmaps for sorting/clustering`** - this checkbox brings up a new control panel on the **plot set grid** to determine if a given sub-heatmap should be included in plotting and/or clustering. The excluded sub-plots will be plotted in the order of the other sub-heatmaps, but their values will not influence the clustering/sorting. By default all sub-heatmaps are included. Following example shows hierarchical clustering on both heatmaps included (left) and second heatmap excluded (right):
 
