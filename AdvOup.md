@@ -13,5 +13,5 @@ Some additional SeqPlots options are located at very bottom of the `Batch operat
 
 * `Use multithreading for calculations` - This option is available only on desktop instances of SeqPlots under Mac OS X and Linux. While turned off R will not fork the child processes for plotting and plot set calculations. It is useful for debugging, since in single process mode all warning/errors will be directly printed to R console. Also might increase the performance for plotting small average plots. Turned off by default.
 
-* Use ggplot2 graphics package for heatmaps - uses GGplot2 (http://ggplot2.org/) graphics system to draw the heatmaps. This feature is experimental.
+* `Use ggplot2 graphics package for heatmaps` - uses GGplot2 (http://ggplot2.org/) graphics system to draw the heatmaps. This feature is experimental.
 
