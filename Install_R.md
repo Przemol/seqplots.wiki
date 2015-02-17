@@ -12,14 +12,14 @@ Installation
 
 Install seqplots from from Bioconductor:
 
-```{r}
+```{r eval=FALSE}
 source("http://bioconductor.org/biocLite.R")
 biocLite("seqplots")
 ```
 
 To use GitHub development version (in order to solve dependencies install from Bioconductor first):
 
-```{r}
+```{r eval=FALSE}
 if (!require("devtools")) install.packages("devtools")
 devtools::install_github('przemol/seqplots', build_vignettes=FALSE)
 ```
@@ -30,7 +30,7 @@ Usage
 
 **To start web browser GUI:**
 
-```{r}
+```{r eval=FALSE}
 library(seqplots)
 run()
 ```
@@ -39,13 +39,13 @@ After a successful initiation the user interface will be opened in your default 
 
 The `seqplots` function accepts "root" argument, which allows to change the data location folder (by default your home directory will be used), e.g.:
 
-```{.r}
+```{r eval=FALSE}
 run(root='/path/to/data/location')
 ```
 
 **To start with R scripting mode:**
 
-```{r}
+```{r eval=FALSE}
 ?getPlotSetArry
 ```
 
@@ -53,7 +53,7 @@ run(root='/path/to/data/location')
 ### Additional genome packages ###
 Genomic packages can be installed using standard bioconductor installer (Internet connection required). For example, to instal human reference genome (hg19):
 
-```{.r}
+```{r eval=FALSE}
 source("http://bioconductor.org/biocLite.R")
 biocLite("BSgenome.Hsapiens.UCSC.hg19")
 ```
