@@ -17,19 +17,19 @@ Installation
 
 3\. Copy SeqPlots files to Shiny Server application folder:
 
-```{.bash}
+```{bash eval=FALSE}
 cp -r $(Rscript -e "cat(system.file('seqplots', package='seqplots'))") /srv/shiny-server/
 ```
 
 4\. Set up SeqPlots **data location** by running from R: 
 
-```{.r}
+```{r eval=FALSE}
 seqplots(root='/path/to/data/location')
 ```
 
 5\. Edit first line of `/srv/shiny-server/shiny/server_config.R`, so the environment variable `root` matches the **data location**; for example:
 
-```{.r}
+```{r eval=FALSE}
 Sys.setenv('root'='/var/shiny-server/DATA')
 ```
 
@@ -44,7 +44,7 @@ For further usage please refer to [quick start guide](Quick%20start) or specific
 ### Additional genome packages ###
 Genomic packages can be installed using standard bioconductor installer (Internet connection required). For example, to instal human reference genome (hg19):
 
-```{.r}
+```{r eval=FALSE}
 source("http://bioconductor.org/biocLite.R")
 biocLite("BSgenome.Hsapiens.UCSC.hg19")
 ```
@@ -58,7 +58,7 @@ Alternative installation
 
 SeqPlots can be directly cloned into Shiny Server application folder from git repository by using `git clone https://github.com/Przemol/seqplots.git`. The data location can be set up with following R code:
 
-```{.r}
+```{r eval=FALSE}
 root <- /data/location
 dir.create(root)
 setwd(root)
