@@ -86,7 +86,7 @@
 # -h                    --help
 
 pandoc <- 'pandoc -o SeqPlots.tex -t latex --latex-engine=xelatex -RSs --reference-links --chapters --number-sections --toc --normalize --self-contained --csl=apa.csl -H margins.sty -V papersize:"a4paper" --highlight-style=tango'
-md <- c('h.md', 'HomeNoTOC.md', 'QuickStart.md', 'Install_OSX.md', 'Install_R.md', 'Install_server.md',
+md <- c('h.md', 'Home.md', 'QuickStart.md', 'Install_OSX.md', 'Install_R.md', 'Install_server.md',
         'Files.md', 'PlotSets.md', 'Plotting.md', 'Heatmaps.md', 'Outputs.md', 'SaveAndLoad.md',
         'AdvOup.md', 'Errors.md', 'Versions.md', 'Terms.md')
 #cat(paste(pandoc, paste0('"', md, '"', collapse=' ')))

@@ -57,7 +57,7 @@ SeqPlots v0.8.2b
 * The row order of the heatmap is exported along with cluster report
 
 ##### GENERAL:
-* JS color picker added for browsers, that do not support <select type="color"> i.e. Firefox (checked with modernizr.js library)
+* JS color picker added for browsers, that do not support [select type="color"] i.e. Firefox (checked with modernizr.js library)
 * Single process mode and Microsoft Windows compatibility (running without fork parallelization)
 * Shiny 0.9.1 compatibility
 * Saved datasets can be downloaded for local usage

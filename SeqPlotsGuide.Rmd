@@ -1,0 +1,67 @@
+---
+title: "SeqPlots - user guide"
+output:
+  knitrBootstrap::bootstrap_document:
+    title: "SeqPlots - user guide"
+    theme: default
+    highlight: HighlightJs
+    theme.chooser: TRUE
+    highlight.chooser: TRUE
+    menu: TRUE
+    custom.header: NULL
+    clean_supporting: TRUE
+---
+
+```{r setup, include=FALSE}
+#knitr::opts_chunk$set(bootstrap.thumbnail=FALSE)
+```
+
+```{r style, echo = FALSE, results = 'asis'}
+cat("<style>img {max-width: 100%;} \n #bottom-navbar > li {display: none;}</style>")
+```
+
+
+```{r child = 'Home.md'}
+```
+
+```{r child = 'QuickStart.md'}
+```
+
+```{r child = 'Install_OSX.md'}
+```
+
+```{r child = 'Install_R.md'}
+```
+
+```{r child = 'Install_server.md'}
+```
+
+```{r child = 'Files.md'}
+```
+
+```{r child = 'PlotSets.md'}
+```
+
+```{r child = 'Plotting.md'}
+```
+
+```{r child = 'Heatmaps.md'}
+```
+
+```{r child = 'Outputs.md'}
+```
+
+```{r child = 'SaveAndLoad.md'}
+```
+
+```{r child = 'AdvOup.md'}
+```
+
+```{r child = 'Errors.md'}
+```
+
+```{r child = 'Versions.md'}
+```
+
+```{r child = 'Terms.md'}
+```
