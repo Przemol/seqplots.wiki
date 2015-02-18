@@ -1,0 +1,87 @@
+---
+title: "SeqPlots User Guied"
+author: Przemyslaw Stempor
+output:
+  pdf_document:
+    toc: true
+    highlight: tango
+    toc_depth: 2
+    number_sections: true
+    fig_width: 7
+    fig_height: 2
+    fig_caption: true
+    pandoc_args: [
+      '-H', '/Users/przemol/code/SeqPlotsWikiMinimal/margins.sty',
+      --chapters
+    ]
+    keep_tex: true
+---
+
+```{r setup, include=FALSE}
+sapply(
+    dir('img', pattern='[0-9]{2}.png$', recursive = TRUE, full.names = TRUE), 
+    function(x) {
+        if( any(round(attr(png::readPNG(x, native = FALSE, info = TRUE), 'info')$dpi) != 150) )
+        system(paste("mogrify -density 150 -units PixelsPerInch ", x))
+    }
+)
+file.remove(dir('img', pattern='png~+', recursive = TRUE, full.names = TRUE))
+
+#knitr::opts_chunk$set(bootstrap.thumbnail=FALSE)
+```
+
+```{r style, echo = FALSE, results = 'asis'}
+cat("<style>img {max-width: 100%;} \n #bottom-navbar > li {display: none;}</style>")
+```
+
+
+```{r child = 'Home.md'}
+```
+
+```{r child = 'QuickStart.md'}
+```
+
+```{r child = 'Install_OSX.md'}
+```
+
+```{r child = 'Install_R.md'}
+```
+
+```{r child = 'Install_server.md'}
+```
+
+```{r child = 'Files.md'}
+```
+
+```{r child = 'PlotSets.md'}
+```
+
+```{r child = 'Plotting.md'}
+```
+
+```{r child = 'Heatmaps.md'}
+```
+
+```{r child = 'Outputs.md'}
+```
+
+```{r child = 'SaveAndLoad.md'}
+```
+
+```{r child = 'AdvOup.md'}
+```
+
+```{r child = 'Errors.md'}
+```
+
+```{r child = 'Versions.md'}
+```
+
+```{r child = 'Terms.md'}
+```
+
+```{r postproc, include=FALSE, eval=FALSE}
+lns <- gsub('\\\\begin\\{figure\\}\\[htbp\\]', '\\\\begin{figure}[H]', readLines('SeqPlotsGuidePDF.tex'))
+writeLines(lns, 'SeqPlotsGuide.tex')
+#file.remove(dir(pattern='toc$|log$|tex.gz$|tex$'))
+```
