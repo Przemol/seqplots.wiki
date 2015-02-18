@@ -4,10 +4,6 @@ Welcome to **SeqPlots**
 
 ![Examples of Seq Plots interface and outputs](wiki/img/00_IntroS.png)
 
-:exclamation: RELEASE NOTE :exclamation:
-
-SeqPlots is in development stage. The software is provided for testing purposes. Please report the problem, bugs, unexpected behaviors and missing features using [**issue tracker**](../issues).
-
 Summary
 -------
 SeqPlots is a web browser tool for plotting average track signals (e.g. read coverage) and sequence motif densities over user specified genomic features. The data can be visualized in linear plots with error estimates or as series of heatmaps that can be sorted and clustered. The software can be run locally on a desktop or deployed on a server and allows easy data sharing.  SeqPlots pre-calculates and stores binary result matrices, allowing rapid plot generation.  Plots can also be run in batch.   
