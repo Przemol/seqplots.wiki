@@ -13,7 +13,8 @@ Installation: Mac OS X app
 Installation
 ------------
 
-1. Downaload the zip archive from https://github.com/Przemol/seqplots_osx/zipball/master
+1.  Download the compressed application from
+    https://github.com/Przemol/seqplots_osx/zipball/master
 
 2. Double-click on downloaded file to unzip the contents of archive
 
