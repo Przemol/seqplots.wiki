@@ -18,4 +18,4 @@ Content list
 * [Feature requests and bugs reporting](Home#issues-and-bugs)
 * [Source code and related projects](Home#source-code)
 * [**Explanation of terms used in documentation**](Terms)
-* [References](ref)
+* [References](refs)
