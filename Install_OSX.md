@@ -26,15 +26,15 @@ Usage
 -----
 Start SeqPlots from Applications. If run for the first time the operating system security notice might be shown.
 
-![Seq1](img/03_01a.png)
+> ![Seq1](img/03_01a.png)
 
 To run the application right-click on SeqPlots icon and choose "Open", followed by clicking "Open" button in popup window.
 
-![Seq2](img/03_01b.png)
+> ![Seq2](img/03_01b.png)
 
 After starting SeqPlots the welcome screen displays the software version, the currently installed genomes and the data folder location. 
 
-![SeqPlots Mac OS X bindle - the welcome screen](img/03_02.png)
+> ![SeqPlots Mac OS X bindle - the welcome screen](img/03_02.png)
 
 This screen allows you to set up following options:
 
