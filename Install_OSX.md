@@ -28,7 +28,7 @@ Start SeqPlots from Applications. If run for the first time the operating system
 
 ![Seq1](img/03_01a.png)
 
-To run the application right-click on SeqPlots icon and choose "Open", followed by "Open" in popup window.
+To run the application right-click on SeqPlots icon and choose "Open", followed by clicking "Open" button in popup window.
 
 ![Seq2](img/03_01b.png)
 
