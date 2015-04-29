@@ -15,7 +15,5 @@ Content list
 * [**Advanced options**](AdvOup)
 * [**Error messages explained**](Errors)
 * [**Version history**](Versions)
-* [Feature requests and bugs reporting](Home#issues-and-bugs)
-* [Source code and related projects](Home#source-code)
 * [**Explanation of terms used in documentation**](Terms)
 * [**References**](References)
