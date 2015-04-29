@@ -1,11 +1,12 @@
 Content list
 ------------
 * [**Home page**](Home)
-* [**Quick start**](QuickStart)
+
 * **Installation**
     * **[Mac OS X app](Install_OSX)**
     * **[R package](Install_R)**
-    * **[Deployment on the server](Install_server)**
+    * **[Server deployment](Install_server)**
+* [**Quick start**](QuickStart)
 * [**Adding and managing files**](Files)
 * [**Creating new plot sets**](PlotSets)
 * [**Viewing and manipulating plots**](Plotting)
