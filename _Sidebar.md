@@ -1,7 +1,6 @@
 Content list
 ------------
 * [**Home page**](Home)
-
 * **Installation**
     * **[Mac OS X app](Install_OSX)**
     * **[R package](Install_R)**
