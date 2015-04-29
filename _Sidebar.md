@@ -1,11 +1,11 @@
 Content list
 ------------
 * [**Home page**](Home)
-* [**Quick start**](QuickStart)
 * **Installation**
     * **[Mac OS X app](Install_OSX)**
     * **[R package](Install_R)**
-    * **[Deployment on the server](Install_server)**
+    * **[Server deployment](Install_server)**
+* [**Quick start**](QuickStart)
 * [**Adding and managing files**](Files)
 * [**Creating new plot sets**](PlotSets)
 * [**Viewing and manipulating plots**](Plotting)
@@ -15,7 +15,5 @@ Content list
 * [**Advanced options**](AdvOup)
 * [**Error messages explained**](Errors)
 * [**Version history**](Versions)
-* [Feature requests and bugs reporting](Home#issues-and-bugs)
-* [Source code and related projects](Home#source-code)
 * [**Explanation of terms used in documentation**](Terms)
 * [**References**](References)
