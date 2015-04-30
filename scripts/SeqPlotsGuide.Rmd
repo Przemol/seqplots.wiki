@@ -1,67 +1,97 @@
 ---
-title: "SeqPlots - user guide"
+title: "SeqPlots"
 output:
   knitrBootstrap::bootstrap_document:
-    title: "SeqPlots - user guide"
-    theme: default
+    theme: united
     highlight: HighlightJs
-    theme.chooser: TRUE
-    highlight.chooser: TRUE
-    menu: TRUE
-    custom.header: NULL
+    theme.chooser: false
+    highlight.chooser: false
+    menu: false
     clean_supporting: TRUE
 ---
+
+
 
 ```{r setup, include=FALSE}
 #knitr::opts_chunk$set(bootstrap.thumbnail=FALSE)
 ```
 
-```{r style, echo = FALSE, results = 'asis'}
-cat("<style>img {max-width: 100%;} \n #bottom-navbar > li {display: none;}</style>")
+```{r child = 'header.html'}
 ```
 
-
-```{r child = 'Home.md'}
+```{r child = '../Home.md'}
 ```
+<hr class="sectionend" />
 
-```{r child = 'QuickStart.md'}
+```{r child = '../QuickStart.md'}
 ```
+<hr class="sectionend" />
 
-```{r child = 'Install_OSX.md'}
+```{r child = '../Install_OSX.md'}
 ```
+<hr class="sectionend" />
 
-```{r child = 'Install_R.md'}
+```{r child = '../Install_R.md'}
 ```
+<hr class="sectionend" />
 
-```{r child = 'Install_server.md'}
+```{r child = '../Install_server.md'}
 ```
+<hr class="sectionend" />
 
-```{r child = 'Files.md'}
+```{r child = '../Files.md'}
 ```
+<hr class="sectionend" />
 
-```{r child = 'PlotSets.md'}
+```{r child = '../PlotSets.md'}
 ```
+<hr class="sectionend" />
 
-```{r child = 'Plotting.md'}
+```{r child = '../Plotting.md'}
 ```
+<hr class="sectionend" />
 
-```{r child = 'Heatmaps.md'}
+```{r child = '../Heatmaps.md'}
 ```
+<hr class="sectionend" />
 
-```{r child = 'Outputs.md'}
+```{r child = '../Outputs.md'}
 ```
+<hr class="sectionend" />
 
-```{r child = 'SaveAndLoad.md'}
+```{r child = '../SaveAndLoad.md'}
 ```
+<hr class="sectionend" />
 
-```{r child = 'AdvOup.md'}
+```{r child = '../AdvOup.md'}
 ```
+<hr class="sectionend" />
 
-```{r child = 'Errors.md'}
+```{r child = '../Errors.md'}
 ```
+<hr class="sectionend" />
 
-```{r child = 'Versions.md'}
+```{r child = '../Versions.md'}
 ```
+<hr class="sectionend" />
 
-```{r child = 'Terms.md'}
+```{r child = '../Terms.md'}
 ```
+<hr class="sectionend" />
+
+```{r child = '../References.md'}
+```
+<hr class="sectionend" />
+
+<!---
+<script>
+$(function() {
+
+var list = $('.row-offcanvas');
+var listItems = list.children();
+list.append(listItems.get().reverse());
+
+})
+</script>
+-->
+
