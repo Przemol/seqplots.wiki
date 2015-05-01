@@ -29,6 +29,10 @@ hr.sectionend:after {
  margin-top: 40px;
 }
 
+blockquote {
+  font-size: 15.0px;
+}
+
 /*!
  * Bootstrap Docs (http://getbootstrap.com)
  * Copyright 2011-2015 Twitter, Inc.
