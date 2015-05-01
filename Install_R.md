@@ -1,10 +1,9 @@
 Installation - R/Bioconductor
 =============================
 
-> The Bioconductor package runs SeqPlots locally on desktop computers from R
+> The Bioconductor package runs SeqPlots locally on desktop computers from the R
 environment. It is available for Windows, GNU/Linux and Mac OS X operating
-systems. For further help information please refer to SeqPlots Bioconductor webpage:
-http://www.bioconductor.org/packages/release/bioc/html/seqplots.html
+systems. For further information please refer to [SeqPlots Bioconductor webpage](http://www.bioconductor.org/packages/release/bioc/html/seqplots.html).
 
 
 **System requirements:**
@@ -17,7 +16,7 @@ How to install
 To install SeqPlots package, start R and enter:
 
 ```{r eval=FALSE}
-  source("http://bioconductor.org/biocLite.R")
+source("http://bioconductor.org/biocLite.R")
 biocLite("seqplots")
 ```
 
@@ -39,11 +38,9 @@ The `run` function accepts "root" argument, which allows to change
 the data location folder (by default your home directory will be used),
 e.g.:
 
-`run(root='/path/to/data/location')`
-
-**To start with R scripting mode:**
-
-`?getPlotSetArry`
+```{r eval=FALSE}
+run(root='/path/to/data/location')
+```
 
 ### Additional genome packages
 
@@ -51,12 +48,12 @@ Genomic packages can be installed using standard bioconductor installer
 (Internet connection is required). For example, to instal human reference
 genome (hg19):
 
-```
+```{r eval=FALSE}
 source("http://bioconductor.org/biocLite.R")
 biocLite("BSgenome.Hsapiens.UCSC.hg19")
 ```
 
 Genome packages are required before uploading files for plotting. Full
 list of supported genomes is avilable here:
-http://www.bioconductor.org/packages/release/BiocViews.html\#\_\_\_BSgenome
+http://www.bioconductor.org/packages/release/BiocViews.html#___BSgenome
 

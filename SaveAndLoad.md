@@ -1,4 +1,4 @@
-Saving plotsets and loading previous plot sets
+Saving and loading plotsets
 ============================
 
 If desired, SeqPlots will save plot sets as binary R files, allowing you to quickly load the pre-calculated set for replotting. Saved plot sets can also be shared with other SeqPlots users.
@@ -36,7 +36,6 @@ The plot sets files can be also directly loaded in R. This allows further proces
         - `heatmap ` - numeric matrix, (binned) signal values for each genomic position (columns) and each feature (rows)
 
 The example structure:
-
 
 ```{r eval=FALSE}
 List of 2

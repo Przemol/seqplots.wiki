@@ -17,7 +17,7 @@ Installation
 
 3\. Copy SeqPlots files to Shiny Server application folder:
 
-```{bash eval=FALSE}
+```{bash}
 cp -r $(Rscript -e "cat(system.file('seqplots', package='seqplots'))") /srv/shiny-server/
 ```
 
@@ -59,7 +59,7 @@ Alternative installation
 SeqPlots can be directly cloned into Shiny Server application folder from git repository by using `git clone https://github.com/Przemol/seqplots.git`. The data location can be set up with following R code:
 
 ```{r eval=FALSE}
-root <- /data/location
+root <- "/data/location"
 dir.create(root)
 setwd(root)
 require(RSQLite)

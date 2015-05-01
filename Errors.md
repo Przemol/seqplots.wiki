@@ -1,9 +1,6 @@
 Error messages
 ==============
 
-Adding files:
------------------
-
 ```
 Problem with line N: "line_text" [internal_error]
 ``` 

@@ -1,7 +1,7 @@
 Installation - Mac OS X app
 ===========================
 
-> The Mac OS X bundle is an easy way to use SeqPlots for Mac OS X users. It contains all R binaries and packages that SeqPlots depends on. Additionally, the reference sequences for *Caenorhabditis elegans* is included. The sequences for other popular model organisms can be downloaded using a graphical user interface.
+> The Mac OS X bundle is an easy way to use SeqPlots for Mac OS X users. It contains all R binaries and packages that SeqPlots depends on. Additionally,  reference sequences for *Caenorhabditis elegans* is included. Sequences for other popular model organisms can be downloaded using a graphical user interface.
 
 **System requirements**
 
@@ -13,8 +13,7 @@ Installation - Mac OS X app
 How to install
 --------------
 
-1.  Download the compressed application from
-    https://github.com/Przemol/seqplots_osx/zipball/master
+1. Download the compressed application from https://github.com/Przemol/seqplots_osx/zipball/master
 2. Double-click on downloaded file to unzip the contents of archive
 3. Drag and drop SeqPlots.app to Applications folder
 
@@ -22,11 +21,12 @@ How to install
 How to start
 ------------
 
-Start SeqPlots from Applications. If run for the first time the operating system security notice might be shown.
+Start SeqPlots from Applications. If run for the *first time* the operating system security notice might be shown.
 
 > ![Seq1](img/03_01a.png)
 
 To run the application right-click on SeqPlots icon and choose "Open", followed by clicking "Open" button in popup window.
+This need to be done only once, later SeqPlots can be started as usual Mac OS X application.
 
 > ![Seq2](img/03_01b.png)
 
@@ -43,7 +43,7 @@ This screen allows you to set up following options:
 
 Press the **`START`** button to initiate SeqPlots. If initiation was successful the user interface should open in your default web browser.
 
-For further usage please refer to <b>Quick start guide</b> or specific chapters of this document.
+For SeqPlots usage instructions please refer to <b>Quick start demo</b> or specific chapters of this document.
 
 The window in the background allows you to assess if SeqPlots is running properly and exit the application at any moment.
 

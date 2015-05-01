@@ -11,7 +11,7 @@ SeqPlots is a web browser tool for plotting average track signals (e.g. read cov
 
 Availability
 ------------
-SeqPlots is primarily distributed as [Bioconductor package](http://www.bioconductor.org/packages/release/bioc/html/seqplots.html) available on platforms and operating systems supported by R project. Standalone [SeqPlot OS X bundle](https://github.com/Przemol/seqplots_osx/zipball/master), combing R and all required packages, is available as for Mac OS X (10.6 or higher). SeqPlots can also be deployed on a server using free and open sourced (GPL licensed) [Shiny Server](https://github.com/rstudio/shiny-server).
+SeqPlots is distributed as [Bioconductor package](http://www.bioconductor.org/packages/release/bioc/html/seqplots.html) available on platforms and operating systems supported by R project. A standalone [SeqPlot OS X bundle](https://github.com/Przemol/seqplots_osx/zipball/master), combing R and all required packages, is available as for Mac OS X (10.6 or higher). SeqPlots can also be deployed on a server using free and open sourced (GPL licensed) [Shiny Server](https://github.com/rstudio/shiny-server).
 
 Key features
 ------------
