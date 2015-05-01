@@ -1,5 +1,5 @@
-Installation - Bioconductor package
-=======================
+Installation - R/Bioconductor
+=============================
 
 > The Bioconductor package runs SeqPlots locally on desktop computers from R
 environment. It is available for Windows, GNU/Linux and Mac OS X operating
@@ -16,9 +16,9 @@ How to install
 
 To install SeqPlots package, start R and enter:
 
-```
-source("http://bioconductor.org/biocLite.R")
-biocLite("seqplots")`
+```{r eval=FALSE}
+  source("http://bioconductor.org/biocLite.R")
+biocLite("seqplots")
 ```
 
 How to start
@@ -26,7 +26,7 @@ How to start
 
 To start SeqPlots web interface, start R and enter:
 
-```
+```{r eval=FALSE}
 library(seqplots)
 run()
 ```

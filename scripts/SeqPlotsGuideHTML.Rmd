@@ -5,6 +5,7 @@ output:
     toc: true
     toc_depth: 2
     theme: united
+    highlight: tango
     css: style.css
     self_contained: false
     template: template2.html
@@ -20,10 +21,6 @@ output:
 ```
 <hr class="sectionend" />
 
-```{r child = '../QuickStart.md'}
-```
-<hr class="sectionend" />
-
 ```{r child = '../Install_OSX.md'}
 ```
 <hr class="sectionend" />
@@ -33,6 +30,10 @@ output:
 <hr class="sectionend" />
 
 ```{r child = '../Install_server.md'}
+```
+<hr class="sectionend" />
+
+```{r child = '../QuickStart.md'}
 ```
 <hr class="sectionend" />
 

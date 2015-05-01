@@ -15,10 +15,9 @@ How to install
 
 1.  Download the compressed application from
     https://github.com/Przemol/seqplots_osx/zipball/master
-
 2. Double-click on downloaded file to unzip the contents of archive
-
 3. Drag and drop SeqPlots.app to Applications folder
+
 
 How to start
 ------------

@@ -1,5 +1,5 @@
-Installation: Deployment on the server
-======================================
+Installation - Server deployment
+===============================
 
 > The server version allows the sharing of signal and feature files by a group of users and for remote calculation and file storage.  This is the ideal method for providing a shared SeqPlots service to a group.  
 

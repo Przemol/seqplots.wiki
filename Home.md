@@ -13,17 +13,10 @@ Availability
 ------------
 SeqPlots is primarily distributed as [Bioconductor package](http://www.bioconductor.org/packages/release/bioc/html/seqplots.html) available on platforms and operating systems supported by R project. Standalone [SeqPlot OS X bundle](https://github.com/Przemol/seqplots_osx/zipball/master), combing R and all required packages, is available as for Mac OS X (10.6 or higher). SeqPlots can also be deployed on a server using free and open sourced (GPL licensed) [Shiny Server](https://github.com/rstudio/shiny-server).
 
-Video presentation
-------------------
-<div class="embed-responsive embed-responsive-16by9">
-  <iframe width="853" height="480" src="https://www.youtube.com/embed/e29CMRriROM?VQ=HD720&amp;rel=0&amp;showinfo=0" frameborder="0" allowfullscreen></iframe>
-</div>
-<br />
-
 Key features
 ------------
--   Easy to use web interface (R or shell expertise not required)
--	Web server or desktop versions
+- Easy to use web interface (R or shell expertise not required)
+- Web server or desktop versions
 -	Generates publication quality plots out of the box
 -	Plots average signals or heatmaps
 -	Accepts Wiggle, BedGraph, BigWiggle, and GFF and BED formats
@@ -31,6 +24,13 @@ Key features
 -	Tracks and features are searchable and old calculations stored
 -	Converts tracks to binary BigWiggle format for rapid data extraction and efficient storage
 -	Implemented using Shiny R framework providing internet browser reactive GUI and session based connectivity (websocets)
+
+Video presentation
+------------------
+<div class="embed-responsive embed-responsive-16by9">
+  <iframe width="853" height="480" src="https://www.youtube.com/embed/e29CMRriROM?VQ=HD720&amp;rel=0&amp;showinfo=0" frameborder="0" allowfullscreen></iframe>
+</div>
+<br />
 
 Issues and bugs
 ---------------
