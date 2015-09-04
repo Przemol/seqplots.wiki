@@ -8,17 +8,17 @@ Previewing plot
 
 After calculating or loading a plot set, a **plot array** of checkboxes is displayed to select the desired pairs of features and tracks/motifs. Clicking on the column name (tracks/motifs) or row name (features) selects/deselects the whole column or row.   Clicking on top-left most cell of **plot array** toggles the selection of whole array.
 
-> ![Plot preview plus `Line plot`, `Heatmap` and `refresh` buttons](img/07_01.png)
+> ![Plot preview plus `Line plot`, `Heatmap` and `refresh` buttons](img/01_QuickStart/01_QuickStart_08.png)
 
-If at least one pair on **plot array** is selected pressing the `Line plot` button produces an average plot preview and the `Heatmap` button produces a heatmap preview. Alternatively, pressing the [RETURN] key will also produce the new selection and options. These operations are done automatically in [reactive mode](AdvancedOptions). Plots can be downloaded as PDF files using the Line plot and Heatmap buttons next to Download (at the top of the panel).
-
-> ![The tab selection area - icons represnts seven panels](img/07_02.png)
+If at least one pair on **plot array** is selected pressing the `Line plot` button produces an average plot preview and the `Heatmap` button produces a heatmap preview. Alternatively, pressing the [RETURN] key will also produce the new selection and options. These operations are done automatically in reactive mode (see **Advanced options** chapter). Plots can be downloaded as PDF files using the Line plot and Heatmap buttons next to Download (at the top of the panel).
 
 Below the plotting buttons are options for labeling plots and setting axes. On application start the first panel responsible for bringing file upload, management and plot set calculation modals is active. The further three panels hold common plot settings.
  
  
 Titles and axis panel 
 --------------------- 
+
+> ![The view on titles and axis panel](img/07_03.png)
 
 This panel groups settings influencing the plot main title, axis labels, various font sizes plus vertical and horizontal plot limits.
 
@@ -31,11 +31,10 @@ This panel groups settings influencing the plot main title, axis labels, various
 * `Set X-axis limits` - Set hard plotting limits for X-axis; default values are whole range chosen during plot set calculation
 * `Set Y-axis limits` - Set hard plotting limits for Y-axis; default values are a range between lowest and highest mean signal extended by error estimate
 
-> ![The view on titles and axis panel](img/07_03.png)
-
-
 Guide lines and data scaling
 ----------------------------
+
+> ![The view on guide lines and data scaling](img/07_04.png)
 
 Controls in this panel controls the display of guide lines and error estimates, and allows to log scale the signal prior to plotting.
 
@@ -44,11 +43,10 @@ Controls in this panel controls the display of guide lines and error estimates, 
 * `Show horizontal guide line` - show the horizontal line at user determined height; turn off by default
 * `Show error estimates` - show error standard error and 95% confidence interval as fields, if turned off only the line representing the mean signal is shown; turn on by default
 
-> ![The view on guide lines and data scaling](img/07_04.png)
-
-
 Keys, labels and colors panel
 -----------------------------
+
+> ![The view on keys, labels and colors panel (left). Color picker, label text input and Priority/Order checkboxes reviled on plot set grid (right).](img/07_05_06.png)
 
 This panel groups two types of controls. `Colors`, `Label` and `Priority/Order` are a checkboxes revealing further controls on **plot set grid**, specific for a feature-track pair or sub-heatmap. `Show plot key`, `Show error estimate key` and `Legend font size` re global controls specific for average plots. Inputs on **plot set grid** do not have specific labels, but the tooltip explaining their meaning is shown on mouse cursor hover.
 
@@ -58,6 +56,3 @@ This panel groups two types of controls. `Colors`, `Label` and `Priority/Order` 
 * `Show plot key` - shows the key giving the color to feature-track pair label mapping. If turned on the additional drop-down allows to choose the position on the plot, top-right by default
 * `Show error estimate key` - shows the key gexplaining the meaning of error fields. If turnedon the additional drop-down allows to choose the position on the plot, top-left by default 
 * `Legend font size` - set the size of font used to plot the keys; 12 default 
-
-> ![The view on keys, labels and colors panel (left). Color picker, label text input and Priority/Order checkboxes reviled on plot set grid (right).](img/07_05_06.png)
-

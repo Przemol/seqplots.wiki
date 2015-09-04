@@ -21,14 +21,15 @@ Setting up plot options
 
 Options controlling the plot settings is found below the file selection window:
 
-1. **`Bin track @ [bp]:`** - this numeric input determines the resolution of data acquisition; the default value 10 means that 10bp intervals within the plotting range will be summarized by calculating the mean. Higher values increases the speed of calculation and produces smoother plots, but decreases resolution. See the [explanations](Terms).
+1. **`Bin track @ [bp]:`** - this numeric input determines the resolution of data acquisition; the default value 10 means that 10bp intervals within the plotting range will be summarized by calculating the mean. Higher values increases the speed of calculation, but decreases resolution. See the [explanations](Terms).
 2. **`Choose the plot type`** - there are three options:
-    * *`Point Features`* - anchor plot on the start of a feature. By default, plot will be directional if strand information is present (i.e, use start position and plot on positive strand for + strand features and use end position and plot on negative strand for minus strand features).  If strand information is not present in the feature file (or if the "ignore strand" option is chosen), plot will use start position of feature and be plotted on the positive strand (see [explanations](Terms)).  User chooses length of upstream and downstream sequence to plot.
+    * *`Point Features`* - anchor plot on the start of a feature. By default, plot will be directional if strand information is present (i.e, use start position and plot on positive strand for \+ strand features and use end position and plot on negative strand for minus strand features).  If strand information is not present in the feature file (or if the "ignore strand" option is chosen), plot will use start position of feature and be plotted on the positive strand (see [explanations](Terms)).  User chooses length of upstream and downstream sequence to plot.
     * *`Midpoint Features`* - similar to point feature, but plot is centered on the midpoint of the feature.
+    * *`Endpoint Features`* - similar to point feature, but plot is centered on the end of the feature. Strand information is used by default to determine the end side.
     * *`Anchored Features`* - features are anchored at start and stop positions and given pseudo-length chosen by the user. Additionally, the user chooses the length of sequence upstream of the start and downstream of the end to plot.
 3. **`Ignore strand`** - the directionality (strand) will be ignored all features plotted on the positive strand.
 4. **`Ignore zeros`** - signal values of 0 in the track will be be excluded from calculations
-5. **`Calculate heatmap`** - selecting this generates and saves a heat map matrix.  Select if you wish to generate heatmap; uncheck if you only wish to generate average plots, as this will speed calculations.  
+5. **`Calculate heatmap`** - selecting this generates and saves a heat map matrix.  Select if you wish to generate heatmap; uncheck if you only wish to generate average plots, as this will speed calculations.
 6. **`Plotting distances in [bp]`** - the distances in to be plotted:
     * *`Upstream`* - the plotting distance in base pairs upstream to the feature 
     * *`Anchored`* - the pseudo-length, to which the features will be extended or shrunk using linear approximation (only for anchored plots)
@@ -51,11 +52,11 @@ Clicking `Add` button adds the motif to plot set, while `Reset All` clears the m
 
 Starting the plot set calculation
 ---------------------------------
-The option are executed by pressing `Run calculation` button. This dismisses the **file collection window** and brings up the calculation dialog, which shows the progress. On Linux and Mac OS X (systems supporting fork based parallelization) the calculation can be stopped using the `Cancel` button - this will bring back all settings in **file collection window**.
+The options are executed by pressing the `Run calculation` button. This dismisses the **file collection window** and brings up the calculation dialog, which shows the progress. On Linux and Mac OS X (systems supporting fork based parallelization) the calculation can be stopped using the `Cancel` button - this will bring back all settings in **file collection window**.
 
 > ![The calculation progress dialog](img/06/06_03.png)
 
-After the successful execution the **plot array** will appear. In case of error an informative error pop-up will explain the problem. Please refer to the error section for further information.
+After successful execution the **plot array** and **plot preview panel** will appear. In case of error an informative error pop-up will explain the problem. Please refer to the error section for further information.
 
 > ![The plot array](img/06/06_04.png)
 

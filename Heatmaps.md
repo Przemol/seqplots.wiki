@@ -3,8 +3,6 @@ Heatmaps
 
 Heatmaps are often more informative than average plots. If there is variability in signal along individual instances of a given genomic feature (e.g., because there are different biological classes), an average plot might not represent the behavior of any individual feature and could even give a misleading picture. SeqPlots plots track-feature pairs as sub-heatmaps horizontally aligned on single figure. All sub-heatmaps must have the same number of data rows, hence in single plot mode simultaneous plotting is possible only on single features or feature files containing exact same number of rows. The heatmaps can be sorted and clustered by k-means, hierarchical clustering or super self organising maps (SupreSOM).
 
-> ![An example of heatmap plot](img/08_01.png)
-
 Heatmap setup tab
 -----------------
 
@@ -18,13 +16,11 @@ This tab has heatmap specific options for data processing and display.
 
 * **`Make cluster calculation repeatable`** - enforces, that clustering with non-deterministic algorithms, like k-means or SupreSOM will generate the same results as most recently plotted heatmap. This is achieved by re-using R random number generator seed.
 
-* **`Plot cluster only selected`** - this option is available only if `Make cluster calculation repeatable` is turned on. Allows to select one of the clusters and zoom it to whole plot height. Plot all clusters by default.
+* **`Plot selected cluster`** - this option is available only if `Make cluster calculation repeatable` is turned on. Allows to select one of the clusters and zoom it to whole plot height. Plot all clusters by default.
 
-* **`Choose individual heatmaps for sorting/clustering`** - this checkbox brings up a new control panel on the **plot set grid** to determine if a given sub-heatmap should be included in plotting and/or clustering. The excluded sub-plots will be plotted in the order of the other sub-heatmaps, but their values will not influence the clustering/sorting. By default all sub-heatmaps are included. Following example shows hierarchical clustering on both heatmaps included (left) and second heatmap excluded (right):
+* **`Choose individual heatmaps for sorting/clustering`** - this checkbox brings up a new control panel on the **plot set grid** to determine if a given sub-heatmap should be included in plotting and/or clustering. The excluded sub-plots will be plotted in the order of the other sub-heatmaps, but their values will not influence the clustering/sorting. By default all sub-heatmaps are included.
 
-    >  ![`Choose individual heatmaps for sorting/clustering` usage example: hierarchical clustering on both heatmaps included (left) and second heatmap excluded (right)](img/08_03.png)
-
-* **`Heatmaps have individual color keys`** - this option determines if each sub-heatmap should have a separate color key (plotted below the heatmap) or a single, common key should be calculated for all sub-plots (plotted rightmost). By default all sub-heatmap have their own color keys. The example below show the difference between separate (left) and common (right) color keys:
+* **`Heatmaps have individual color keys`** - by default all sub-heatmap have their own color keys. This option determines if each sub-heatmap should have a separate color key (plotted below the heatmap) or a single, common key should be calculated for all sub-plots (plotted rightmost).  The example below show the difference between separate (left) and common (right) color keys:
 
     > ![`Heatmaps have individual color keys` usage example: separate (left) and common (right) color keys](img/08_04.png)
 

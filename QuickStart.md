@@ -1,7 +1,7 @@
 Quick start demo
 ================
 
-1. Start SeqPlots. Refer to *installation guides* for platform specific information. After successful initiation the web interface should automatically open in your default web browser. If you are using web server version just navigate your browser to the server address.
+1. Start SeqPlots. Refer to **installation guides** for platform specific information. After successful initiation the web interface should automatically open in your default web browser. If you are using web server version just navigate your browser to the server address.
 
     ![The SeqPlots interface in web browser](img/01_QuickStart/01_QuickStart_01.png)
 
@@ -39,7 +39,7 @@ Quick start demo
     ![The plot preview panel](img/01_QuickStart/01_QuickStart_08.png)
 
 
-9. You are able to set up labels, titles, font sizes, legends and many more on control panel tabs - please see *Plotting* chapter for details.
+9. You are able to set up labels, titles, font sizes, legends and many more on control panel tabs - please see **Plotting** chapter for details.
     
     ![Plot settings tabs](img/01_QuickStart/01_QuickStart_09.png)
 
@@ -50,7 +50,7 @@ Quick start demo
 
 11. You can also visualize the signal as a heatmap. Please note that heatmap plotting is possible only for a single feature file. 
 It is possible to sort heatmaps based on mean row signals and/or cluster them using k-means algorithm, hierarchical clustering or self organising maps. 
-To learn more about heatmaps see *Heatmaps* chapter.
+To learn more about heatmaps see **Heatmaps** chapter.
     
     ![Heatmap settings tab](img/01_QuickStart/01_QuickStart_11.png)
 

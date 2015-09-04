@@ -39,7 +39,7 @@ The contents of the text field can be copied to all files by clicking the icon a
 
 Individual files can be uploaded by pressing 'start' next to the file name or all files can be uploaded at once by pressing the `Start upload` button at the top of **file upload panel**. 
 
-During the upload process a progress bar is displayed. After upload SeqPlots gives a message that upload was successful or or gives an error message. Common errors are misformatted file formats or chromosome names do not matched the reference genome. For more information please refer to [errors documantation](Errors%20explained)
+During the upload process a progress bar is displayed. After upload SeqPlots gives a message that upload was successful or or gives an error message. Common errors are misformatted file formats or chromosome names do not matched the reference genome. For more information please refer to *Error explained* chapter.
 
 > ![A feedback on successfully upload files](img/05_03.png)
 
@@ -50,5 +50,5 @@ Downloading and removing files
 ------------------------------
 Clicking the `New plot set` button brings up the **file collection window**. The primary function of this window is to choose signal tracks and feature files to use for calculating the plots. However, it also provides basic file management capabilities. Information on files can be reviewed and files can be downloaded or deleted.  Fields can be searched, filtered and sorted by any column. The red `x` button on the right site of file table removes a single file from the collection, while `Remove selected files` button will erase all selected files.
 
-> ![The file collection window](img/05_04.png)
+> ![The file collection window](img/06/06_01.png)
 

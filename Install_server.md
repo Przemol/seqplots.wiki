@@ -17,7 +17,7 @@ Installation
 
 3\. Copy SeqPlots files to Shiny Server application folder:
 
-```{bash}
+```{bash eval=FALSE}
 cp -r $(Rscript -e "cat(system.file('seqplots', package='seqplots'))") /srv/shiny-server/
 ```
 
