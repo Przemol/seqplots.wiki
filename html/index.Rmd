@@ -20,7 +20,7 @@ output:
 #knitr::opts_chunk$set(bootstrap.thumbnail=FALSE)
 ```
 
-```{r child = '../Home.md'}
+```{r child = '../Home2.md'}
 ```
 
 <hr class="sectionend" />

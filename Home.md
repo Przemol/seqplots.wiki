@@ -2,8 +2,8 @@ Welcome to **SeqPlots**
 =======================
 > An interactive tool for visualizing NGS signals and sequence motif densities along genomic features using average plots and heatmaps.
 
-![Examples of Seq Plots interface and outputs](img/ico_full_color.png)
-![Examples of Seq Plots interface and outputs](img/SeqPlots_fig1_web.png)
+![Examples of Seq Plots interface and outputs](wiki/img/ico_full_color.png)
+![Examples of Seq Plots interface and outputs](wiki/img/SeqPlots_fig1_web.png)
 
 Summary
 -------
@@ -24,13 +24,6 @@ Key features
 -	Tracks and features are searchable and old calculations stored
 -	Converts tracks to binary BigWiggle format for rapid data extraction and efficient storage
 -	Implemented using Shiny R framework providing internet browser reactive GUI and session based connectivity (websocets)
-
-Video presentation
-------------------
-<div class="embed-responsive embed-responsive-16by9">
-  <iframe width="853" height="480" src="https://www.youtube.com/embed/e29CMRriROM?VQ=HD720&amp;rel=0&amp;showinfo=0" frameborder="0" allowfullscreen></iframe>
-</div>
-<br />
 
 Issues and bugs
 ---------------
