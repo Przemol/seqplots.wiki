@@ -10,6 +10,7 @@ output:
     highlight: default
     css: style.css
     self_contained: false
+    mathjax: null
     template: template2.html
     includes:
       in_header: topbar.html
