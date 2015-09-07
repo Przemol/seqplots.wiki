@@ -29,8 +29,14 @@ This tab has heatmap specific options for data processing and display.
     * **`Color key scaling`** - this slider influences how color key limits are generated. For example, 0.01 (default value) calculates limits using data ranging from 1-99 percentile of available data points. 0.1 uses data ranging from 10-90 percentile. The general formula for limit is: [quantile(data, `Color key scaling`); quantile(data, 1-`Color key scaling`)]
     * **`min`** and **`max`** numeric inputs - enter values to manually specify color key limits as numeric values.
 
-* **`Set individual color key limits`** - this option is similar to manual set up of color key limits, but this allows one to specify different values for individual sub-heatmaps. When this checkbox is selected **`min`** and **`max`** numeric input menu is shown on the **plot set grid** 
-* **`Set default colorspace`** - When this option is selected three color pickers are shown to set up custom color mappings for heatmaps. The following example below shows standard jet colors (left), default blue color mapping after selecting the checkbox (middle) and custom color selection (right):
+* **`Set individual color key limits`** - this option is similar to manual set up of color key limits, but this allows one to specify different values for individual sub-heatmaps. When this checkbox is selected **`min`** and **`max`** numeric input menu is shown on the **plot set grid**
+
+* **`Set colorspace`** - This input allows to use color palettes from RColorBrewer package, which would replace default color palette for heatmaps. By selecting **`Reverse`** checkbox the reversed color palette will be used.
+Here are available color pallets (click (here)[http://przemol.github.io/plotsHg19/ColorMapTests] to see example heatmap generated with seqplots):
+
+   > ![Color palettes from RColorBrewer](img/palettes.png)
+
+    When the `Custom` option is selected three-color pickers are shown to setup custom color mappings for heatmaps. The following example below shows standard jet colors (left), default blue color mapping after selecting the checkbox (middle) and custom color selection (right):
 
    > ![`Set default colorspace` usage example: standard jet colors (left), default blue color mapping after selecting the checkbox (middle) and custom color selection (right)](img/08_05.png)
 
