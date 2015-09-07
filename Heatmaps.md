@@ -34,7 +34,7 @@ This tab has heatmap specific options for data processing and display.
 * **`Set colorspace`** - This input allows to use color palettes from RColorBrewer package, which would replace default color palette for heatmaps. By selecting **`Reverse`** checkbox the reversed color palette will be used.
 Here are available color pallets (click (here)[http://przemol.github.io/plotsHg19/ColorMapTests] to see example heatmap generated with seqplots):
 
-   > ![Color palettes from RColorBrewer](img/palettes.svg)
+   > ![Color palettes from RColorBrewer](img/palettes.png)
 
     When the `Custom` option is selected three-color pickers are shown to setup custom color mappings for heatmaps. The following example below shows standard jet colors (left), default blue color mapping after selecting the checkbox (middle) and custom color selection (right):
 
