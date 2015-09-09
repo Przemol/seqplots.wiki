@@ -5,6 +5,7 @@ Content list
     * **[Mac OS X app](Install_OSX)**
     * **[R package](Install_R)**
     * **[Server deployment](Install_server)**
+    * **[Docker image](Install_Docker)**
 * [**Quick start**](QuickStart)
 * [**Adding and managing files**](Files)
 * [**Creating new plot sets**](PlotSets)
