@@ -32,13 +32,13 @@ This tab has heatmap specific options for data processing and display.
 * **`Set individual color key limits`** - this option is similar to manual set up of color key limits, but this allows one to specify different values for individual sub-heatmaps. When this checkbox is selected **`min`** and **`max`** numeric input menu is shown on the **plot set grid**
 
 * **`Set colorspace`** - This input allows to use color palettes from RColorBrewer package, which would replace default color palette for heatmaps. By selecting **`Reverse`** checkbox the reversed color palette will be used.
-Here are available color pallets (click (here)[http://przemol.github.io/plotsHg19/ColorMapTests] to see example heatmap generated with seqplots):
+Here are available color pallets (click [here](http://przemol.github.io/plotsHg19/ColorMapTests) to see example heatmap plotted with different color palettes):
 
-   > ![Color palettes from RColorBrewer](img/palettes.png)
+    ![Color palettes from RColorBrewer](img/palettes.png)
 
     When the `Custom` option is selected three-color pickers are shown to setup custom color mappings for heatmaps. The following example below shows standard jet colors (left), default blue color mapping after selecting the checkbox (middle) and custom color selection (right):
 
-   > ![`Set default colorspace` usage example: standard jet colors (left), default blue color mapping after selecting the checkbox (middle) and custom color selection (right)](img/08_05.png)
+    ![`Set default colorspace` usage example: standard jet colors (left), default blue color mapping after selecting the checkbox (middle) and custom color selection (right)](img/08_05.png)
 
 Other options controlling heatmap appearance
 --------------------------------------------
