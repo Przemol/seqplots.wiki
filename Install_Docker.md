@@ -14,7 +14,7 @@ Install the Docker Toolbox/Docker executables:
   * Mac OS X: http://docs.docker.com/mac/step_one
   * Linux: http://docs.docker.com/linux/step_one
 
-How to use On Mac and Windows
+How to use on Mac and Windows
 -----------------------------
 
 1. On Mac or Windows start [Kitematic](https://kitematic.com/). The application will be installed as a part of Docker Toolbox. You may skip the registration/login.
@@ -26,8 +26,8 @@ How to use On Mac and Windows
 4. The uploaded files, datasets and downloaded reference genomes will be saved inside the Docker container.
 To use local system storage or access files previously added using SeqPlots Mac OS X app or R package click on the cog icon "VOLUMES" section of Kitematic (below `WEB PREVIEW`). There should be one Docker folder (/var/shiny-server/DATA), currently not mapped to local filesystem. Click on `CHANGE` button on the right side and select your data location, e.g. ~/SeqPlots_data. Verify that path is correct in `LOCAL FOLDER` column, restart SeqPlots Docker image if needed.
 
-How to use On Mac and Linux
----------------------------
+How to use Linux
+----------------
 
 1. After installing Docker and verifying it works properly (`docker run hello-world`) run following commands in terminal:
 ```
