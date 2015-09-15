@@ -3,7 +3,7 @@ Running SeqPlots Docker image
 
 > SeqPlots is available as Docker image, which can be easily run on Mac OS, Windows and Linux systems. The image can be obtained from Docker Hub: https://hub.docker.com/r/przemol/seqplots/
 
-**System requirements**: Windows, Mac OS X, linux or any other system supporting the Docker software. Refer to https://www.docker.com/ for details.
+**System requirements**: Windows, Mac OS X, Linux or any other system supporting the Docker software. Refer to https://www.docker.com/ for details.
 
 
 How to install Docker
@@ -19,7 +19,7 @@ How to use On Mac and Windows
 
 1. On Mac or Windows start [Kitematic](https://kitematic.com/). The application will be installed as a part of Docker Toolbox. You may skip the registration/login.
 
-2. Search for "seqplots", then click on `CREATE` button. This will download the container, all it's dependences and run the application. The SeqPlots web interface should be shown in "WEB PREVIEW" window on right side of Kitematic.
+2. Search for "seqplots", then click on `CREATE` button. This will download the container, all it's dependencies and run the application. The SeqPlots web interface should be shown in "WEB PREVIEW" window on right side of Kitematic.
 
 3. To open SeqPlots interface click on `WEB PREVIEW`. This will open the GUI is system default web browser. At this point the SeqPlots is ready to use. 
 
@@ -37,7 +37,7 @@ docker run -p 80:80 przemol/seqplots
 
 2. At this point the SeqPlots should be available on port 80 of local web interface. Open the web browser and navigate to [http://localhost](http://localhost). 
 
-  If port 80 is alredy tagen (e.g. by Apache web server), change port mapping in docker command, e.g. `docker run --rm -p 3838:80 przemol/seqplots` and navigate to [http://localhost:3838](http://localhost:3838). 
+  If port 80 is already taken (e.g. by Apache web server), change port mapping in docker command, e.g. `docker run --rm -p 3838:80 przemol/seqplots` and navigate to [http://localhost:3838](http://localhost:3838). 
 
 4. To use local file system for SeqPlots data storage use `-v <host_dir>:<container_dir>` parameter:
 ```
