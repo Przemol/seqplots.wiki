@@ -9,13 +9,17 @@ Running SeqPlots Docker image
 How to install
 --------------
 
-1. Download the compressed application from https://github.com/Przemol/seqplots_osx/zipball/master
-2. Double-click on downloaded file to unzip the contents of archive
-3. Drag and drop SeqPlots.app to Applications folder
+1. Install the Docker Toolbox/Docker executables:
+  * Windows: http://docs.docker.com/windows/step_one
+  * Mac OS X: http://docs.docker.com/mac/step_one
+  * Linux: http://docs.docker.com/linux/step_one
 
+2. On Mac or Windows start [Kitematic](https://kitematic.com/). The application will be installed as a part of Docker Toolbox. You may skip the registration/login.
 
-How to start
-------------
+3. Search for "seqplots", then click on `CREATE` button. This will download the container, all it's dependences and 
+
+How to use
+----------
 
 Start SeqPlots from Applications. If run for the *first time* the operating system security notice might be shown.
 
