@@ -47,7 +47,7 @@ docker run -p 3838:80 -v ~/SeqPlots_data:/var/shiny-server/DATA przemol/seqplots
 Troubleshooting
 ---------------
 
-When using shared folder error messages `The application unexpectedly exited.` or `Error in plot.new() : could not open file 'tmp/sessionID_1b61fb3846.png'` indicates that shared file system is not writeable for SeqPlots in Docker container. Make sure all files and folders have "Read & Write" permission set for everyone (all users). This can be changed using right click followed by More info (Mac) or Properties (Windows). On mac and Linux the following command will fix all issues:
+When using shared folder error messages `The application unexpectedly exited.` or `Error in plot.new() : could not open file 'tmp/sessionID_1b61fb3846.png'` indicate that shared file system is not writeable for SeqPlots in Docker container. Make sure all files and folders have "Read & Write" permission set for everyone (all users). This can be changed using right click followed by "More info" (Mac) or "Properties" (Windows). On Mac and Linux the following command will fix all issues:
 ```
 chmod -R a+w ~/SeqPlots_data
 ```
