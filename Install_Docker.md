@@ -10,6 +10,7 @@ How to install Docker
 ---------------------
 
 Install the Docker Toolbox/Docker executables:
+
   * Windows: http://docs.docker.com/windows/step_one
   * Mac OS X: http://docs.docker.com/mac/step_one
   * Linux: http://docs.docker.com/linux/step_one
@@ -37,7 +38,7 @@ docker run -p 80:80 przemol/seqplots
 
 2. At this point the SeqPlots should be available on port 80 of local web interface. Open the web browser and navigate to [http://localhost](http://localhost). 
 
-  If port 80 is already taken (e.g. by Apache web server), change port mapping in docker command, e.g. `docker run --rm -p 3838:80 przemol/seqplots` and navigate to [http://localhost:3838](http://localhost:3838). 
+    If port 80 is already taken (e.g. by Apache web server), change port mapping in docker command, e.g. `docker run --rm -p 3838:80 przemol/seqplots` and navigate to [http://localhost:3838](http://localhost:3838). 
 
 4. To use local file system for SeqPlots data storage use `-v <host_dir>:<container_dir>` parameter:
 ```

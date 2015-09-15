@@ -40,6 +40,11 @@ output:
 
 <hr class="sectionend" />
 
+```{r child = '../Install_Docker.md'}
+```
+
+<hr class="sectionend" />
+
 ```{r child = '../QuickStart.md'}
 ```
 
