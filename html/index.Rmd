@@ -116,3 +116,9 @@ output:
 <hr class="sectionend" />
 
 
+```{r copy, include=FALSE}
+#file.remove('../seqplotsR/inst/seqplots/www/help/help.html')
+#file.copy('html/index.html', '../seqplotsR/inst/seqplots/www/help/help.html')
+```
+
+
