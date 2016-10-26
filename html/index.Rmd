@@ -24,6 +24,10 @@ output:
 ```
 
 <hr class="sectionend" />
+```{r child = '../Install_apps.md'}
+```
+
+<hr class="sectionend" />
 
 ```{r child = '../Install_OSX.md'}
 ```
