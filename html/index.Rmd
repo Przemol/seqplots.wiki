@@ -9,7 +9,7 @@ output:
     highlightjs: true
     highlight: default
     css: style.css
-    self_contained: false
+    self_contained: true
     mathjax: null
     template: template2.html
     includes:
@@ -27,10 +27,6 @@ output:
 ```{r child = '../Install_apps.md'}
 ```
 
-<hr class="sectionend" />
-
-```{r child = '../Install_OSX.md'}
-```
 
 <hr class="sectionend" />
 
@@ -42,10 +38,6 @@ output:
 ```{r child = '../Install_server.md'}
 ```
 
-<hr class="sectionend" />
-
-```{r child = '../Install_Docker.md'}
-```
 
 <hr class="sectionend" />
 
@@ -100,6 +92,11 @@ output:
 <hr class="sectionend" />
 
 ```{r child = '../Errors.md'}
+```
+
+<hr class="sectionend" />
+
+```{r child = '../Legacy.md'}
 ```
 
 <hr class="sectionend" />
