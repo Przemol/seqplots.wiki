@@ -1,8 +1,8 @@
 Welcome to **SeqPlots**
 =======================
-> Interactive software for exploratory data analyses, pattern discovery and visualization in genomics.
-
 ![Examples of Seq Plots interface and outputs](img/ico_full_color.png)
+Interactive software for exploratory data analyses, pattern discovery and visualization in genomics.
+
 ![Examples of Seq Plots interface and outputs](img/SeqPlots_fig1_web.png)
 
 Summary
